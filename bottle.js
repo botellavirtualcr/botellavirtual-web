@@ -335,7 +335,7 @@
   "que productores pueden participar productor marca embotelladora cerveceria incorporar participar fabricante"
  ],
  [
-  "¿Botellavirtual solo funciona para cerveza?",
+  "¿Solo funciona para cerveza?",
   "No. Incluye formatos de cerveza, refrescos gaseosos y agua retornable. Otros formatos pueden evaluarse para incorporarse, pero no están habilitados por ahora.",
   "solo cerveza otros formatos refresco agua jugo bebidas productos"
  ],
