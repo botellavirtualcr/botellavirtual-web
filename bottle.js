@@ -503,6 +503,11 @@
   "¿Tienen redes sociales o blog?",
   "El sitio tiene enlaces a sus redes y a su blog en el menú y el pie de página. Para consultas puntuales escribí a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
   "redes sociales facebook instagram linkedin tiktok youtube blog siguenos"
+ ],
+ [
+  "¿Desde cuándo existe la empresa y cuándo se creó Botellavirtual? ¿Cuánta experiencia tienen?",
+  "La empresa existe desde 2012. Botellavirtual se creó en 2019, después de 7 años de experiencia trabajando con sistemas de retornabilidad y recepción de envases automatizados.",
+  "empresa creada fundada 2012 2019 siete años 7 años experiencia trayectoria historia antigüedad cuántos años"
  ]
 ];
   var API = (window.BOTTLE_CONFIG && window.BOTTLE_CONFIG.apiUrl) || '';
