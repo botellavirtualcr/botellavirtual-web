@@ -29,7 +29,12 @@ a:hover{opacity:.88}
 .steps::-webkit-scrollbar{display:none}
 .steps>.glass{flex:0 0 86%!important;scroll-snap-align:center}
 .steps:focus-visible{outline:2px solid #4CB80C;outline-offset:2px}
-.car-dots{display:flex;justify-content:center;margin-top:6px}
+.car-dots{display:flex;justify-content:center;align-items:center;gap:4px;margin-top:6px}
+.car-dots .car-arrow{width:44px;height:44px;border-radius:50%;border:1px solid rgba(76,184,12,.45);background:rgba(76,184,12,.08);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;margin:0 6px;transition:opacity .2s,background .2s}
+.car-dots .car-arrow::before{display:none}
+.car-dots .car-arrow svg{width:18px;height:18px;stroke:#4CB80C;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.car-dots .car-arrow:active{background:rgba(76,184,12,.25)}
+.car-dots .car-arrow[disabled]{opacity:.3;cursor:default}
 .car-dots button{position:relative;width:44px;height:44px;border:0;background:transparent;cursor:pointer}
 .car-dots button::before{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:8px;background:rgba(255,255,255,.28);transition:width .2s,margin .2s,background .2s}
 .car-dots button.on::before{width:24px;margin-left:-12px;background:#4CB80C}
