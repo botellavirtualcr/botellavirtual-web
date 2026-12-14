@@ -29,31 +29,57 @@ a:hover{opacity:.88}
 @supports (animation-timeline:scroll()){.stickynav{animation:navshrink linear both;animation-timeline:scroll(root);animation-range:0 160px}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.bvnav-in{max-width:1120px;margin:0 auto;padding:var(--navpad,18px) 32px;display:flex;align-items:center;justify-content:space-between;gap:8px 22px}
+.bvnav-logo{display:block;color:inherit;text-decoration:none}
+.bvnav-links{display:flex;align-items:center;gap:0 22px;font-size:15px;font-weight:500}
+.bvl{display:block;padding:14px 0 12px;text-decoration:none}
+.bvnav-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid #4CB80C;color:#4CB80C;font-weight:600;font-size:14px;white-space:nowrap;text-decoration:none}
+.bvnav-t{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.bvnav-btn{display:none;flex:none;width:48px;height:48px;border-radius:12px;border:1px solid rgba(76,184,12,.45);background:rgba(76,184,12,.08);cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.bvnav-btn i{display:block;width:22px;height:2px;border-radius:2px;background:#F4F7F2;transition:transform .2s,opacity .2s}
+.bvnav-t:focus-visible + .bvnav-btn{outline:2px solid #4CB80C;outline-offset:2px}
+.bvnav-t:checked + .bvnav-btn i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.bvnav-t:checked + .bvnav-btn i:nth-child(2){opacity:0}
+.bvnav-t:checked + .bvnav-btn i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media (max-width:900px){
+.bvnav-in{flex-wrap:wrap;padding-left:20px;padding-right:20px}
+.bvnav-btn{display:flex}
+.bvnav-links,.bvnav-cta{display:none}
+.bvnav-t:checked ~ .bvnav-links{display:flex;flex-direction:column;align-items:stretch;gap:0;width:100%;order:3;padding:6px 0 4px;font-size:17px}
+.bvnav-t:checked ~ .bvnav-cta{display:flex;width:100%;order:4;margin:6px 0 10px}
+.bvl{padding:14px 4px!important;border-bottom:1px solid rgba(255,255,255,.08)!important}
+.bvl[aria-current="page"]{color:#4CB80C!important}
+}
+</style>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>html{background:#030504}body{margin:0;background:#030504}</style>
 </head>
 <body>
 <div style="width:100%;position:relative;overflow-x:clip;background:#030504;color:#F4F7F2;font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.55">
 <div class="stickynav"><div style="width:100%;font-family:Inter,system-ui,sans-serif;color:#F4F7F2;border-bottom:1px solid rgba(76,184,12,.14)">
-<div style="max-width:1120px;margin:0 auto;padding:var(--navpad,18px) 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 22px">
-<a href="index.html" style="display:block;color:inherit;text-decoration:none"><img src="assets/1d8d0f782a2d5975264b6d7bcfba8b7c.png" alt="Botellavirtual, tus envases en tu bolsillo" style="display:block;height:var(--logoh,60px);width:auto"></a>
-<div style="display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;font-size:15px;font-weight:500">
+<nav class="bvnav-in" aria-label="Principal">
+<a class="bvnav-logo" href="index.html"><img src="assets/1d8d0f782a2d5975264b6d7bcfba8b7c.png" alt="Botellavirtual, tus envases en tu bolsillo" style="display:block;height:var(--logoh,60px);width:auto"></a>
+<input class="bvnav-t" type="checkbox" id="bvnav-t" aria-label="Abrir o cerrar el menú">
+<label class="bvnav-btn" for="bvnav-t" aria-hidden="true"><i></i><i></i><i></i></label>
+<div class="bvnav-links">
 
-<a href="index.html" style="display:block;padding:14px 0 12px;color:#B3C2B0;text-decoration:none;border-bottom:2px solid transparent">Inicio</a>
+<a class="bvl" href="index.html" aria-current="false" style="color:#B3C2B0;border-bottom:2px solid transparent">Inicio</a>
 
-<a href="la-app.html" style="display:block;padding:14px 0 12px;color:#B3C2B0;text-decoration:none;border-bottom:2px solid transparent">La App</a>
+<a class="bvl" href="la-app.html" aria-current="false" style="color:#B3C2B0;border-bottom:2px solid transparent">La App</a>
 
-<a href="maquinas.html" style="display:block;padding:14px 0 12px;color:#FFFFFF;text-decoration:none;border-bottom:2px solid #4CB80C">Máquinas</a>
+<a class="bvl" href="maquinas.html" aria-current="page" style="color:#FFFFFF;border-bottom:2px solid #4CB80C">Máquinas</a>
 
-<a href="comercios.html" style="display:block;padding:14px 0 12px;color:#B3C2B0;text-decoration:none;border-bottom:2px solid transparent">Comercios</a>
+<a class="bvl" href="comercios.html" aria-current="false" style="color:#B3C2B0;border-bottom:2px solid transparent">Comercios</a>
 
-<a href="impacto.html" style="display:block;padding:14px 0 12px;color:#B3C2B0;text-decoration:none;border-bottom:2px solid transparent">Impacto</a>
+<a class="bvl" href="impacto.html" aria-current="false" style="color:#B3C2B0;border-bottom:2px solid transparent">Impacto</a>
 
-<a href="https://botellavirtual.com/blog" style="display:block;padding:14px 0 12px;color:#B3C2B0;text-decoration:none;border-bottom:2px solid transparent">Blog</a>
+<a class="bvl" href="https://botellavirtual.com/blog" aria-current="false" style="color:#B3C2B0;border-bottom:2px solid transparent">Blog</a>
 
 </div>
-<a href="contacto.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid #4CB80C;color:#4CB80C;font-weight:600;font-size:14px;white-space:nowrap;text-decoration:none">Solicitá una demostración</a>
-</div>
+<a class="bvnav-cta" href="contacto.html">Solicitá una demostración</a>
+</nav>
 </div></div>
 
 <div style="position:relative">
