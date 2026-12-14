@@ -41,13 +41,13 @@
  ],
  [
   "¿Qué envases acepta?",
-  "Entrega directa en el establecimiento:\n- Botella de cerveza de vidrio de 1 litro\n- Botella de cerveza de vidrio de 355 ml\n- Envase plástico de refrescos gaseosos de 2.5 litros\n- Garrafón de agua de 18.9 litros\n\nEn las máquinas receptoras se aceptan los tres primeros (el garrafón no).",
-  "envases acepta aceptan tipos botella cerveza vidrio refresco gaseosa plastico garrafon agua litro 355 2.5 18 cuales"
+  "Entrega directa en el establecimiento:\n- Botella de cerveza de vidrio de 1 litro\n- Botella de cerveza de vidrio de 355 ml\n- Envase plástico de refrescos gaseosos de 2.5 litros\n- Bidón o garrafón de agua de 18.9 litros\n\nEn las máquinas receptoras se aceptan los tres primeros (el bidón o garrafón no).",
+  "envases acepta aceptan tipos botella cerveza vidrio refresco gaseosa plastico garrafon bidon agua litro 355 2.5 18 18.9 cuales"
  ],
  [
   "¿Y las máquinas, qué envases aceptan?",
-  "Las máquinas receptoras aceptan botella de cerveza de vidrio de 1 litro, botella de cerveza de vidrio de 355 ml y envases plásticos de refrescos gaseosos de 2.5 litros. El garrafón de agua se entrega directamente en el establecimiento.",
-  "maquinas rvm aceptan envases garrafon cuales reciben"
+  "Las máquinas receptoras aceptan botella de cerveza de vidrio de 1 litro, botella de cerveza de vidrio de 355 ml y envases plásticos de refrescos gaseosos de 2.5 litros. El bidón o garrafón de agua de 18.9 litros se entrega directamente en el establecimiento.",
+  "maquinas rvm aceptan envases garrafon bidon cuales reciben"
  ],
  [
   "¿Puedo registrar cualquier botella?",
