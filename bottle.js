@@ -386,8 +386,8 @@
  ],
  [
   "¿Cómo contacto a Botellavirtual?",
-  "Correo: contacto@botellavirtual.com. WhatsApp: +506 8393-7477. Sitio: www.botellavirtual.com.",
-  "contacto contactar contactarlos telefono whatsapp correo email escribir hablar llamar comunicar numero"
+  "Correo: contacto@botellavirtual.com. WhatsApp: +506 8393-7477. Sitio: www.botellavirtual.com. Según el sitio, la ubicación es Escazú, San José, San Rafael, Costa Rica.",
+  "contacto contactar contactarlos ubicacion direccion oficina donde estan telefono whatsapp correo email escribir hablar llamar comunicar numero"
  ],
  [
   "¿Cuál es el horario de atención?",
@@ -438,6 +438,71 @@
   "¿Qué pasa si cierra un comercio o un productor deja la red?",
   "No hay reglas de continuidad, sustitución o compensación confirmadas. Consultá a soporte; no se promete efectivo ni equivalencias automáticas. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
   "cierra comercio productor deja la red cierre sale de la red continuidad compensacion"
+ ],
+ [
+  "¿Qué problema resuelve Botellavirtual?",
+  "Evita tener que almacenar, transportar y cargar envases retornables: una vez registrados, tus Envases Virtuales quedan en tu cuenta y los usás cuando quieras.",
+  "problema resuelve almacenar transportar cargar guardar espacio ventaja beneficio comodidad para que sirve"
+ ],
+ [
+  "¿Cómo funciona Botellavirtual?",
+  "1. Comprás productos en envases retornables.\n2. Entregás los envases vacíos a un comercio habilitado (al personal o en una máquina receptora).\n3. Los envases quedan registrados en tu cuenta como Envases Virtuales (si usás máquina, escaneás con la app el tiquete que imprime).\n4. Los usás desde la aplicación cuando quieras, en la red participante.",
+  "como funciona pasos proceso usar empezar funcionamiento resumen"
+ ],
+ [
+  "¿Necesito llevar las botellas para usarlas?",
+  "No. Una vez que tus envases están registrados como Envases Virtuales en tu cuenta, ya no tenés que volver a transportar las botellas físicas.",
+  "llevar botellas usarlas cargar transportar fisicas necesito llevar"
+ ],
+ [
+  "Entrego hoy mis envases y los necesito dentro de un mes, ¿qué pasa?",
+  "Tus Envases Virtuales permanecen en tu cuenta, sin fecha de vencimiento, hasta que decidas usarlos.",
+  "entrego hoy necesito dentro de un mes despues luego esperar guardados cuenta mas adelante"
+ ],
+ [
+  "¿Puedo ver mi historial de movimientos?",
+  "Sí. Según el sitio, la aplicación registra tus devoluciones, usos y envíos en el historial, y podés consultarlo desde el celular. Cuando tengas acceso habilitado a la app podés ver ahí cada movimiento.",
+  "historial movimientos consultar registro devoluciones usos envios cuando use un envase transparencia"
+ ],
+ [
+  "¿Cómo se ve mi impacto en la app?",
+  "La sección Impacto del sitio muestra, con datos de ejemplo de una cuenta de prueba, indicadores como materia prima, agua, energía y envases retornables utilizados. Por ahora no se afirman ahorros ambientales sin mediciones verificadas.",
+  "impacto ambiental calcula agua energia materia prima co2 emisiones ahorro medir indicadores ejemplo cuenta prueba"
+ ],
+ [
+  "¿Por qué es importante reutilizar envases?",
+  "Porque Botellavirtual facilita la participación en sistemas de reutilización de envases retornables, en lugar de tratarlos como cualquier residuo. No se afirman cifras de ahorro mientras no existan mediciones verificadas.",
+  "importante reutilizar reutilizacion planeta ambiente sostenible economia circular por que"
+ ],
+ [
+  "Voy para la playa, ¿cómo me ayuda?",
+  "Antes de salir podés entregar tus envases vacíos en un comercio habilitado y quedan registrados como Envases Virtuales en tu cuenta. Así viajás sin cargar botellas y, al volver, los usás desde la app en la red participante.",
+  "playa paseo viaje vacaciones caso ejemplo salir viajar"
+ ],
+ [
+  "Tengo muchas botellas guardadas, ¿qué hago?",
+  "Si son envases retornables de un productor participante, llevalos a un comercio habilitado y entregalos al personal o en una máquina receptora. Quedan registrados como Envases Virtuales y ya no tenés que seguir guardándolos. Revisá antes que sean formatos aceptados y estén limpios.",
+  "muchas botellas guardadas pila casa espacio acumuladas bodega almacenadas"
+ ],
+ [
+  "¿Qué es y qué ofrece la app?",
+  "La app permite ver tus Envases Virtuales, usarlos en la red participante, enviarlos a otras personas, consultar tu historial e impacto. Por ahora no está disponible públicamente para descargar; para saber cómo acceder, consultá a soporte (contacto@botellavirtual.com o WhatsApp +506 8393-7477).",
+  "app aplicacion celular movil ofrece funciones que es pantallas inventario tiquete historial"
+ ],
+ [
+  "¿Ofrecen API o integración para la app de mi comercio?",
+  "El sitio presenta una integración flexible (API) para sumar la Retornabilidad Digital a la app propia del comercio, además de máquinas receptoras. La compatibilidad, el alcance y los plazos se evalúan según cada caso: escribinos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "api integracion app propia aplicacion comercio supermercado integrar sumar retornabilidad digital tecnologia desarrolladores"
+ ],
+ [
+  "¿Qué hacen las máquinas receptoras?",
+  "Reciben los envases retornables aceptados, identifican y contabilizan cada uno y generan un tiquete con el resultado de la devolución. Ese tiquete físico se escanea con la app para pasar los envases a tu cuenta. Botellavirtual tiene experiencia en recepción automatizada desde 2012.",
+  "maquinas receptoras rvm que hacen funcionan tiquete identifican contabilizan automatizar para que sirven"
+ ],
+ [
+  "¿Tienen redes sociales o blog?",
+  "El sitio tiene enlaces a sus redes y a su blog en el menú y el pie de página. Para consultas puntuales escribí a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "redes sociales facebook instagram linkedin tiktok youtube blog siguenos"
  ]
 ];
   var API = (window.BOTTLE_CONFIG && window.BOTTLE_CONFIG.apiUrl) || '';
