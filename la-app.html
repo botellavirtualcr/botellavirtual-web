@@ -28,6 +28,22 @@ a:hover{opacity:.88}
 @keyframes navshrink{to{--logoh:38px;--navpad:8px}}
 .stickynav{position:sticky;top:0;z-index:50;background:rgba(3,5,4,.82);backdrop-filter:blur(14px)}
 @supports (animation-timeline:scroll()){.stickynav{animation:navshrink linear both;animation-timeline:scroll(root);animation-range:0 160px}}
+.car-dots{display:none}
+@media (max-width:760px){
+.steps{flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px!important;margin:0 -32px;padding:0 32px 8px;scroll-padding:0 32px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.steps::-webkit-scrollbar{display:none}
+.steps>*{flex:0 0 72%!important;max-width:280px!important;scroll-snap-align:center}
+.steps:focus-visible{outline:2px solid #4CB80C;outline-offset:2px}
+.car-dots{display:flex;justify-content:center;align-items:center;gap:4px;margin-top:6px}
+.car-dots .car-arrow{width:44px;height:44px;border-radius:50%;border:1px solid rgba(76,184,12,.45);background:rgba(76,184,12,.08);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;margin:0 6px;transition:opacity .2s,background .2s}
+.car-dots .car-arrow::before{display:none}
+.car-dots .car-arrow svg{width:18px;height:18px;stroke:#4CB80C;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.car-dots .car-arrow:active{background:rgba(76,184,12,.25)}
+.car-dots .car-arrow[disabled]{opacity:.3;cursor:default}
+.car-dots button{position:relative;width:44px;height:44px;border:0;background:transparent;cursor:pointer}
+.car-dots button::before{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:8px;background:rgba(255,255,255,.28);transition:width .2s,margin .2s,background .2s}
+.car-dots button.on::before{width:24px;margin-left:-12px;background:#4CB80C}
+}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -104,7 +120,7 @@ body{margin:0}
 <div style="max-width:1120px;margin:0 auto;padding:40px 32px 40px">
 <p style="margin:0 0 16px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#4CB80C">// Pantallas reales</p>
 <h2 style="margin:0 0 56px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,4.5vw,52px);line-height:1.08;letter-spacing:-.03em;max-width:720px">Así se ve por dentro.</h2>
-<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:40px 24px">
+<div class="steps" data-carousel role="region" aria-label="Pantallas reales de la App" tabindex="0" style="display:flex;flex-wrap:wrap;justify-content:center;gap:40px 24px">
 <div style="flex:1 1 200px;max-width:230px"><figure style="margin:0;width:100%;display:flex;flex-direction:column;align-items:center;gap:16px">
 <div style="width:100%;max-width:230px;box-sizing:border-box;padding:7px;border-radius:34px;background:#0B110A;border:2px solid rgba(76,184,12,.38);box-shadow:0 0 60px rgba(76,184,12,.22),0 30px 60px rgba(0,0,0,.6);transform:rotate(0deg)">
 <img src="assets/cde491b553d68533c6542482e413a381.jpg" alt="Menú principal de la App con puntos y envases" style="display:block;width:100%;height:auto;aspect-ratio:717/1600;object-fit:cover;border-radius:27px">
