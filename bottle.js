@@ -253,6 +253,11 @@
   "¿Qué página es para empresas y cuál para máquinas?",
   "Empresas reúne las soluciones empresariales (segmentos, beneficios, integración e implementación). Automatización explica las máquinas receptoras: cómo operan, qué envases reciben y la venta o alquiler de equipos.",
   "diferencia empresas automatizacion paginas maquinas comercios cual donde"
+ ],
+ [
+  "¿Qué envases puedo gestionar en la App?",
+  "En la App podés acumular, utilizar y transferir tus Envases Virtuales de estos formatos, según los productores participantes y los comercios habilitados de la red: cerveza de vidrio de 1 litro, cerveza de vidrio de 350 ml, refresco gaseoso plástico retornable de 2.5 L (de productores participantes) y bidón de agua de 18.9 L. El bidón se gestiona en la App y se devuelve directamente en los comercios habilitados.",
+  "envases gestionar app formatos acumular utilizar transferir cuales que puedo manejar cerveza refresco bidon agua virtuales productores participantes"
  ]
 ];
   var API = (window.BOTTLE_CONFIG && window.BOTTLE_CONFIG.apiUrl) || '';

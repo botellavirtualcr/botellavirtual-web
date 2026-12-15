@@ -36,6 +36,12 @@ a:hover{opacity:.88}
 .steps.wide{padding-top:14px}
 .steps.wide>*{flex:0 0 86%!important;max-width:none!important}
 .steps:focus-visible{outline:2px solid #4CB80C;outline-offset:2px}
+.envs{flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px!important;margin:0 -32px;padding:0 32px 8px;scroll-padding:0 32px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.envs::-webkit-scrollbar{display:none}
+.envs>.glass{flex:0 0 78%!important;scroll-snap-align:center}
+.envs:focus-visible{outline:2px solid #4CB80C;outline-offset:2px}
+.envhead{flex-direction:column;align-items:flex-start!important;gap:16px!important}
+.envhead>div{border-left:0!important;padding-left:0!important}
 .car-dots{display:flex;justify-content:center;align-items:center;gap:4px;margin-top:6px}
 .car-dots .car-arrow{width:44px;height:44px;border-radius:50%;border:1px solid rgba(76,184,12,.45);background:rgba(76,184,12,.08);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;margin:0 6px;transition:opacity .2s,background .2s}
 .car-dots .car-arrow::before{display:none}
@@ -166,6 +172,17 @@ body{margin:0}
 
 </figure></div>
 </div>
+</div>
+
+<!-- ENVASES EN LA APP -->
+<div style="max-width:1120px;margin:0 auto;padding:40px 32px 24px">
+<div class="envhead" style="display:flex;align-items:center;gap:22px;margin-bottom:36px">
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true" style="flex:none"><circle cx="32" cy="32" r="29" stroke="#4CB80C" stroke-width="4"/><path d="M29 15h6v6l3 5v21a3 3 0 0 1-3 3h-6a3 3 0 0 1-3-3V26l3-5v-6Z" fill="#4CB80C"/></svg>
+<div style="border-left:1px solid rgba(255,255,255,.18);padding-left:22px;min-width:0">
+<h2 style="margin:0 0 12px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(28px,4vw,44px);line-height:1.1;letter-spacing:-.03em;color:#F4F7F2">Envases que podés gestionar en la App</h2>
+<p style="margin:0;color:#BFCABC;font-size:18px;max-width:760px">Acumulá, utilizá y transferí tus Envases Virtuales de los siguientes formatos, según los productores participantes y los comercios habilitados de nuestra red.</p>
+</div></div>
+<div class="envs" data-carousel="envase" role="region" aria-label="Envases que podés gestionar en la App" tabindex="0" style="display:flex;flex-wrap:wrap;gap:20px"><div class="glass" style="flex:1 1 240px;padding:28px;border-radius:24px;flex-basis:150px"><img src="assets/4cde9830aab3d887757154c27b0137b2.jpg" alt="Botella de cerveza de vidrio de 1 litro" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px;border:1px solid rgba(76,184,12,.3);margin-bottom:18px"><h3 style="color:#F4F7F2;margin:0 0 8px;font-family:'Space Grotesk',sans-serif;font-size:22px;line-height:1.2">Cerveza 1 litro</h3><p style="margin:0;color:#BFCABC;font-size:16px">Botella de cerveza de vidrio de 1 litro.</p></div><div class="glass" style="flex:1 1 240px;padding:28px;border-radius:24px;flex-basis:150px"><img src="assets/6a8a3b92661ed7c8754abf1ed7037479.jpg" alt="Botella de cerveza de vidrio de 350 ml" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px;border:1px solid rgba(76,184,12,.3);margin-bottom:18px"><h3 style="color:#F4F7F2;margin:0 0 8px;font-family:'Space Grotesk',sans-serif;font-size:22px;line-height:1.2">Cerveza 350 ml</h3><p style="margin:0;color:#BFCABC;font-size:16px">Botella de cerveza de vidrio de 350 ml.</p></div><div class="glass" style="flex:1 1 240px;padding:28px;border-radius:24px;flex-basis:150px"><img src="assets/eff3b486f906038ed0b33d916004f2ad.jpg" alt="Envases plásticos retornables de refresco gaseoso" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px;border:1px solid rgba(76,184,12,.3);margin-bottom:18px"><h3 style="color:#F4F7F2;margin:0 0 8px;font-family:'Space Grotesk',sans-serif;font-size:22px;line-height:1.2">Refrescos gaseosos</h3><p style="margin:0;color:#BFCABC;font-size:16px">Envase plástico retornable de refresco gaseoso de 2.5 L, de productores participantes.</p></div><div class="glass" style="flex:1 1 240px;padding:28px;border-radius:24px;flex-basis:150px"><img src="assets/59ef1845545c10f820c02b7bf332b468.jpg" alt="Bidón plástico de agua de 18.9 litros" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px;border:1px solid rgba(76,184,12,.3);margin-bottom:18px"><h3 style="color:#F4F7F2;margin:0 0 8px;font-family:'Space Grotesk',sans-serif;font-size:22px;line-height:1.2">Agua 18.9 L</h3><p style="margin:0;color:#BFCABC;font-size:16px">Bidón plástico de agua de 18.9 litros. Se gestiona en la App y se devuelve directamente en los comercios habilitados.</p></div></div>
 </div>
 
 <!-- UTILIZA -->
