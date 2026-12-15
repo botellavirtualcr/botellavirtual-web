@@ -52,7 +52,7 @@
  [
   "¿Dónde puedo usar mis Envases Virtuales?",
   "En los comercios de la red Botellavirtual (comercios adheridos a la red). El sitio no detalla una lista de comercios.",
-  "donde usar uso utilizo utilizar usarlos gasto comercios red adheridos supermercados aceptan lugares donde uso"
+  "donde usar uso utilizo utilizar usarlos gasto comercios red adheridos supermercados lugares canjear donde uso"
  ],
  [
   "¿Puedo enviar envases a otra persona?",
@@ -197,7 +197,7 @@
  [
   "¿Qué envases se pueden devolver?",
   "Según el sitio: botella de cerveza de vidrio de 1 litro, botella de cerveza de vidrio de 350 ml, envase plástico retornable de refresco gaseoso de 2.5 L (de productores participantes) y bidón plástico de agua de 18.9 L. Los bidones de 18.9 L se reciben directamente en los comercios habilitados, no en las máquinas receptoras.",
-  "envases compatibles aceptan reciben botella cerveza vidrio litro 350 refresco gaseoso plastico bidon agua 18.9 tipos"
+  "envases compatibles aceptan acepta reciben recibe botella botellas cerveza vidrio litro 350 refresco gaseoso plastico bidon agua 18.9 tipos cuales que puedo usar utilizar devolver sirven valen funcionan formatos lista permitidos admiten"
  ],
  [
   "¿Venden o alquilan las máquinas?",
@@ -275,8 +275,14 @@ function bvBuild(kb) {
 /* Búsqueda: coincidencia exacta ponderada por rareza (con tope), más peso si la palabra está en la pregunta del tema,
    más coincidencia por raíz (prefijo). Un tema solo es "aceptable" si coinciden al menos 2 palabras de la consulta
    o si la única palabra útil de la consulta coincide. */
+/* Intenciones frecuentes: "qué/cuáles envases..." pregunta por los envases compatibles, aunque lleve el verbo "usar". */
+function bvExpand(q) {
+  var n = norm(q);
+  if (/\b(que|cuales|cual|con que)\s+(\w+\s+){0,2}(envases|botellas|bidones|tamanos|formatos|marcas|latas)\b/.test(n) && !/\b(donde|comercios?|lugares)\b/.test(n)) return q + ' compatibles aceptan';
+  return q;
+}
 function bvRank(q, k) {
-  var t = bvTok(q), out = [];
+  var t = bvTok(bvExpand(q)), out = [];
   BV_IDX.forEach(function (x) {
     var s = 0, hits = 0, tt = x.tt || (x.tt = new Set(bvTok(x.e[0]))), tm = 0;
     t.forEach(function (w) {
