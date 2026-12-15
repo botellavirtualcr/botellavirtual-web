@@ -570,7 +570,7 @@
     '.bv-send{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:#4CB80C;color:#031004;cursor:pointer;display:flex;align-items:center;justify-content:center}.bv-send:disabled{opacity:.5;cursor:default}' +
     '.bv-foot{flex:none;padding:0 16px 12px;background:#060A05;font-size:11.5px;line-height:1.45;color:#9DB09A}.bv-foot a{color:#4CB80C;font-weight:600;text-decoration:none}' +
     '#bv-root button:focus-visible,#bv-root input:focus-visible{outline:2px solid #4CB80C;outline-offset:2px}' +
-    '@media (max-width:520px){.bv-label{display:none}.bv-orb{width:68px;height:68px}}' +
+    '@media (max-width:520px){.bv-label{padding:9px 30px 9px 14px;max-width:calc(100vw - 110px)}.bv-label b{font-size:14px}.bv-label span{font-size:12px;line-height:1.25}.bv-orb{width:68px;height:68px}}' +
     '@media (prefers-reduced-motion:reduce){.bv-glow,.bv-spin,.bv-pulse,.bv-hint,.bv-panel,.bv-d{animation:none}}';
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
