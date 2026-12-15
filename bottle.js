@@ -106,7 +106,7 @@
  ],
  [
   "¿Qué envases acepta una máquina receptora?",
-  "Según el sitio, las máquinas reciben botellas de cerveza de vidrio de 1 litro y de 350 ml, y envases plásticos retornables de refresco gaseoso de 2.5 L (de productores participantes). Los bidones de agua de 18.9 L no van a las máquinas: se reciben directamente en los comercios habilitados. Para otros formatos: Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
+  "Según el sitio, las máquinas reciben botellas de cerveza de vidrio de 1 litro y de 350 ml, y envases plásticos retornables de refresco gaseoso de 2.5 L (de productores participantes). El bidón de agua de 18.9 L no lo gestionan las máquinas: se gestiona en la App y se devuelve directamente en los comercios habilitados. Para otros formatos: Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
   "que envases acepta botellas latas vidrio plastico garrafon tamano tipos marcas recibe maquina acepta latas"
  ],
  [
@@ -196,7 +196,7 @@
  ],
  [
   "¿Qué envases se pueden devolver?",
-  "Según el sitio: botella de cerveza de vidrio de 1 litro, botella de cerveza de vidrio de 350 ml, envase plástico retornable de refresco gaseoso de 2.5 L (de productores participantes) y bidón plástico de agua de 18.9 L. Los bidones de 18.9 L se reciben directamente en los comercios habilitados, no en las máquinas receptoras.",
+  "Según el sitio: botella de cerveza de vidrio de 1 litro, botella de cerveza de vidrio de 350 ml, envase plástico retornable de refresco gaseoso de 2.5 L (de productores participantes) y bidón plástico de agua de 18.9 L. Las máquinas receptoras reciben los tres primeros; el bidón de 18.9 L no lo gestionan las máquinas: se gestiona en la App y se devuelve directamente en los comercios habilitados.",
   "envases compatibles aceptan acepta reciben recibe botella botellas cerveza vidrio litro 350 refresco gaseoso plastico bidon agua 18.9 tipos cuales que puedo usar utilizar devolver sirven valen funcionan formatos lista permitidos admiten"
  ],
  [
