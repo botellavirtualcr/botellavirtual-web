@@ -8,7 +8,7 @@
 
 // Carrusel en celular: flechas y puntos para los elementos con data-carousel.
 document.querySelectorAll('[data-carousel]').forEach(function (c) {
-  var items = Array.prototype.slice.call(c.children), cur = 0;
+  var items = Array.prototype.slice.call(c.children), cur = 0, W = c.getAttribute('data-carousel') || 'paso', Wc = W.charAt(0).toUpperCase() + W.slice(1);
   var bar = document.createElement('div'); bar.className = 'car-dots';
   function go(n) {
     n = Math.max(0, Math.min(items.length - 1, n));
@@ -17,7 +17,7 @@ document.querySelectorAll('[data-carousel]').forEach(function (c) {
   }
   function arrow(dir) {
     var a = document.createElement('button'); a.type = 'button'; a.className = 'car-arrow';
-    a.setAttribute('aria-label', dir < 0 ? 'Paso anterior' : 'Paso siguiente');
+    a.setAttribute('aria-label', dir < 0 ? Wc + ' anterior' : Wc + ' siguiente');
     a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + (dir < 0 ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7') + '"/></svg>';
     a.addEventListener('click', function () { pause(); go(cur + dir); });
     return a;
@@ -25,7 +25,7 @@ document.querySelectorAll('[data-carousel]').forEach(function (c) {
   var prev = arrow(-1), next = arrow(1);
   bar.appendChild(prev);
   var btns = items.map(function (it, i) {
-    var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Ir al paso ' + (i + 1));
+    var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Ir al ' + W + ' ' + (i + 1));
     b.addEventListener('click', function () { pause(); go(i); });
     bar.appendChild(b); return b;
   });
