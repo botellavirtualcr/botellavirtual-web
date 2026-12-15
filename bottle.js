@@ -186,7 +186,7 @@
  ],
  [
   "¿Qué trayectoria tiene Botellavirtual?",
-  "Desde 2012 desarrollamos e implementamos sistemas automatizados de recepción de envases, con más de 53 implementaciones, 14 años de experiencia y reconocimiento a la innovación (Cámara de Industrias de Costa Rica, 2012). En 2019 se lanzó Botellavirtual, Retornabilidad Digital. No nació como una aplicación móvil, sino de años de experiencia en tecnologías de recepción de envases.",
+  "Desde 2012 desarrollamos e implementamos sistemas automatizados de recepción de envases, con más de 53 implementaciones, 14 años de experiencia y reconocimiento a la innovación (Cámara de Industrias de Costa Rica, 2012). En 2019 se lanzó Botellavirtual, Retornabilidad Digital. Botellavirtual nace en 2019 como resultado de los conocimientos y la experiencia adquiridos desde 2012 en tecnologías de recepción de envases, dando origen a nuestra propia tecnología de Retornabilidad Digital.",
   "trayectoria experiencia años implementaciones 53 2012 2019 historia reconocimiento camara industrias nació origen empresa"
  ],
  [
@@ -196,7 +196,7 @@
  ],
  [
   "¿Qué envases se pueden devolver?",
-  "Según el sitio: botella de cerveza de vidrio de 1 litro, botella de cerveza de vidrio de 350 ml, envase plástico retornable de refresco gaseoso de 2.5 L (todas las marcas) y bidón plástico de agua de 18.9 L.",
+  "Según el sitio: botella de cerveza de vidrio de 1 litro, botella de cerveza de vidrio de 350 ml, envase plástico retornable de refresco gaseoso de 2.5 L (de productores participantes) y bidón plástico de agua de 18.9 L. Los bidones de 18.9 L se reciben directamente en los comercios habilitados, no en las máquinas receptoras.",
   "envases compatibles aceptan reciben botella cerveza vidrio litro 350 refresco gaseoso plastico bidon agua 18.9 tipos"
  ],
  [
