@@ -203,6 +203,21 @@
   "¿Venden o alquilan las máquinas?",
   "Sí: ofrecemos venta de máquinas (adquisición de equipos para su operación) y alquiler de máquinas (una modalidad flexible de implementación), para supermercados, comercios, productores y distribuidores de bebidas. Podés pedir una propuesta comercial desde el sitio: Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
   "venta alquiler maquinas comprar rentar adquirir propuesta comercial equipos precio supermercados"
+ ],
+ [
+  "¿A qué empresas está dirigida Botellavirtual?",
+  "A comercios (supermercados, cadenas comerciales, tiendas de conveniencia y pulperías), productores de bebidas (cervecerías, embotelladoras) y distribuidores (distribución y logística de bebidas). Una tecnología para diferentes necesidades.",
+  "segmentos empresas dirigida comercios productores distribuidores supermercados cervecerias embotelladoras pulperias logistica clientes"
+ ],
+ [
+  "¿Qué beneficios ofrece a las empresas?",
+  "Gestión digital de envases, mejor experiencia del consumidor, información para la toma de decisiones (indicadores y reportes), integración tecnológica con sistemas y aplicaciones empresariales, flexibilidad operativa (recepción manual, automatizada o híbrida) y economía circular.",
+  "beneficios empresas oportunidades negocio ventajas gestion digital indicadores reportes economia circular flexibilidad"
+ ],
+ [
+  "¿Funciona fuera de Costa Rica?",
+  "Botellavirtual es tecnología costarricense con visión internacional: está diseñada para adaptarse a diferentes mercados, formatos de Envases Retornables y necesidades comerciales. Trabajamos con empresas interesadas en incorporar la Retornabilidad Digital a sus operaciones nacionales e internacionales.",
+  "internacional exterior fuera mercados paises extranjero costarricense alcance"
  ]
 ];
   var API = (window.BOTTLE_CONFIG && window.BOTTLE_CONFIG.apiUrl) || '';
