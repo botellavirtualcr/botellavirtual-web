@@ -183,6 +183,26 @@
   "¿Me pueden dar el código o la arquitectura de Botellavirtual?",
   "No. El código, la arquitectura y los desarrollos de Botellavirtual están protegidos por propiedad intelectual y la información que se comparte no implica cesión de derechos ni licencia. Para autorizaciones o licenciamiento: contacto@botellavirtual.com.",
   "codigo fuente arquitectura algoritmo copiar clonar replicar tecnologia secreto"
+ ],
+ [
+  "¿Qué trayectoria tiene Botellavirtual?",
+  "Desde 2012 desarrollamos e implementamos sistemas automatizados de recepción de envases, con más de 53 implementaciones, 14 años de experiencia y reconocimiento a la innovación (Cámara de Industrias de Costa Rica, 2012). En 2019 se lanzó Botellavirtual, Retornabilidad Digital. No nació como una aplicación móvil, sino de años de experiencia en tecnologías de recepción de envases.",
+  "trayectoria experiencia años implementaciones 53 2012 2019 historia reconocimiento camara industrias nació origen empresa"
+ ],
+ [
+  "¿Qué modalidades de recepción ofrecen?",
+  "Recepción manual (atención directa en el establecimiento comercial), recepción automatizada (mediante máquinas receptoras de envases) y recepción híbrida (integración de ambas). Una misma tecnología: Botellavirtual.",
+  "modalidades modalidad recepcion manual automatizada hibrida adapta operacion negocio"
+ ],
+ [
+  "¿Qué envases se pueden devolver?",
+  "Según el sitio: botella de cerveza de vidrio de 1 litro, botella de cerveza de vidrio de 350 ml, envase plástico retornable de refresco gaseoso de 2.5 L (todas las marcas) y bidón plástico de agua de 18.9 L.",
+  "envases compatibles aceptan reciben botella cerveza vidrio litro 350 refresco gaseoso plastico bidon agua 18.9 tipos"
+ ],
+ [
+  "¿Venden o alquilan las máquinas?",
+  "Sí: ofrecemos venta de máquinas (adquisición de equipos para su operación) y alquiler de máquinas (una modalidad flexible de implementación), para supermercados, comercios, productores y distribuidores de bebidas. Podés pedir una propuesta comercial desde el sitio: Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
+  "venta alquiler maquinas comprar rentar adquirir propuesta comercial equipos precio supermercados"
  ]
 ];
   var API = (window.BOTTLE_CONFIG && window.BOTTLE_CONFIG.apiUrl) || '';
