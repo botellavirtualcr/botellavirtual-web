@@ -72,7 +72,7 @@
  [
   "¿Dónde descargo la App?",
   "No tengo esa información confirmada: el sitio no indica dónde ni cuándo descargar la App. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
-  "descargar descargo instalar play store app store link bajar disponible"
+  "descargar descargo instalar play store app store link bajar disponible iphone android ios apps tienda celular"
  ],
  [
   "¿Qué beneficios tiene para el consumidor?",
@@ -101,12 +101,12 @@
  ],
  [
   "¿Cómo operan las máquinas receptoras?",
-  "En tres pasos: 1) Reciben los envases retornables que entregan tus clientes. 2) Los identifican y contabilizan: reconocen cada envase y llevan la cuenta de forma automática. 3) Generan un tiquete con el resultado de la devolución. Del envase al tiquete, en segundos.",
-  "operan funcionan maquina pasos reconoce cuenta tiquete segundos"
+  "En cuatro pasos: 1) Reciben los envases retornables que entregan tus clientes. 2) Los identifican y contabilizan: reconocen cada envase y llevan la cuenta de forma automática. 3) Generan un tiquete con el resultado de la devolución. 4) Escaneás el tiquete con la App para agregar los envases a tu cuenta. Del envase al tiquete, en segundos.",
+  "operan funcionan maquina pasos cuatro reconoce cuenta tiquete segundos escanear app"
  ],
  [
   "¿Qué envases acepta una máquina receptora?",
-  "El sitio indica que la máquina recibe los envases retornables que entregan los clientes, los identifica y contabiliza. No detalla tipos, tamaños ni marcas específicas. Para ese detalle: Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
+  "Según el sitio, las máquinas reciben botellas de cerveza de vidrio de 1 litro y de 350 ml, y envases plásticos retornables de refresco gaseoso de 2.5 L (de productores participantes). Los bidones de agua de 18.9 L no van a las máquinas: se reciben directamente en los comercios habilitados. Para otros formatos: Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
   "que envases acepta botellas latas vidrio plastico garrafon tamano tipos marcas recibe maquina acepta latas"
  ],
  [
@@ -115,9 +115,9 @@
   "comercios supermercado negocio ofrece beneficios para comercios tienda pulperia"
  ],
  [
-  "Soy un comercio, ¿cómo me sumo?",
-  "Podés solicitar una demostración o escribirnos por WhatsApp (+506 8393 7477) o a contacto@botellavirtual.com, y te contamos cómo sumar Botellavirtual a tu comercio.",
-  "comercio sumo sumarme unirme contratar demostracion demo quiero llevar negocio implementar solicitar adherirme"
+  "Soy empresa, ¿cómo me sumo?",
+  "Si es un comercio, productor de bebidas o distribuidor, puede solicitar una demostración desde el sitio o escribirnos por WhatsApp (+506 8393 7477) o a contacto@botellavirtual.com, y le contamos cómo integrar Botellavirtual a su empresa.",
+  "empresa comercio sumo sumarme unirme contratar demostracion demo quiero llevar negocio implementar solicitar adherirme productor distribuidor soy supermercado supermercados tienda pulperia cadena"
  ],
  [
   "¿Cómo se conectan consumidor, plataforma y comercio?",
@@ -126,12 +126,12 @@
  ],
  [
   "¿Tienen API o integración con mi aplicación?",
-  "Sí. El sitio indica que Botellavirtual puede incorporarse a los sistemas comerciales y aplicaciones existentes del comercio mediante API e integración: Botellavirtual puede vivir dentro de la aplicación del comercio. Para conversarlo: Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
+  "Sí. Botellavirtual puede integrarse con las aplicaciones y plataformas tecnológicas de su empresa, incorporando funcionalidades de Retornabilidad Digital dentro de su propio ecosistema (API e integración). Para conversarlo, escriba a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
   "api integracion integrar aplicacion sistema software app propia erp pos productores tecnica su app nuestra tecnologia"
  ],
  [
   "¿La recepción es manual o automatizada?",
-  "Botellavirtual se adapta al modelo de operación del comercio: recepción manual, automatizada o híbrida.",
+  "Botellavirtual se adapta al modelo de operación de cada empresa, con una misma tecnología: recepción manual (atención directa en sus establecimientos), recepción automatizada (máquinas receptoras de Envases Retornables) o recepción híbrida (combinación de ambas).",
   "manual automatizada hibrida modelo operacion adapta recepcion"
  ],
  [
@@ -167,7 +167,7 @@
  [
   "¿Cuánto cuesta o cuánto vale un envase?",
   "No tengo esa información confirmada: el sitio no publica precios ni valores. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
-  "cuanto cuesta precio costo vale valor tarifa pagar cobran comision deposito dinero cuanto cuesta"
+  "cuanto cuesta precio costo vale valor tarifa pagar pagan pago paga botella botellas cobran comision deposito dinero cuanto cuesta"
  ],
  [
   "¿Dónde se desarrolló Botellavirtual?",
@@ -191,7 +191,7 @@
  ],
  [
   "¿Qué modalidades de recepción ofrecen?",
-  "Recepción manual (atención directa en el establecimiento comercial), recepción automatizada (mediante máquinas receptoras de envases) y recepción híbrida (integración de ambas). Una misma tecnología: Botellavirtual.",
+  "Tres modalidades, con una misma tecnología: recepción manual (incorporar la Retornabilidad Digital mediante la atención directa en sus establecimientos), recepción automatizada (integrar máquinas receptoras de Envases Retornables a su operación comercial) y recepción híbrida (combinar ambas modalidades).",
   "modalidades modalidad recepcion manual automatizada hibrida adapta operacion negocio"
  ],
  [
@@ -201,8 +201,8 @@
  ],
  [
   "¿Venden o alquilan las máquinas?",
-  "Sí: ofrecemos venta de máquinas (adquisición de equipos para su operación) y alquiler de máquinas (una modalidad flexible de implementación), para supermercados, comercios, productores y distribuidores de bebidas. Podés pedir una propuesta comercial desde el sitio: Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
-  "venta alquiler maquinas comprar rentar adquirir propuesta comercial equipos precio supermercados"
+  "Sí: ofrecemos venta de máquinas (adquisición de equipos para su operación) y alquiler de máquinas (una modalidad flexible de implementación), para supermercados, comercios, productores y distribuidores de bebidas. Puede pedir una propuesta comercial desde el sitio o escribiendo a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
+  "venta alquiler alquilar alquilan alquilo maquinas comprar rentar adquirir propuesta comercial equipos precio supermercados"
  ],
  [
   "¿A qué empresas está dirigida Botellavirtual?",
@@ -218,29 +218,94 @@
   "¿Funciona fuera de Costa Rica?",
   "Botellavirtual es tecnología costarricense con visión internacional: está diseñada para adaptarse a diferentes mercados, formatos de Envases Retornables y necesidades comerciales. Trabajamos con empresas interesadas en incorporar la Retornabilidad Digital a sus operaciones nacionales e internacionales.",
   "internacional exterior fuera mercados paises extranjero costarricense alcance"
+ ],
+ [
+  "¿Qué ofrece Botellavirtual a las empresas en general?",
+  "Transformamos la gestión de los Envases Retornables: Botellavirtual conecta comercios, productores, distribuidores y consumidores dentro de un mismo ecosistema, digitaliza la gestión de los envases y se adapta a las necesidades de cada operación comercial. Puede solicitar una demostración desde el sitio.",
+  "soluciones empresariales ecosistema gestion envases retornables empresa transformamos conecta adapta demostracion ofrece empresas"
+ ],
+ [
+  "Soy productor de bebidas, ¿me sirve Botellavirtual?",
+  "Sí: el sitio incluye a cervecerías, embotelladoras y productores de bebidas, con la incorporación de sus propios formatos de Envases Retornables al ecosistema digital. Para conversar su caso, escriba a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
+  "productor productores bebidas cerveceria embotelladora formatos propios envases ecosistema fabricante marca cervecera"
+ ],
+ [
+  "Soy distribuidor, ¿me sirve Botellavirtual?",
+  "Sí: el sitio incluye a empresas de distribución y logística de bebidas, con herramientas digitales para la gestión, control y trazabilidad de envases. Para conversar su caso, escriba a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
+  "distribuidor distribuidores distribucion logistica trazabilidad control bebidas camiones"
+ ],
+ [
+  "¿Hay un video de cómo funciona?",
+  "Sí. En la página Automatización (máquinas receptoras) hay una sección «En acción» con un video: «Devolver tus envases puede ser así de fácil. Desde 2012, innovando en la recepción de envases. Tecnología y experiencia hechas en Costa Rica.»",
+  "video ver mostrar demostracion en accion funciona imagen video"
+ ],
+ [
+  "¿Qué secciones tiene el sitio?",
+  "Inicio, La App, Automatización (máquinas receptoras), Empresas (soluciones para comercios, productores y distribuidores), Impacto, Blog y Contacto. En el pie de página están Propiedad intelectual y los enlaces a redes sociales.",
+  "secciones paginas menu sitio navegar apartados informacion donde encuentro secciones"
+ ],
+ [
+  "¿Tienen un blog?",
+  "Sí. El sitio tiene un Blog de Envases Retornables, con contenido sobre envases retornables, envases virtuales y retornabilidad digital. Lo encontrás en botellavirtual.com/blog. Todavía no tengo el detalle de sus artículos.",
+  "blog articulos noticias publicaciones leer contenido envases retornables aprender blog"
+ ],
+ [
+  "¿Qué página es para empresas y cuál para máquinas?",
+  "Empresas reúne las soluciones empresariales (segmentos, beneficios, integración e implementación). Automatización explica las máquinas receptoras: cómo operan, qué envases reciben y la venta o alquiler de equipos.",
+  "diferencia empresas automatizacion paginas maquinas comercios cual donde"
  ]
 ];
   var API = (window.BOTTLE_CONFIG && window.BOTTLE_CONFIG.apiUrl) || '';
   var ICON = 'assets/c463c7d87ae772631f2966cfd5c6056b.png';
-  var QUICK = ["¿Qué es Botellavirtual?", "¿Cómo funciona?", "¿Puedo enviar envases a otra persona?", "¿Cómo mido mi impacto?", "Soy un comercio, ¿cómo me sumo?"];
+  var QUICK = ["¿Qué es Botellavirtual?", "¿Cómo funciona?", "¿Puedo enviar envases a otra persona?", "¿Cómo mido mi impacto?", "Soy empresa, ¿cómo me sumo?"];
   var WA = "No tengo esa información confirmada. Podés consultar al equipo de Botellavirtual en contacto@botellavirtual.com o WhatsApp +506 8393-7477.";
 
-  var STOP = new Set('quien quienes de la el los las un una unos unas y o en a al del que es son se me mi mis tu tus te lo le les por para con sin como cual cuales hay puedo puede pueden quiero quisiera hacer tengo tenes sobre mas muy ya si no esta este esto eso estan ser'.split(' '));
-  function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
-  function stem(w) { return w.length > 4 ? w.replace(/(es|s)$/, '') : w; }
-  function tok(s) { return norm(s).split(/[^a-z0-9.]+/).filter(function (w) { return w && !STOP.has(w); }).map(stem); }
-  var INDEX = KB.map(function (e) { return { e: e, kw: new Set(tok(e[2] + ' ' + e[0])) }; });
-  function local(q) {
-    var n = norm(q).trim();
-    if (/^(hola|buenas|buen dia|buenos dias|buenas tardes|buenas noches|hey|saludos)\b/.test(n) && n.split(/\s+/).length < 4) return 'Hola, soy Bottle, tu asistente IA. Contame, ¿qué querés saber sobre Botellavirtual?';
-    if (/^(gracias|muchas gracias|mil gracias)/.test(n)) return 'Con gusto. Si te queda otra duda, acá estoy.';
-    var t = tok(q), best = null, bs = 0;
-    INDEX.forEach(function (x) {
-      var s = 0;
-      t.forEach(function (w) { if (x.kw.has(w)) s += ((w.length > 3 || w === "app" || w === "api") ? 2 : 1); });
-      if (s > bs) { bs = s; best = x; }
+/*RANK-START*/
+var BV_STOP = new Set('quien quienes de la el los las un una unos unas y o en a al del que es son se me mi mis tu tus te lo le les por para con sin como cual cuales hay puedo puede pueden quiero quisiera hacer tengo tenes sobre mas muy ya si no esta este esto eso estan ser tiene tienen cuanto cuantos cuantas donde cuando queda quedan'.split(' '));
+function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+function bvStem(w) { if (w === 'apps') return 'app'; return w.length > 4 ? w.replace(/(es|s)$/, '') : w; }
+function bvTok(s) { return norm(s).split(/[^a-z0-9.]+/).filter(function (w) { return w && !BV_STOP.has(w); }).map(bvStem); }
+var BV_IDX = [], BV_IDF = {}, BV_GEN = new Set(['funciona', 'funcionan', 'paso', 'pasos', 'usar', 'uso', 'ofrece', 'ofrecen']);
+function bvBuild(kb) {
+  var df = {};
+  BV_IDX = kb.map(function (e) { return { e: e, kw: new Set(bvTok(e[2] + ' ' + e[0])) }; });
+  BV_IDX.forEach(function (x) { x.kw.forEach(function (w) { df[w] = (df[w] || 0) + 1; }); });
+  BV_IDF = {}; Object.keys(df).forEach(function (w) { BV_IDF[w] = Math.log(1 + BV_IDX.length / df[w]); });
+}
+/* Búsqueda: coincidencia exacta ponderada por rareza (con tope), más peso si la palabra está en la pregunta del tema,
+   más coincidencia por raíz (prefijo). Un tema solo es "aceptable" si coinciden al menos 2 palabras de la consulta
+   o si la única palabra útil de la consulta coincide. */
+function bvRank(q, k) {
+  var t = bvTok(q), out = [];
+  BV_IDX.forEach(function (x) {
+    var s = 0, hits = 0, tt = x.tt || (x.tt = new Set(bvTok(x.e[0]))), tm = 0;
+    t.forEach(function (w) {
+      var big = (w.length > 3 || w === 'app' || w === 'api') ? 1 : 0.5, idf = Math.min(BV_IDF[w] || 1, 2);
+      if (x.kw.has(w)) { s += idf * big * (tt.has(w) ? 1.5 : 1); hits++; if (tt.has(w) && !BV_GEN.has(w)) tm++; return; }
+      if (w.length >= 5) {
+        var hit = false;
+        x.kw.forEach(function (v) { if (!hit && v.length >= 5 && (v.indexOf(w) === 0 || w.indexOf(v) === 0)) hit = true; });
+        if (hit) { s += 0.5 * Math.min(BV_IDF[w] || 1.2, 2); hits++; }
+      }
     });
-    return best && bs >= 2 ? best.e[1] : WA;
+    if (tm && tt.size) s += 1.2 * tm / tt.size;
+    if (s > 0) out.push({ s: s, e: x.e, ok: (hits >= 2 && s >= 1.6) || (t.length > 0 && hits === t.length && s >= 0.6) || (tm >= 1 && s >= 2.4) });
+  });
+  out.sort(function (a, b) { return b.s - a.s; });
+  return out.slice(0, k || 4);
+}
+/*RANK-END*/
+bvBuild(KB);
+  var GREET = /^(hola|buenas|buen dia|buenos dias|buenas tardes|buenas noches|hey|saludos)\b/, THANKS = /^(gracias|muchas gracias|mil gracias|ok gracias|perfecto gracias)/;
+  /* Busca la respuesta y los temas relacionados. kind 'chat' = saludo o agradecimiento (sin consulta al sitio). */
+  function lookup(q) {
+    var n = norm(q).trim();
+    if (GREET.test(n) && n.split(/\s+/).length < 4) return { kind: 'chat', reply: 'Hola, soy Bottle, tu asistente IA. Contame, ¿qué querés saber sobre Botellavirtual?' };
+    if (THANKS.test(n)) return { kind: 'chat', reply: 'Con gusto. Si te queda otra duda, acá estoy.' };
+    var r = bvRank(q, 4);
+    var rel = r.filter(function (x, i) { return i > 0 && x.s >= 1.6; }).slice(0, 2).map(function (x) { return x.e[0]; });
+    if (r.length && r[0].ok) return { kind: 'kb', reply: r[0].e[1], topic: r[0].e[0], related: rel };
+    return { kind: 'none', reply: WA, related: rel };
   }
 
   var css = '' +
@@ -273,6 +338,12 @@
     '.bv-b{max-width:88%;padding:11px 14px;border-radius:16px 16px 16px 4px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);color:#F4F7F2;font-size:14.5px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}' +
     '.bv-row.u .bv-b{background:#4CB80C;border-color:#4CB80C;color:#031004;border-radius:16px 16px 4px 16px}' +
     '.bv-d{display:inline-block;width:6px;height:6px;border-radius:50%;background:#4CB80C;margin-right:4px;animation:bvdot 1.1s infinite}.bv-d:nth-child(2){animation-delay:.15s}.bv-d:nth-child(3){animation-delay:.3s}' +
+    '.bv-steps{display:flex;flex-direction:column;gap:7px;font-size:13px;line-height:1.35;color:#A9BCA6}' +
+    '.bv-st{display:flex;align-items:flex-start;gap:8px;animation:bvin .2s ease-out both}.bv-st i{width:14px;height:18px;flex:none;display:inline-flex;align-items:center;justify-content:center;font-style:normal}' +
+    '.bv-st.cur i::before{content:"";width:10px;height:10px;border-radius:50%;border:2px solid rgba(76,184,12,.3);border-top-color:#4CB80C;animation:bvspin .8s linear infinite}' +
+    '.bv-st.done{color:#7E947B}.bv-st.done i::before{content:"\\2713";color:#4CB80C;font-size:12px;font-weight:700}' +
+    '.bv-src{margin-top:9px;padding-top:8px;border-top:1px solid rgba(255,255,255,.09);font-size:12px;line-height:1.4;color:#8FA38C}' +
+    '.bv-rel{padding-top:2px;font-size:12px;color:#8FA38C}' +
     '.bv-chips{display:flex;flex-wrap:wrap;gap:8px;padding-top:4px}' +
     '.bv-chip{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(76,184,12,.5);background:rgba(76,184,12,.07);color:#D9F2C7;font:500 13.5px Inter,system-ui,sans-serif;cursor:pointer;text-align:left}.bv-chip:hover{background:rgba(76,184,12,.16)}' +
     '.bv-form{flex:none;display:flex;align-items:center;gap:10px;padding:12px 14px;border-top:1px solid rgba(255,255,255,.08);background:#060A05}' +
@@ -280,8 +351,8 @@
     '.bv-send{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:#4CB80C;color:#031004;cursor:pointer;display:flex;align-items:center;justify-content:center}.bv-send:disabled{opacity:.5;cursor:default}' +
     '.bv-foot{flex:none;padding:0 16px 12px;background:#060A05;font-size:11.5px;line-height:1.45;color:#9DB09A}.bv-foot a{color:#4CB80C;font-weight:600;text-decoration:none}' +
     '#bv-root button:focus-visible,#bv-root input:focus-visible{outline:2px solid #4CB80C;outline-offset:2px}' +
-    '@media (max-width:520px){.bv-chips{display:none}.bv-label{padding:9px 30px 9px 14px;max-width:calc(100vw - 110px)}.bv-label b{font-size:14px}.bv-label span{font-size:12px;line-height:1.25}.bv-orb{width:68px;height:68px}}' +
-    '@media (prefers-reduced-motion:reduce){.bv-glow,.bv-spin,.bv-pulse,.bv-hint,.bv-panel,.bv-d{animation:none}}';
+    '@media (max-width:520px){.bv-chips{display:none}.bv-chips.bv-keep{display:flex}.bv-label{padding:9px 30px 9px 14px;max-width:calc(100vw - 110px)}.bv-label b{font-size:14px}.bv-label span{font-size:12px;line-height:1.25}.bv-orb{width:68px;height:68px}}' +
+    '@media (prefers-reduced-motion:reduce){.bv-glow,.bv-spin,.bv-pulse,.bv-hint,.bv-panel,.bv-d,.bv-st,.bv-st.cur i::before{animation:none}}';
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
   function orb(extra, withPulse) {
@@ -315,19 +386,56 @@
       b.textContent = ''; var w = el('span'); w.setAttribute('role', 'img'); w.setAttribute('aria-label', 'Bottle está escribiendo');
       for (var i = 0; i < 3; i++) w.appendChild(el('span', 'bv-d')); b.appendChild(w);
     }
+    function steps(b, labels) {
+      var box = el('div', 'bv-steps'); box.setAttribute('aria-hidden', 'true'); b.textContent = ''; b.appendChild(box);
+      b.setAttribute('aria-label', 'Bottle está consultando la información del sitio'); b.setAttribute('role', 'status');
+      var i = -1, timer = null, rows = [];
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function next() {
+        if (rows.length) { rows[rows.length - 1].className = 'bv-st done'; }
+        if (i + 1 >= labels.length) return;
+        i++; var r = el('div', 'bv-st cur'); r.appendChild(el('i')); r.appendChild(el('span', '', labels[i])); box.appendChild(r); rows.push(r); log.scrollTop = log.scrollHeight;
+      }
+      next();
+      if (!reduce) timer = setInterval(next, 560);
+      return { stop: function () { clearInterval(timer); }, count: labels.length, delay: reduce ? 400 : 560 };
+    }
+    function related(list) {
+      if (!list || !list.length) return;
+      var w = el('div', 'bv-chips bv-keep'); w.appendChild(el('div', 'bv-rel', 'Te puede interesar:'));
+      list.forEach(function (q) { var c = el('button', 'bv-chip', q); c.type = 'button'; c.addEventListener('click', function () { ask(q); }); w.appendChild(c); });
+      log.appendChild(w); log.scrollTop = log.scrollHeight;
+    }
     function ask(text) {
       var t = String(text || '').trim(); if (!t || busy) return;
       busy = true; go.disabled = true; input.value = '';
-      var c = log.querySelector('.bv-chips'); if (c) c.remove();
+      log.querySelectorAll('.bv-chips').forEach(function (c) { c.remove(); });
       bubble('u', t); hist.push({ role: 'user', content: t });
-      var b = bubble('b', ''); typing(b);
-      function finish(a) { b.textContent = a; hist.push({ role: 'assistant', content: a }); log.scrollTop = log.scrollHeight; busy = false; go.disabled = false; input.focus(); }
-      if (!API) { setTimeout(function () { finish(local(t)); }, 350); return; }
+      var b = bubble('b', ''), info = lookup(t), st = null, started = Date.now();
+      function finish(a, caption, rel) {
+        if (st) st.stop();
+        b.textContent = a; b.removeAttribute('role'); b.removeAttribute('aria-label');
+        if (caption) b.appendChild(el('div', 'bv-src', caption));
+        hist.push({ role: 'assistant', content: a }); related(rel);
+        log.scrollTop = log.scrollHeight; busy = false; go.disabled = false; input.focus();
+      }
+      function localDone() {
+        var cap = info.kind === 'kb' ? 'Consultado en el sitio: «' + info.topic + '»' : (info.kind === 'none' ? 'No encontré esto en la información del sitio.' : '');
+        finish(info.reply, cap, info.kind === 'chat' ? null : info.related);
+      }
+      if (info.kind === 'chat' && !API) { typing(b); setTimeout(localDone, 350); return; }
+      var labels = ['Entendiendo tu pregunta…', 'Consultando la información del sitio…'];
+      if (!API) labels.push(info.kind === 'kb' ? 'Revisando: «' + info.topic + '»' : 'Buscando en las secciones del sitio…');
+      else labels.push('Revisando las secciones relacionadas…');
+      labels.push('Preparando la respuesta…');
+      st = steps(b, labels);
+      if (!API) { setTimeout(localDone, st.delay * (st.count - 1) + 450); return; }
       var ctl = new AbortController(); var timer = setTimeout(function () { ctl.abort(); }, 40000);
+      function wait(fn) { var left = Math.max(0, st.delay * 2 + 300 - (Date.now() - started)); setTimeout(fn, left); }
       fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: hist.slice(-9) }), signal: ctl.signal })
         .then(function (r) { if (!r.ok) throw new Error('http'); return r.json(); })
-        .then(function (d) { if (!d || !d.reply) throw new Error('empty'); finish(String(d.reply)); })
-        .catch(function () { finish(local(t)); })
+        .then(function (d) { if (!d || !d.reply) throw new Error('empty'); wait(function () { finish(String(d.reply), 'Consultado en el sitio web de Botellavirtual', info.related); }); })
+        .catch(function () { wait(localDone); })
         .then(function () { clearTimeout(timer); });
     }
     function open() {
