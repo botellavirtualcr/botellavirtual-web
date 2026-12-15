@@ -39,7 +39,7 @@ a:hover{opacity:.88}
 .car-dots button::before{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:8px;background:rgba(255,255,255,.28);transition:width .2s,margin .2s,background .2s}
 .car-dots button.on::before{width:24px;margin-left:-12px;background:#4CB80C}
 }
-@media (max-width:760px){.crbox{aspect-ratio:auto!important;min-height:0!important;width:100%;box-sizing:border-box}.crtext{max-width:100%!important;padding:36px 22px!important;align-items:center;text-align:center}.crchips{justify-content:center}.crgrad{background:rgba(6,10,5,.93)!important}.crimg{right:50%;transform:translateX(50%)}}
+@media (max-width:760px){.crbox{aspect-ratio:auto!important;min-height:0!important;width:100%;box-sizing:border-box}.crtext{max-width:100%!important;padding:36px 22px!important;align-items:center;text-align:center}.crchips{justify-content:center}.crgrad{display:none!important}.crbox{display:block!important}.crimg{position:static!important;display:block;width:100%!important;height:auto!important;aspect-ratio:1/1;object-position:50% 50%!important}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @property --logoh{syntax:'<length>';inherits:true;initial-value:60px}
 @property --navpad{syntax:'<length>';inherits:true;initial-value:18px}
@@ -243,9 +243,9 @@ body{margin:0}
 <div style="max-width:1120px;margin:0 auto;padding:88px 32px 112px">
 <div class="hud" style="border-radius:20px">
 <div class="crbox" style="width:100%;box-sizing:border-box;position:relative;overflow:hidden;border-radius:20px;background:#060A05;aspect-ratio:1600/640;min-height:430px;display:flex;align-items:center">
-<img class="crimg" src="assets/204a2a0c46f8bd01877523b0f49ba626.jpg" alt="Una mano sostiene un celular con la App Botellavirtual frente a un edificio en Costa Rica" style="position:absolute;top:0;right:0;height:100%;width:auto;max-width:none">
-<div class="crgrad" aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(90deg,#060A05 0,#060A05 56%,rgba(6,10,5,.9) 62%,rgba(6,10,5,0) 72%)"></div>
-<div class="crtext" style="position:relative;z-index:2;width:100%;max-width:54%;box-sizing:border-box;padding:28px 40px;display:flex;flex-direction:column;justify-content:center">
+<img class="crimg" src="assets/4edde00d43cbd480581c9afe89d7d826.jpg" alt="De un envase físico a un envase virtual: una persona con su tiquete y la App de Botellavirtual mientras otra devuelve envases en el servicio al cliente" style="position:absolute;top:0;right:0;height:100%;width:54%;object-fit:cover;object-position:50% 100%">
+<div class="crgrad" aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(90deg,#060A05 0,#060A05 46%,rgba(6,10,5,0) 46%)"></div>
+<div class="crtext" style="position:relative;z-index:2;width:100%;max-width:46%;box-sizing:border-box;padding:28px 32px 28px 40px;display:flex;flex-direction:column;justify-content:center">
 <p style="margin:0 0 10px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#4CB80C">// Desde 2012</p>
 <h2 style="margin:0 0 16px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(26px,3.2vw,38px);line-height:1.06;letter-spacing:-.035em">Innovando en la <span style="color:#4CB80C">recepción de envases.</span></h2>
 <div class="crchips" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px">
