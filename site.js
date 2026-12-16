@@ -91,8 +91,8 @@ document.querySelectorAll('[data-carousel]').forEach(function (c) {
         it.el.textContent=p<1?fmt(it,it.num*k):it.final;
         if(p<1)requestAnimationFrame(step);
       }
-      requestAnimationFrame(step);
+      setTimeout(function(){requestAnimationFrame(step)},200);
     });
-  },{threshold:.5});
+  },{threshold:1,rootMargin:'0px 0px -22% 0px'});
   items.forEach(function(it){io.observe(it.el)});
 })();
