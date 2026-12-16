@@ -15,7 +15,7 @@
 <style>
 body{margin:0;background:#030504}
 @media (max-width:760px){.netbg{inset:0 auto auto 50%!important;width:780px!important;max-width:none!important;height:auto!important;transform:translateX(-50%);opacity:.5!important;-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 100%)!important;mask-image:linear-gradient(180deg,#000 45%,transparent 100%)!important}}
-@media (max-width:760px){.netbg2{inset:0 auto auto 50%!important;width:720px!important;max-width:none!important;height:auto!important;min-height:100%;object-fit:cover;transform:translateX(-50%);opacity:.4!important;-webkit-mask-image:linear-gradient(180deg,#000 40%,transparent 100%)!important;mask-image:linear-gradient(180deg,#000 40%,transparent 100%)!important}}
+@media (max-width:760px){.netbg2{display:none!important}.netbgt{display:block!important}}
 a:hover{opacity:.88}
 .glass{background:rgba(255,255,255,.035);border:1px solid rgba(76,184,12,.16);backdrop-filter:blur(10px);transition:transform .25s,border-color .25s,box-shadow .25s}
 .glass:hover{transform:translateY(-4px);border-color:rgba(76,184,12,.5);box-shadow:0 0 48px rgba(76,184,12,.16)}
@@ -185,6 +185,7 @@ body{margin:0}
 <div style="position:relative;overflow:hidden;border-radius:32px;border:1px solid rgba(76,184,12,.32);background:#070C06;padding:64px 48px">
 <div aria-hidden="true" style="position:absolute;inset:0;background-image:linear-gradient(rgba(76,184,12,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(76,184,12,.07) 1px,transparent 1px);background-size:48px 48px"></div>
 <img class="netbg2" aria-hidden="true" alt="" src="assets/f55156dd10af5f579cd6174414bb27d1.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.8;mix-blend-mode:screen;pointer-events:none;-webkit-mask-image:linear-gradient(135deg,#000 15%,rgba(0,0,0,.45) 55%,transparent 92%);mask-image:linear-gradient(135deg,#000 15%,rgba(0,0,0,.45) 55%,transparent 92%)">
+<div class="netbgt" aria-hidden="true" style="display:none;position:absolute;inset:0;background:url(assets/f55156dd10af5f579cd6174414bb27d1.jpg) repeat-y 50% 0/440px auto;mix-blend-mode:screen;opacity:.45;pointer-events:none"></div>
 <div aria-hidden="true" style="position:absolute;right:-140px;top:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(76,184,12,.32),rgba(76,184,12,0) 65%)"></div>
 <div style="position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px 48px">
 <div style="flex:1 1 420px;min-width:0">
