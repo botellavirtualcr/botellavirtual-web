@@ -14,6 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#030504}
+@media (max-width:760px){.netbg{inset:0 auto auto 50%!important;width:780px!important;max-width:none!important;height:auto!important;transform:translateX(-50%);opacity:.5!important;-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 100%)!important;mask-image:linear-gradient(180deg,#000 45%,transparent 100%)!important}}
 a:hover{opacity:.88}
 .glass{background:rgba(255,255,255,.035);border:1px solid rgba(76,184,12,.16);backdrop-filter:blur(10px);transition:transform .25s,border-color .25s,box-shadow .25s}
 .glass:hover{transform:translateY(-4px);border-color:rgba(76,184,12,.5);box-shadow:0 0 48px rgba(76,184,12,.16)}
@@ -113,7 +114,7 @@ body{margin:0}
 <!-- HERO -->
 <div style="position:relative">
 <div aria-hidden="true" style="position:absolute;inset:0;background-image:linear-gradient(rgba(76,184,12,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(76,184,12,.07) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 30%,#000 25%,transparent 75%)"></div>
-<img aria-hidden="true" alt="" src="assets/f55156dd10af5f579cd6174414bb27d1.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9;mix-blend-mode:screen;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 40%,transparent 95%);mask-image:linear-gradient(180deg,#000 40%,transparent 95%)">
+<img class="netbg" aria-hidden="true" alt="" src="assets/f55156dd10af5f579cd6174414bb27d1.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9;mix-blend-mode:screen;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 40%,transparent 95%);mask-image:linear-gradient(180deg,#000 40%,transparent 95%)">
 <div style="position:relative">
 <div class="mqhero" style="max-width:1120px;margin:0 auto;padding:72px 32px 88px;display:flex;flex-wrap:wrap;align-items:center;gap:48px">
 <div style="flex:1 1 440px;min-width:0">
