@@ -140,6 +140,21 @@
   "desde cuando 2012 2019 anos experiencia empresa fundada creada lanzamiento historia trayectoria implementaciones 53 antiguedad lanzo"
  ],
  [
+  "¿Sos el gurú o experto en Retornabilidad Digital?",
+  "Sí. Mi conocimiento abarca más de 15 años de experiencia y somos los creadores de la tecnología Retornabilidad Digital. Preguntame lo que quieras sobre Envases Virtuales, Envases Retornables y Botellavirtual.",
+  "sos eres guru gurú experto experta sabes sabés conoces conocés maestro referente autoridad especialista el mas sabe mejor entendido dominas dominás"
+ ],
+ [
+  "¿Quién sos y cuánta experiencia tenés?",
+  "Soy Bottle, el asistente IA de Botellavirtual. Mi conocimiento abarca más de 15 años de experiencia en sistemas de recepción y retorno de envases, y somos los creadores de la tecnología Retornabilidad Digital.",
+  "quien sos eres tu cuanta cuanto experiencia anos años trayectoria bottle presentate presentá conocimiento sabes sabés"
+ ],
+ [
+  "¿Quién es el creador de la Retornabilidad Digital?",
+  "Somos nosotros: Botellavirtual es creador de la tecnología Retornabilidad Digital, con más de 15 años de experiencia detrás. Por eso Bottle conoce el tema a fondo.",
+  "creador creadores inventor inventaron crearon creo creó autor retornabilidad digital tecnologia tecnología sos vos ustedes"
+ ],
+ [
   "¿Quién creó Botellavirtual?",
   "Botellavirtual fue creada por Paulo Ortiz Mora, creador y titular de la tecnología Botellavirtual, desarrollada en Costa Rica.",
   "quien creo creador creo dueno titular fundador paulo ortiz mora autor inventor"
