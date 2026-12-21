@@ -8,7 +8,7 @@
 
 // Carrusel en celular: flechas y puntos para los elementos con data-carousel.
 document.querySelectorAll('[data-carousel]').forEach(function (c) {
-  var items = Array.prototype.slice.call(c.children), cur = 0, W = c.getAttribute('data-carousel') || 'paso', Wc = W.charAt(0).toUpperCase() + W.slice(1);
+  var items = [], btns = [], cur = 0, W = c.getAttribute('data-carousel') || 'paso', Wc = W.charAt(0).toUpperCase() + W.slice(1);
   var bar = document.createElement('div'); bar.className = 'car-dots';
   function go(n) {
     n = Math.max(0, Math.min(items.length - 1, n));
@@ -23,13 +23,18 @@ document.querySelectorAll('[data-carousel]').forEach(function (c) {
     return a;
   }
   var prev = arrow(-1), next = arrow(1);
-  bar.appendChild(prev);
-  var btns = items.map(function (it, i) {
-    var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Ir al ' + W + ' ' + (i + 1));
-    b.addEventListener('click', function () { pause(); go(i); });
-    bar.appendChild(b); return b;
-  });
-  bar.appendChild(next);
+  function rebuild() {
+    items = Array.prototype.slice.call(c.children).filter(function (it) { return it.style.display !== 'none'; });
+    while (bar.firstChild) bar.removeChild(bar.firstChild);
+    bar.appendChild(prev);
+    btns = items.map(function (it, i) {
+      var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Ir al ' + W + ' ' + (i + 1));
+      b.addEventListener('click', function () { pause(); go(i); });
+      bar.appendChild(b); return b;
+    });
+    bar.appendChild(next);
+    cur = 0; mark();
+  }
   c.parentNode.insertBefore(bar, c.nextSibling);
   function mark() {
     var mid = c.scrollLeft + c.clientWidth / 2, best = 0, bd = 1e9;
@@ -38,7 +43,7 @@ document.querySelectorAll('[data-carousel]').forEach(function (c) {
     btns.forEach(function (b, i) { b.classList.toggle('on', i === best); b.setAttribute('aria-current', i === best ? 'true' : 'false'); });
   }
   c.addEventListener('scroll', function () { window.requestAnimationFrame(mark); }, { passive: true });
-  window.addEventListener('resize', mark); mark();
+  window.addEventListener('resize', mark); c.addEventListener('bv-filter', rebuild); rebuild();
 
   // Avance automático cada 4 s: solo en celular (cuando hay desplazamiento), solo si el carrusel está a la vista,
   // se detiene al tocarlo o enfocarlo y se reanuda tras unos segundos; respeta "reducir movimiento".
@@ -95,4 +100,24 @@ document.querySelectorAll('[data-carousel]').forEach(function (c) {
     });
   },{threshold:1,rootMargin:'0px 0px -22% 0px'});
   items.forEach(function(it){io.observe(it.el)});
+})();
+
+/* Filtro por categoría del índice del Blog */
+(function () {
+  var bar = document.querySelector('[data-catfilter]'), wrap = document.querySelector('.bl-cards');
+  if (!bar || !wrap) return;
+  var btns = [].slice.call(bar.querySelectorAll('button')), cards = [].slice.call(wrap.children);
+  function apply(cat) {
+    cards.forEach(function (c) {
+      var ok = cat === 'all' || c.getAttribute('data-cat') === cat;
+      c.style.display = ok ? '' : 'none';
+    });
+    wrap.classList.toggle('bl-filtered', cat !== 'all');
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-cat') === cat ? 'true' : 'false'); });
+    wrap.scrollLeft = 0;
+    wrap.dispatchEvent(new Event('bv-filter'));
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { apply(b.getAttribute('data-cat')); }); });
+  var m = /[#&?]categoria=([^&]+)/.exec(location.hash + location.search);
+  if (m) { var want = decodeURIComponent(m[1]); if (btns.some(function (b) { return b.getAttribute('data-cat') === want; })) apply(want); }
 })();
