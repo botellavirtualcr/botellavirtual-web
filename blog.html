@@ -95,6 +95,22 @@ a:hover{opacity:.88}
 @media (max-width:760px){.netbg{inset:0 auto auto 50%!important;width:780px!important;max-width:none!important;height:auto!important;transform:translateX(-50%);opacity:.5!important;-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 100%)!important;mask-image:linear-gradient(180deg,#000 45%,transparent 100%)!important}}
 @media (min-width:761px){.sc{padding-top:40px!important;padding-bottom:40px!important}.mqhero{padding-bottom:48px!important}}
 @media (max-width:760px){.sc{padding-top:30px!important;padding-bottom:30px!important}.mqhero{padding-bottom:30px!important}.platstrip{margin-top:40px!important}}
+.car-dots{display:none}
+@media (max-width:760px){
+.bl-cards{display:flex!important;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px!important;margin:0 -32px;padding:0 32px 8px;scroll-padding:0 32px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.bl-cards::-webkit-scrollbar{display:none}
+.bl-cards>.bl-card{flex:0 0 82%!important;scroll-snap-align:center}
+.bl-cards:focus-visible{outline:2px solid #4CB80C;outline-offset:2px}
+.car-dots{display:flex;justify-content:center;align-items:center;gap:4px;margin-top:6px}
+.car-dots .car-arrow{width:44px;height:44px;border-radius:50%;border:1px solid rgba(76,184,12,.45);background:rgba(76,184,12,.08);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;margin:0 6px;transition:opacity .2s,background .2s}
+.car-dots .car-arrow::before{display:none}
+.car-dots .car-arrow svg{width:18px;height:18px;stroke:#4CB80C;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.car-dots .car-arrow:active{background:rgba(76,184,12,.25)}
+.car-dots .car-arrow[disabled]{opacity:.3;cursor:default}
+.car-dots button{position:relative;width:44px;height:44px;border:0;background:transparent;cursor:pointer}
+.car-dots button::before{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:8px;background:rgba(255,255,255,.28);transition:width .2s,margin .2s,background .2s}
+.car-dots button.on::before{width:24px;margin-left:-12px;background:#4CB80C}
+}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -166,7 +182,7 @@ body{margin:0}
 <!-- ARTÍCULOS -->
 <div class="sc" style="max-width:1120px;margin:0 auto;padding:32px 32px 32px">
 <p style="margin:0 0 24px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7F917C">Artículos recientes</p>
-<div class="bl-cards">
+<div class="bl-cards" data-carousel="artículo" role="region" aria-label="Artículos del Blog" tabindex="0">
 <a href="blog-botellavirtual-supermercado.html" class="glass bl-card feat">
 <div class="im"><img fetchpriority="high" width="1280" height="853" src="assets/ac266d0923bfef85de1965980c49f590.jpg" alt="¿Cómo funciona Botellavirtual en el supermercado? Una persona consulta sus envases virtuales en la app"></div>
 <div class="bl-ft" style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
