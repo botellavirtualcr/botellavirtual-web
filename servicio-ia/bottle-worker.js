@@ -12,6 +12,23 @@
 
 const ALLOWED_ORIGINS = ["https://botellavirtual.com", "https://www.botellavirtual.com", "https://botellavirtualcr.github.io"];
 const MAX_TURNS = 10, MAX_CHARS = 500, MAX_ROUNDS = 4;
+// Limite por visitante (IP): maximo de consultas por ventana. Es un freno de abuso "de mejor esfuerzo"
+// (cada instancia del Worker lleva su propia cuenta). Para un limite estricto, agregar un binding
+// de Rate Limiting llamado RATE_LIMITER en Cloudflare (se usa automaticamente si existe).
+const RL_MAX = 15, RL_WINDOW_MS = 10 * 60 * 1000;
+const RL_HITS = new Map();
+async function limited(req, env) {
+  const ip = req.headers.get("CF-Connecting-IP") || "anon";
+  if (env.RATE_LIMITER && typeof env.RATE_LIMITER.limit === "function") {
+    try { const r = await env.RATE_LIMITER.limit({ key: ip }); if (!r.success) return true; } catch (e) {}
+  }
+  const now = Date.now();
+  if (RL_HITS.size > 5000) { for (const [k, v] of RL_HITS) if (now - v.t > RL_WINDOW_MS) RL_HITS.delete(k); }
+  const h = RL_HITS.get(ip);
+  if (!h || now - h.t > RL_WINDOW_MS) { RL_HITS.set(ip, { t: now, n: 1 }); return false; }
+  h.n++;
+  return h.n > RL_MAX;
+}
 
 // Base de conocimiento: únicamente el contenido que muestra el sitio web.
 // Editala aqui cuando cambie la informacion.
@@ -310,6 +327,7 @@ export default {
     if (req.method !== "POST") return json({ error: "method_not_allowed" }, 405, origin);
     if (!ALLOWED_ORIGINS.includes(origin)) return json({ error: "origin_not_allowed" }, 403, origin);
 
+    if (await limited(req, env)) return json({ error: "rate_limited" }, 429, origin);
     let body;
     try { body = await req.json(); } catch { return json({ error: "bad_json" }, 400, origin); }
     const input = Array.isArray(body.messages) ? body.messages.slice(-MAX_TURNS) : [];
