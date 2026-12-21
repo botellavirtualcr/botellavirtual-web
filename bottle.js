@@ -261,7 +261,7 @@
  ],
  [
   "¿Tienen un blog?",
-  "Sí. El Blog de Botellavirtual tiene artículos sobre Retornabilidad Digital, Envases Virtuales y envases retornables: «¿Qué es la Retornabilidad Digital?», «Los envases retornables: mucho más que una botella», «¿Qué son los Envases Virtuales?», «¿Por qué virtualizar tus envases retornables?» «¿Cómo funciona Botellavirtual en el supermercado?», «¿Por qué guardar botellas retornables en casa?», «¿Qué hacer con las botellas retornables vacías?» «Un país donde todos los envases vuelven» «¿Por qué limitar tus envases retornables a una sola bebida?» y «¿Qué gana un supermercado con la retornabilidad digital?». Conozco el contenido de todos y puedo explicártelo.",
+  "Sí. El Blog de Botellavirtual tiene artículos sobre Retornabilidad Digital, Envases Virtuales y envases retornables: «¿Qué es la Retornabilidad Digital?», «Los envases retornables: mucho más que una botella», «¿Qué son los Envases Virtuales?», «¿Por qué virtualizar tus envases retornables?» «¿Cómo funciona Botellavirtual en el supermercado?», «¿Por qué guardar botellas retornables en casa?», «¿Qué hacer con las botellas retornables vacías?» «Un país donde todos los envases vuelven» «¿Por qué limitar tus envases retornables a una sola bebida?» «¿Qué gana un supermercado con la retornabilidad digital?» y «Dónde entra Botellavirtual en el ciclo de los envases retornables». Conozco el contenido de todos y puedo explicártelo.",
   "blog articulos noticias publicaciones leer contenido envases retornables aprender tienen blog"
  ],
  [
@@ -276,7 +276,7 @@
  ],
  [
   "¿Qué artículos tiene el Blog de Botellavirtual?",
-  "El Blog tiene diez artículos: 1) «¿Qué es la Retornabilidad Digital?» (3 de agosto de 2026); 2) «Los envases retornables: mucho más que una botella» (7 de agosto); 3) «¿Qué son los Envases Virtuales?» (12 de agosto); 4) «¿Por qué virtualizar tus envases retornables?» (19 de agosto); 5) «¿Cómo funciona Botellavirtual en el supermercado?» (26 de agosto); 6) «¿Por qué guardar botellas retornables en casa?» (2 de septiembre); 7) «¿Qué hacer con las botellas retornables vacías?» (9 de septiembre); 8) «Un país donde todos los envases vuelven» (15 de septiembre); 9) «¿Por qué limitar tus envases retornables a una sola bebida?» (16 de septiembre); 10) «¿Qué gana un supermercado con la retornabilidad digital?» (23 de septiembre). Puedo explicarte el contenido de cualquiera.",
+  "El Blog tiene once artículos: 1) «¿Qué es la Retornabilidad Digital?» (3 de agosto de 2026); 2) «Los envases retornables: mucho más que una botella» (7 de agosto); 3) «¿Qué son los Envases Virtuales?» (12 de agosto); 4) «¿Por qué virtualizar tus envases retornables?» (19 de agosto); 5) «¿Cómo funciona Botellavirtual en el supermercado?» (26 de agosto); 6) «¿Por qué guardar botellas retornables en casa?» (2 de septiembre); 7) «¿Qué hacer con las botellas retornables vacías?» (9 de septiembre); 8) «Un país donde todos los envases vuelven» (15 de septiembre); 9) «¿Por qué limitar tus envases retornables a una sola bebida?» (16 de septiembre); 10) «¿Qué gana un supermercado con la retornabilidad digital?» (23 de septiembre); 11) «Dónde entra Botellavirtual en el ciclo de los envases retornables» (30 de septiembre). Puedo explicarte el contenido de cualquiera.",
   "blog articulos publicaciones lista cuales temas leer contenido escribe publican ultimos recientes articulo post blog articulos"
  ],
  [
@@ -593,6 +593,46 @@
   "¿Por qué más comodidad puede significar más reutilización?",
   "Porque si queremos que cada vez más personas elijan envases retornables, también tenemos que conseguir que reutilizar sea una opción cómoda para la vida cotidiana. (Blog «¿Qué hacer con las botellas retornables vacías?»)",
   "mas comodidad significar mas reutilizacion personas elijan retornables opcion comoda vida cotidiana comodidad reutilizacion"
+ ],
+ [
+  "¿Dónde entra Botellavirtual en el ciclo de los envases retornables?",
+  "Botellavirtual agrega una capa digital sobre una parte del ciclo: la experiencia que conecta al consumidor con el sistema retornable y con el punto de venta. El ciclo físico no desaparece; cuando una persona devuelve sus envases en un punto habilitado, los envases físicos continúan su recorrido y su valor puede continuar disponible digitalmente mediante Envases Virtuales. (Blog «Dónde entra Botellavirtual en el ciclo de los envases retornables»)",
+  "donde entra botellavirtual ciclo envases retornables capa digital experiencia consumidor punto de venta valor disponible donde entra ciclo"
+ ],
+ [
+  "¿Cuál es el recorrido físico de un envase retornable?",
+  "Es circular. De forma simplificada: producción, distribución, punto de venta, consumidor, devolución, retorno, lavado e inspección, nuevo llenado y distribución, y el ciclo comienza nuevamente. Hablar de retornabilidad no es solo devolver botellas: es mantener los envases circulando. (Blog «Dónde entra Botellavirtual en el ciclo de los envases retornables»)",
+  "recorrido fisico envase retornable circular produccion distribucion punto de venta devolucion retorno lavado inspeccion llenado recorrido fisico"
+ ],
+ [
+  "¿Qué es un Envase Virtual dentro del ciclo de los envases?",
+  "Un Envase Virtual no sustituye al envase físico: es su representación digital dentro de Botellavirtual y permite separar el momento en que devolvés el envase del momento en que volvés a utilizar su valor. Podés devolver cuando resulte conveniente y mantenerlos disponibles digitalmente en tu cuenta. (Blog «Dónde entra Botellavirtual en el ciclo de los envases retornables»)",
+  "envase virtual dentro del ciclo representacion digital no sustituye envase fisico separar momentos devolver utilizar valor cuenta envase virtual ciclo"
+ ],
+ [
+  "¿Botellavirtual reemplaza el ciclo de los envases retornables?",
+  "No: no reemplaza el ciclo, lo conecta. No pretende reemplazar las plantas de producción, los procesos de lavado, la logística de distribución ni los sistemas existentes de recuperación de envases; se concentra en digitalizar la interacción entre el consumidor, sus envases retornables y el punto de venta. (Blog «Dónde entra Botellavirtual en el ciclo de los envases retornables»)",
+  "reemplaza ciclo conecta plantas produccion lavado logistica distribucion sistemas recuperacion digitalizar interaccion consumidor reemplaza ciclo"
+ ],
+ [
+  "¿Qué es el recorrido físico y el recorrido digital de un envase?",
+  "Son dos recorridos al mismo tiempo. El físico: envase, devolución, logística, lavado, inspección, llenado, distribución y nueva utilización. El digital: consumidor, devolución, registro, Envase Virtual, cuenta del usuario y próxima compra. Uno mueve el envase y el otro mantiene disponible su valor, y ambos forman parte del mismo sistema de retornabilidad digital. (Blog «Dónde entra Botellavirtual en el ciclo de los envases retornables»)",
+  "recorrido fisico recorrido digital dos recorridos mismo tiempo envase virtual cuenta usuario proxima compra mueve valor recorrido digital"
+ ],
+ [
+  "¿Qué papel tiene el supermercado como punto de conexión?",
+  "Es uno de los lugares donde se encuentran el producto, el envase y el consumidor, y con la retornabilidad digital puede ser un punto de conexión entre el ciclo físico y el digital: cuando el consumidor entrega sus envases, el sistema puede reconocer esa devolución y reflejarla digitalmente; el envase regresa al ciclo físico y el consumidor ya no necesita conservarlo en casa para mantener disponible su valor. (Blog «Dónde entra Botellavirtual en el ciclo de los envases retornables»)",
+  "supermercado punto de conexion ciclo fisico digital entrega envases reconocer devolucion reflejarla no conservarlo casa supermercado conexion"
+ ],
+ [
+  "¿Digitalizar significa convertir las botellas en algo digital?",
+  "No. Las botellas siguen siendo reales: se siguen recuperando, transportando, lavando y reutilizando. Lo que se digitaliza es la relación entre las personas y esos envases, para que participar sea más sencillo, cómodo y flexible y más envases sigan volviendo. (Blog «Dónde entra Botellavirtual en el ciclo de los envases retornables»)",
+  "digitalizar significa botellas digital siguen reales recuperando transportando lavando reutilizando relacion personas digitalizar botellas"
+ ],
+ [
+  "¿Qué significa «Devolver hoy. Utilizar después.»?",
+  "Que la tecnología permite separar el momento de devolver un envase del momento de utilizar su valor: podés devolver hoy, mantener tus Envases Virtuales disponibles y utilizarlos cuando los necesités. La retornabilidad digital no cambia la razón por la que existen los envases retornables: busca hacer más sencillo participar en el ciclo. (Blog «Dónde entra Botellavirtual en el ciclo de los envases retornables»)",
+  "devolver hoy utilizar despues separar momentos mantener envases virtuales disponibles necesites participar ciclo devolver hoy utilizar despues"
  ],
  [
   "¿Qué gana un supermercado con la retornabilidad digital?",
