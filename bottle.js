@@ -91,7 +91,7 @@
  ],
  [
   "¿Cómo mido mi impacto ambiental?",
-  "La App calcula el ahorro de agua, energía y materia prima, y la reducción de CO₂ que lográs con cada devolución de envases retornables. Los números que muestra el sitio (por ejemplo 478.80 l de agua, 30.52 kg de materia prima, 26.18 kW de energía y 128 envases) son datos de ejemplo de una cuenta de prueba.",
+  "La App estima el ahorro de agua, energía y materia prima, y la reducción de CO₂ que lográs con cada devolución de envases retornables. Se presenta como impacto ambiental estimado: son estimaciones que la App calcula a partir de los envases que devolvés, no mediciones directas. Los números que muestra el sitio (por ejemplo 478.80 l de agua, 30.52 kg de materia prima, 26.18 kWh de energía y 128 envases) son datos de ejemplo de una cuenta de prueba.",
   "impacto ambiental medir agua energia materia prima co2 carbono huella ahorro planeta ecologico cuidar"
  ],
  [
