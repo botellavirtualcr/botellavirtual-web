@@ -593,7 +593,7 @@ bvBuild(KB);
     '.bv-row{display:flex}.bv-row.u{justify-content:flex-end}' +
     '.bv-b{max-width:88%;padding:11px 14px;border-radius:16px 16px 16px 4px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);color:#F4F7F2;font-size:14.5px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}' +
     '.bv-row.u .bv-b{background:#4CB80C;border-color:#4CB80C;color:#031004;border-radius:16px 16px 4px 16px}' +
-    '.bv-d{display:inline-block;width:6px;height:6px;border-radius:50%;background:#4CB80C;margin-right:4px;animation:bvdot 1.1s infinite}.bv-d:nth-child(2){animation-delay:.15s}.bv-d:nth-child(3){animation-delay:.3s}' +
+    '@keyframes bvwave{0%,60%,100%{transform:translateY(0) scale(.8);opacity:.45}30%{transform:translateY(-4px) scale(1.15);opacity:1}}@keyframes bvorbit{to{transform:translate(-50%,-50%) rotate(360deg)}}.bv-b.bv-wait{position:relative;overflow:hidden;padding:15px 20px;background:transparent;border-color:transparent;min-width:74px}.bv-b.bv-wait::before{content:"";position:absolute;left:50%;top:50%;width:260px;height:260px;transform:translate(-50%,-50%);background:conic-gradient(from 0deg,rgba(76,184,12,0) 0deg,rgba(76,184,12,0) 200deg,#4CB80C 290deg,#C9FF9A 335deg,rgba(76,184,12,0) 360deg);animation:bvorbit 1.7s linear infinite}.bv-b.bv-wait::after{content:"";position:absolute;inset:1.5px;border-radius:inherit;background:#0C130B}.bv-dots{position:relative;z-index:1;display:inline-flex;align-items:center;gap:6px;height:8px}.bv-d{display:block;width:7px;height:7px;border-radius:50%;background:#EAF7DF;box-shadow:0 0 8px rgba(120,230,60,.75);animation:bvwave 1.25s ease-in-out infinite}.bv-d:nth-child(2){animation-delay:.16s}.bv-d:nth-child(3){animation-delay:.32s}' +
     '.bv-steps{display:flex;flex-direction:column;gap:7px;font-size:13px;line-height:1.35;color:#A9BCA6}' +
     '.bv-st{display:flex;align-items:flex-start;gap:8px;animation:bvin .2s ease-out both}.bv-st i{width:14px;height:18px;flex:none;display:inline-flex;align-items:center;justify-content:center;font-style:normal}' +
     '.bv-st.cur i::before{content:"";width:10px;height:10px;border-radius:50%;border:2px solid rgba(76,184,12,.3);border-top-color:#4CB80C;animation:bvspin .8s linear infinite}' +
@@ -608,7 +608,7 @@ bvBuild(KB);
     '.bv-foot{flex:none;padding:0 16px 12px;background:#060A05;font-size:11.5px;line-height:1.45;color:#9DB09A}.bv-foot a{color:#4CB80C;font-weight:600;text-decoration:none}' +
     '#bv-root button:focus-visible,#bv-root input:focus-visible{outline:2px solid #4CB80C;outline-offset:2px}' +
     '@media (max-width:520px){.bv-chips{display:none}.bv-chips.bv-keep{display:flex}.bv-label{padding:9px 30px 9px 14px;max-width:calc(100vw - 110px)}.bv-label b{font-size:14px}.bv-label span{font-size:12px;line-height:1.25}.bv-orb{width:68px;height:68px}}' +
-    '@media (prefers-reduced-motion:reduce){.bv-glow,.bv-spin,.bv-pulse,.bv-hint,.bv-panel,.bv-d,.bv-st,.bv-st.cur i::before{animation:none}}';
+    '@media (prefers-reduced-motion:reduce){.bv-glow,.bv-spin,.bv-pulse,.bv-hint,.bv-panel,.bv-st,.bv-st.cur i::before{animation:none}.bv-b.bv-wait::before{animation:none;opacity:.5}.bv-d{animation:none;opacity:.85}.bv-b.bv-wait::before{animation:none}.bv-d{animation:none;opacity:.8}}';
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
   function orb(extra, withPulse) {
@@ -639,55 +639,30 @@ bvBuild(KB);
       var r = el('div', 'bv-row' + (role === 'u' ? ' u' : '')); var b = el('div', 'bv-b', text || ''); r.appendChild(b); log.appendChild(r); log.scrollTop = log.scrollHeight; return b;
     }
     function typing(b) {
-      b.textContent = ''; var w = el('span'); w.setAttribute('role', 'img'); w.setAttribute('aria-label', 'Bottle está escribiendo');
+      b.textContent = ''; b.classList.add('bv-wait'); b.setAttribute('role', 'status'); b.setAttribute('aria-label', 'Bottle está pensando');
+      var w = el('span', 'bv-dots'); w.setAttribute('aria-hidden', 'true');
       for (var i = 0; i < 3; i++) w.appendChild(el('span', 'bv-d')); b.appendChild(w);
-    }
-    function steps(b, labels) {
-      var box = el('div', 'bv-steps'); box.setAttribute('aria-hidden', 'true'); b.textContent = ''; b.appendChild(box);
-      b.setAttribute('aria-label', 'Bottle está consultando la información del sitio'); b.setAttribute('role', 'status');
-      var i = -1, timer = null, rows = [];
-      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      function next() {
-        if (rows.length) { rows[rows.length - 1].className = 'bv-st done'; }
-        if (i + 1 >= labels.length) return;
-        i++; var r = el('div', 'bv-st cur'); r.appendChild(el('i')); r.appendChild(el('span', '', labels[i])); box.appendChild(r); rows.push(r); log.scrollTop = log.scrollHeight;
-      }
-      next();
-      if (!reduce) timer = setInterval(next, 560);
-      return { stop: function () { clearInterval(timer); }, count: labels.length, delay: reduce ? 400 : 560 };
-    }
-    function related(list) {
-      if (!list || !list.length) return;
-      var w = el('div', 'bv-chips bv-keep'); w.appendChild(el('div', 'bv-rel', 'Te puede interesar:'));
-      list.forEach(function (q) { var c = el('button', 'bv-chip', q); c.type = 'button'; c.addEventListener('click', function () { ask(q); }); w.appendChild(c); });
-      log.appendChild(w); log.scrollTop = log.scrollHeight;
     }
     function ask(text) {
       var t = String(text || '').trim(); if (!t || busy) return;
       busy = true; go.disabled = true; input.value = '';
       log.querySelectorAll('.bv-chips').forEach(function (c) { c.remove(); });
       bubble('u', t); hist.push({ role: 'user', content: t });
-      var b = bubble('b', ''), info = lookup(t), st = null, started = Date.now();
+      var b = bubble('b', ''), info = lookup(t), started = Date.now();
       function finish(a, caption, rel) {
-        if (st) st.stop();
-        b.textContent = a; b.removeAttribute('role'); b.removeAttribute('aria-label');
+                b.textContent = a; b.classList.remove('bv-wait'); b.removeAttribute('role'); b.removeAttribute('aria-label');
         if (caption) b.appendChild(el('div', 'bv-src', caption));
-        hist.push({ role: 'assistant', content: a }); related(rel);
+        hist.push({ role: 'assistant', content: a });
         log.scrollTop = log.scrollHeight; busy = false; go.disabled = false; input.focus();
       }
       function localDone() {
         var cap = info.kind === 'kb' ? 'Consultado en el sitio: «' + info.topic + '»' : (info.kind === 'none' ? 'No encontré esto en la información del sitio.' : '');
         finish(info.reply, cap, info.kind === 'chat' ? null : info.related);
       }
-      if (info.kind === 'chat' && !API) { typing(b); setTimeout(localDone, 350); return; }
-      var labels = ['Entendiendo tu pregunta…', 'Consultando la información del sitio…'];
-      if (!API) labels.push(info.kind === 'kb' ? 'Revisando: «' + info.topic + '»' : 'Buscando en las secciones del sitio…');
-      else labels.push('Revisando las secciones relacionadas…');
-      labels.push('Preparando la respuesta…');
-      st = steps(b, labels);
-      if (!API) { setTimeout(localDone, st.delay * (st.count - 1) + 450); return; }
+      typing(b);
+      if (!API) { setTimeout(localDone, info.kind === 'chat' ? 700 : 1300); return; }
       var ctl = new AbortController(); var timer = setTimeout(function () { ctl.abort(); }, 40000);
-      function wait(fn) { var left = Math.max(0, st.delay * 2 + 300 - (Date.now() - started)); setTimeout(fn, left); }
+      function wait(fn) { var left = Math.max(0, 1200 - (Date.now() - started)); setTimeout(fn, left); }
       fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: hist.slice(-9) }), signal: ctl.signal })
         .then(function (r) { if (!r.ok) throw new Error('http'); return r.json(); })
         .then(function (d) { if (!d || !d.reply) throw new Error('empty'); wait(function () { finish(String(d.reply), 'Consultado en el sitio web de Botellavirtual', info.related); }); })
