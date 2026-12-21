@@ -276,17 +276,17 @@
  ],
  [
   "¿Para qué público es cada artículo del Blog de Botellavirtual?",
-  "Cada artículo del Blog indica a quién va dirigido. Para consumidores: 3, 4, 5, 6, 7, 9, 12 y 13. Para comercios: 10 y 15. Para consumidores y comercios: 17. Para empresas: 18. Para todo público: 1, 2, 8, 11, 14 y 16. En la página del Blog se puede filtrar por público (Consumidores, Comercios o Empresas) y combinarlo con la categoría. Los números son el orden de publicación.",
+  "Cada artículo del Blog indica a quién va dirigido. Para consumidores: 3, 4, 5, 6, 7, 9, 12 y 13. Para comercios: 10, 15 y 19. Para consumidores y comercios: 17. Para empresas: 18. Para todo público: 1, 2, 8, 11, 14 y 16. En la página del Blog se puede filtrar por público (Consumidores, Comercios o Empresas) y combinarlo con la categoría. Los números son el orden de publicación.",
   "publico audiencia dirigido consumidores comercios empresas supermercados articulo blog filtrar para quien blog"
  ],
  [
   "¿Qué categorías tiene el Blog de Botellavirtual?",
-  "El Blog organiza sus artículos en seis categorías: Envases Retornables (2, 6, 7, 14 y 16), Envases Virtuales (3, 4, 9 y 12), Retornabilidad Digital (1, 11 y 13), Automatización (17 y 18), Soluciones Empresariales (5, 10 y 15) e Impacto Ambiental (8). En la página del Blog se pueden filtrar los artículos por categoría. Los números son el orden de publicación de cada artículo.",
+  "El Blog organiza sus artículos en seis categorías: Envases Retornables (2, 6, 7, 14 y 16), Envases Virtuales (3, 4, 9 y 12), Retornabilidad Digital (1, 11 y 13), Automatización (17, 18 y 19), Soluciones Empresariales (5, 10 y 15) e Impacto Ambiental (8). En la página del Blog se pueden filtrar los artículos por categoría. Los números son el orden de publicación de cada artículo.",
   "categorias blog temas filtrar envases retornables virtuales retornabilidad digital automatizacion soluciones empresariales impacto ambiental blog"
  ],
  [
   "¿Qué artículos tiene el Blog de Botellavirtual?",
-  "El Blog tiene dieciocho artículos: 1) «¿Qué es la Retornabilidad Digital?» (3 de agosto de 2026); 2) «Los envases retornables: mucho más que una botella» (7 de agosto); 3) «¿Qué son los Envases Virtuales?» (12 de agosto); 4) «¿Por qué virtualizar tus envases retornables?» (19 de agosto); 5) «¿Cómo funciona Botellavirtual en el supermercado?» (26 de agosto); 6) «¿Por qué guardar botellas retornables en casa?» (2 de septiembre); 7) «¿Qué hacer con las botellas retornables vacías?» (9 de septiembre); 8) «Un país donde todos los envases vuelven» (15 de septiembre); 9) «¿Por qué limitar tus envases retornables a una sola bebida?» (16 de septiembre); 10) «¿Qué gana un supermercado con la retornabilidad digital?» (23 de septiembre); 11) «Dónde entra Botellavirtual en el ciclo de los envases retornables» (30 de septiembre); 12) «¿Qué pasa con el valor de un envase retornable cuando lo devolvés?» (7 de octubre); 13) «¿Por qué devolver un envase retornable debería ser fácil?» (14 de octubre); 14) «¿De quién es un envase retornable cuando está en circulación?» (21 de octubre); 15) «Retornabilidad Digital: nuevas oportunidades para supermercados» (4 de noviembre); 16) «¿Cuántas veces se puede reutilizar una botella retornable?» (11 de noviembre); 17) «¿Cómo funcionan las máquinas receptoras de Envases Retornables?» (2 de diciembre); 18) «Desde 2012 innovando en la recepción de envases» (16 de diciembre). Puedo explicarte el contenido de cualquiera.",
+  "El Blog tiene diecinueve artículos: 1) «¿Qué es la Retornabilidad Digital?» (3 de agosto de 2026); 2) «Los envases retornables: mucho más que una botella» (7 de agosto); 3) «¿Qué son los Envases Virtuales?» (12 de agosto); 4) «¿Por qué virtualizar tus envases retornables?» (19 de agosto); 5) «¿Cómo funciona Botellavirtual en el supermercado?» (26 de agosto); 6) «¿Por qué guardar botellas retornables en casa?» (2 de septiembre); 7) «¿Qué hacer con las botellas retornables vacías?» (9 de septiembre); 8) «Un país donde todos los envases vuelven» (15 de septiembre); 9) «¿Por qué limitar tus envases retornables a una sola bebida?» (16 de septiembre); 10) «¿Qué gana un supermercado con la retornabilidad digital?» (23 de septiembre); 11) «Dónde entra Botellavirtual en el ciclo de los envases retornables» (30 de septiembre); 12) «¿Qué pasa con el valor de un envase retornable cuando lo devolvés?» (7 de octubre); 13) «¿Por qué devolver un envase retornable debería ser fácil?» (14 de octubre); 14) «¿De quién es un envase retornable cuando está en circulación?» (21 de octubre); 15) «Retornabilidad Digital: nuevas oportunidades para supermercados» (4 de noviembre); 16) «¿Cuántas veces se puede reutilizar una botella retornable?» (11 de noviembre); 17) «¿Cómo funcionan las máquinas receptoras de Envases Retornables?» (2 de diciembre); 18) «Desde 2012 innovando en la recepción de envases» (16 de diciembre); 19) «Máquinas receptoras de Envases Retornables: guía para comercios» (21 de diciembre). Puedo explicarte el contenido de cualquiera.",
   "blog articulos publicaciones lista cuales temas leer contenido escribe publican ultimos recientes articulo post blog articulos"
  ],
  [
@@ -643,6 +643,51 @@
   "¿Qué dice el Blog sobre la tecnología desarrollada en Costa Rica?",
   "Que desde Costa Rica es posible desarrollar tecnología especializada para atender los desafíos de la retornabilidad. Botellavirtual sigue trabajando para conectar consumidores, establecimientos comerciales y empresas productoras, y afirma que no está comenzando a conocer la retornabilidad: desde 2012 trabaja, aprende e innova en tecnologías de recepción de envases, y hoy esa experiencia se materializa en Botellavirtual. (B18)",
   "tecnologia costa rica desarrollada especializada consumidores establecimientos productoras 2012 experiencia"
+ ],
+ [
+  "¿De qué trata el Blog «Máquinas receptoras de Envases Retornables: guía para comercios»?",
+  "Es una guía para comercios (categoría Automatización, 21 de diciembre de 2026) que responde preguntas frecuentes sobre las máquinas receptoras de envases: si hacen falta para implementar Botellavirtual, cuántos envases reciben, qué tipos de envases aceptan, cómo las usa el consumidor, cómo avisan al comercio, cuántos tiquetes imprimen, espacio, consumo eléctrico, vida útil, mantenimiento y modalidades de venta y alquiler. (B19)",
+  "guia comercios maquinas receptoras envases retornables preguntas frecuentes capacidad espacio mantenimiento venta alquiler blog 19 blog maquinas"
+ ],
+ [
+  "¿Es necesario tener una máquina receptora para implementar Botellavirtual?",
+  "No. Botellavirtual permite tres modalidades de recepción de Envases Retornables: manual (con el personal del establecimiento), automatizada (con máquinas receptoras) e híbrida (combinando ambas). Así la Retornabilidad Digital se puede incorporar tanto en pequeños comercios como en grandes cadenas de supermercados, sin importar su infraestructura y volumen de recepción. Las máquinas son herramientas de automatización que complementan la tecnología de Botellavirtual. (Blog 19)",
+  "necesaria maquina receptora implementar botellavirtual manual automatizada hibrida pequeños comercios blog maquinas"
+ ],
+ [
+  "¿Cuántos envases puede recibir una máquina receptora?",
+  "Depende del equipo, de las dimensiones de los envases y de la configuración de los depósitos internos. Como referencia, algunos equipos con los que Botellavirtual ha trabajado tienen una capacidad aproximada de 700 envases en ciertas configuraciones, y los depósitos para recepción amortiguada de envases de vidrio pueden almacenar unas 350 botellas de 330 ml. Los envases más grandes ocupan más espacio. El equipo se elige según el volumen de devolución de cada establecimiento. (Blog 19)",
+  "capacidad cuantos envases maquina receptora 700 350 botellas 330 ml almacenamiento blog maquinas"
+ ],
+ [
+  "¿Qué tipos de envases reciben las máquinas receptoras de Botellavirtual?",
+  "Pueden configurarse para reconocer varios formatos de Envases Retornables de los productores participantes: botellas retornables de cerveza de 350 ml y de un litro, y botellas plásticas retornables de gaseosas de 2,5 litros de distintas marcas participantes. Los bidones o garrafones de agua de 18,9 litros se gestionan con la recepción manual. A diferencia de los sistemas de reciclaje, se conserva la integridad física del envase para que regrese al productor y siga su ciclo de reutilización. (Blog 19)",
+  "tipos envases maquina receptora cerveza 350 litro gaseosa 2,5 bidon garrafon 18,9 reciclaje integridad blog maquinas"
+ ],
+ [
+  "¿Cuántos tiquetes imprime una máquina receptora y cómo se ve el tiquete?",
+  "Las máquinas usan impresoras térmicas, sin cartuchos de tinta. Como referencia, algunos equipos pueden imprimir unos 4.700 tiquetes por rollo de papel, cantidad que varía según la longitud y el contenido de cada tiquete. El cambio de papel es parte de las tareas habituales de atención. (Blog 19)",
+  "tiquetes rollo papel impresora termica 4.700 cuantos imprime maquina receptora blog maquinas"
+ ],
+ [
+  "¿Cuánto espacio, peso y electricidad necesita una máquina receptora?",
+  "Como referencia, un equipo compacto de las implementaciones de Botellavirtual mide 1,83 m de alto, 80 cm de ancho y 60 cm de profundidad (0,48 m² de superficie), pesa unos 140 kg y recibe hasta 20 envases por minuto. Su potencia eléctrica va de 40 W (mínima) a 500 W (máxima) y el consumo real depende del tiempo de funcionamiento y del volumen de operaciones. Los requisitos eléctricos y de conectividad se definen en la evaluación técnica de cada instalación, y hay que dejar espacio para el acceso de consumidores y para atención y mantenimiento. (Blog 19)",
+  "espacio dimensiones peso altura ancho profundidad consumo electrico potencia 40 W 500 W velocidad 20 envases por minuto maquina receptora blog maquinas"
+ ],
+ [
+  "¿Cómo sabe el comercio cuándo debe atender la máquina receptora?",
+  "Las máquinas tienen indicadores de estado que, según el equipo y su configuración, pueden avisar de depósitos llenos, necesidad de limpieza, situaciones que requieren asistencia técnica o interrupciones del servicio. El monitoreo remoto también puede complementar la supervisión. (Blog 19)",
+  "atencion indicadores estado deposito lleno limpieza asistencia tecnica monitoreo remoto maquina receptora comercio blog maquinas"
+ ],
+ [
+  "¿Las máquinas receptoras necesitan mantenimiento y cuánto duran?",
+  "Sí: necesitan mantenimiento preventivo y, cuando corresponda, correctivo (limpieza, revisión de componentes, verificación de los sistemas de recepción y almacenamiento y de la impresora, y sustitución de piezas), además de capacitar al personal. La vida útil depende de la calidad del equipo, el volumen de envases, las condiciones de instalación, la frecuencia del mantenimiento, la disponibilidad de repuestos y el uso adecuado. (Blog 19)",
+  "mantenimiento vida util cuanto dura maquina receptora preventivo correctivo repuestos capacitar personal blog maquinas"
+ ],
+ [
+  "¿Se pueden comprar o alquilar las máquinas receptoras de Botellavirtual?",
+  "Sí, Botellavirtual ofrece venta y alquiler. En el alquiler se incorpora la recepción automatizada sin una inversión inicial equivalente a comprar el equipo, y el mantenimiento y soporte técnico se definen en las condiciones de contratación. En la compra el establecimiento adquiere sus equipos y la garantía, el mantenimiento, la asistencia técnica y los repuestos se definen según los equipos y servicios contratados. El departamento comercial ayuda a elegir la alternativa más conveniente: se puede escribir desde la página de Contacto. (Blog 19)",
+  "comprar alquilar venta alquiler maquinas receptoras modalidad inversion garantia soporte departamento comercial contacto blog maquinas"
  ],
  [
   "¿Cómo funcionan las máquinas receptoras de Envases Retornables?",
