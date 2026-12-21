@@ -261,7 +261,7 @@
  ],
  [
   "¿Tienen un blog?",
-  "Sí. El Blog de Botellavirtual tiene artículos sobre Retornabilidad Digital, Envases Virtuales y envases retornables: «¿Qué es la Retornabilidad Digital?», «Los envases retornables: mucho más que una botella», «¿Qué son los Envases Virtuales?», «¿Por qué virtualizar tus envases retornables?» «¿Cómo funciona Botellavirtual en el supermercado?», «¿Por qué guardar botellas retornables en casa?» y «¿Qué hacer con las botellas retornables vacías?». Conozco el contenido de todos y puedo explicártelo.",
+  "Sí. El Blog de Botellavirtual tiene artículos sobre Retornabilidad Digital, Envases Virtuales y envases retornables: «¿Qué es la Retornabilidad Digital?», «Los envases retornables: mucho más que una botella», «¿Qué son los Envases Virtuales?», «¿Por qué virtualizar tus envases retornables?» «¿Cómo funciona Botellavirtual en el supermercado?», «¿Por qué guardar botellas retornables en casa?», «¿Qué hacer con las botellas retornables vacías?» y «Un país donde todos los envases vuelven». Conozco el contenido de todos y puedo explicártelo.",
   "blog articulos noticias publicaciones leer contenido envases retornables aprender tienen blog"
  ],
  [
@@ -276,7 +276,7 @@
  ],
  [
   "¿Qué artículos tiene el Blog de Botellavirtual?",
-  "El Blog tiene siete artículos: 1) «¿Qué es la Retornabilidad Digital?» (3 de agosto de 2026); 2) «Los envases retornables: mucho más que una botella» (7 de agosto); 3) «¿Qué son los Envases Virtuales?» (12 de agosto); 4) «¿Por qué virtualizar tus envases retornables?» (19 de agosto); 5) «¿Cómo funciona Botellavirtual en el supermercado?» (26 de agosto); 6) «¿Por qué guardar botellas retornables en casa?» (2 de septiembre); 7) «¿Qué hacer con las botellas retornables vacías?» (9 de septiembre). Puedo explicarte el contenido de cualquiera.",
+  "El Blog tiene ocho artículos: 1) «¿Qué es la Retornabilidad Digital?» (3 de agosto de 2026); 2) «Los envases retornables: mucho más que una botella» (7 de agosto); 3) «¿Qué son los Envases Virtuales?» (12 de agosto); 4) «¿Por qué virtualizar tus envases retornables?» (19 de agosto); 5) «¿Cómo funciona Botellavirtual en el supermercado?» (26 de agosto); 6) «¿Por qué guardar botellas retornables en casa?» (2 de septiembre); 7) «¿Qué hacer con las botellas retornables vacías?» (9 de septiembre); 8) «Un país donde todos los envases vuelven» (15 de septiembre). Puedo explicarte el contenido de cualquiera.",
   "blog articulos publicaciones lista cuales temas leer contenido escribe publican ultimos recientes articulo post blog articulos"
  ],
  [
@@ -593,6 +593,36 @@
   "¿Por qué más comodidad puede significar más reutilización?",
   "Porque si queremos que cada vez más personas elijan envases retornables, también tenemos que conseguir que reutilizar sea una opción cómoda para la vida cotidiana. (Blog «¿Qué hacer con las botellas retornables vacías?»)",
   "mas comodidad significar mas reutilizacion personas elijan retornables opcion comoda vida cotidiana comodidad reutilizacion"
+ ],
+ [
+  "¿De qué trata el artículo «Un país donde todos los envases vuelven»?",
+  "Es el artículo del 15 de septiembre de 2026, Día de la Independencia de Costa Rica: celebra la historia y la identidad del país, recuerda que los envases retornables forman parte de la vida cotidiana de los costarricenses y presenta la retornabilidad digital y la innovación hecha en Costa Rica. (Blog «Un país donde todos los envases vuelven»)",
+  "pais donde todos envases vuelven 15 septiembre independencia costa rica celebra innovacion hecha retornabilidad digital articulo pais envases vuelven independencia"
+ ],
+ [
+  "¿Qué significa «Volver también puede ser avanzar»?",
+  "Una botella se compra, se disfruta, se devuelve y vuelve a utilizarse: es una idea sencilla pero poderosa, porque un envase que todavía puede cumplir su función no tiene por qué convertirse en residuo. La retornabilidad nos recuerda que avanzar no siempre significa desechar lo anterior para comenzar de nuevo; a veces significa hacer que aquello que funciona funcione todavía mejor. (Blog «Un país donde todos los envases vuelven»)",
+  "volver tambien puede ser avanzar generaciones botella compra disfruta devuelve reutiliza residuo funciona mejor volver avanzar"
+ ],
+ [
+  "¿Botellavirtual busca reemplazar la retornabilidad?",
+  "No. Botellavirtual construye una nueva capa tecnológica sobre el sistema que Costa Rica ya conoce: conecta al consumidor con el punto de venta y complementa el ciclo físico mediante Envases Virtuales. El envase físico vuelve al sistema para continuar su recorrido y su valor queda disponible para el consumidor de manera digital. No buscamos reemplazar la retornabilidad: estamos desarrollando tecnología para hacerla más sencilla. (Blog «Un país donde todos los envases vuelven»)",
+  "reemplazar retornabilidad nueva capa tecnologica conecta consumidor punto de venta complementa ciclo fisico envases virtuales sencilla reemplazar retornabilidad"
+ ],
+ [
+  "¿Botellavirtual es una tecnología costarricense?",
+  "Sí. Botellavirtual nació en Costa Rica y es una tecnología costarricense desarrollada para aportar una nueva herramienta al ecosistema de los envases retornables, conectando retornabilidad, consumidores y puntos de venta a través de una experiencia digital. Para nosotros, desarrollar tecnología desde un país pequeño demuestra que las grandes transformaciones también pueden comenzar aquí. (Blog «Un país donde todos los envases vuelven»)",
+  "tecnologia costarricense nacio costa rica innovacion hecha pais pequeno grandes ideas desarrollada costarricense innovacion"
+ ],
+ [
+  "¿Qué Costa Rica quiere construir Botellavirtual?",
+  "Una Costa Rica donde devolver un envase sea sencillo, donde la tecnología facilite la retornabilidad en lugar de complicarla, donde consumidores, supermercados, productores y tecnología formen parte de un mismo ciclo, donde los Envases Virtuales den mayor libertad al consumidor mientras los envases físicos siguen volviendo y reutilizándose, y donde innovación y sostenibilidad no sean caminos separados sino parte de una misma visión de futuro. (Blog «Un país donde todos los envases vuelven»)",
+  "costa rica construyendo devolver sencillo tecnologia facilite ciclo supermercados productores innovacion sostenibilidad vision futuro costa rica futuro"
+ ],
+ [
+  "¿Cuál es el mensaje del 15 de septiembre de Botellavirtual?",
+  "Un país donde todos los envases vuelven: celebrar la independencia y también la capacidad de crear, desarrollar y construir desde Costa Rica, un país que protege lo que tiene, reutiliza antes de desechar, desarrolla tecnología y convierte conocimiento en innovación. El objetivo es un futuro en el que, después de disfrutar lo que contienen, todos los envases vuelvan. Viva Costa Rica. (Blog «Un país donde todos los envases vuelven»)",
+  "15 septiembre independencia mensaje todos envases vuelvan pais pequeno grandes ideas viva costa rica independencia mensaje"
  ]
 ];
   var API = (window.BOTTLE_CONFIG && window.BOTTLE_CONFIG.apiUrl) || '';
