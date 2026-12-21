@@ -106,7 +106,7 @@ a:hover{opacity:.88}
 .bl-filtered>.bl-card:last-child:nth-child(even){grid-column:auto;flex-direction:column}
 .bl-filtered>.bl-card:last-child:nth-child(even) .im{flex:none}
 @media (max-width:860px){.bl-cats{flex-wrap:nowrap;overflow-x:auto;margin-right:-32px;padding-right:32px;scrollbar-width:none}.bl-cats::-webkit-scrollbar{display:none}.bl-cats button{flex:0 0 auto}}
-.car-dots{display:none}
+.bl-cards>[data-hide=true]{display:none!important}.bl-filtered{align-items:stretch!important}.bl-filtered .bl-card.feat h2{font-size:clamp(22px,2.4vw,28px)!important;line-height:1.15!important}.car-dots{display:none}
 @media (max-width:760px){
 .bl-cards{display:flex!important;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px!important;margin:0 -32px;padding:0 32px 8px;scroll-padding:0 32px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .bl-cards::-webkit-scrollbar{display:none}
@@ -195,7 +195,7 @@ body{margin:0}
 <div class="bl-cats bl-auds" data-audfilter role="group" aria-label="Filtrar artículos por público"><span class="bl-lab">Público</span><button type="button" data-aud="all" aria-pressed="true">Todos</button><button type="button" data-aud="Consumidores" aria-pressed="false">Consumidores</button><button type="button" data-aud="Comercios" aria-pressed="false">Comercios</button><button type="button" data-aud="Empresas" aria-pressed="false">Empresas</button></div>
 <p style="margin:0 0 24px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7F917C">Artículos recientes</p>
 <div class="bl-cards" data-carousel="artículo" role="region" aria-label="Artículos del Blog" tabindex="0">
-<a data-cat="Automatización" data-aud="Comercios" href="blog-botellavirtual-maquinas-receptoras-envases-retornables.html" class="glass bl-card feat">
+<a data-cat="Automatización" data-aud="Comercios" data-hide="false" href="blog-botellavirtual-maquinas-receptoras-envases-retornables.html" class="glass bl-card feat">
 <div class="im"><img fetchpriority="high" width="1280" height="720" src="assets/462158361703bb1cf3707ed98aeddd44.jpg" alt="Recepción automatizada de Envases Retornables: máquina receptora de Botellavirtual en un supermercado"></div>
 <div class="bl-ft" style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Automatización</span> &nbsp;•&nbsp; Para comercios &nbsp;•&nbsp; 21 de diciembre de 2026 &nbsp;•&nbsp; 7 min de lectura</p>
@@ -204,7 +204,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Automatización" data-aud="Empresas" href="blog-desde-2012-innovando-recepcion-envases.html" class="glass bl-card">
+<a data-cat="Automatización" data-aud="Empresas" data-hide="false" href="blog-desde-2012-innovando-recepcion-envases.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="720" src="assets/a899b11879c4d05cea6251c1180c3240.jpg" alt="Desde 2012, innovando en la recepción de envases. Más de una década de experiencia en Costa Rica"></div>
 <div class="bl-ft" style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Automatización</span> &nbsp;•&nbsp; Para empresas &nbsp;•&nbsp; 16 de diciembre de 2026 &nbsp;•&nbsp; 4 min de lectura</p>
@@ -213,7 +213,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Automatización" data-aud="Consumidores Comercios" href="blog-como-funcionan-maquinas-receptoras-envases-retornables.html" class="glass bl-card">
+<a data-cat="Automatización" data-aud="Consumidores Comercios" data-hide="false" href="blog-como-funcionan-maquinas-receptoras-envases-retornables.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="720" src="assets/5303f3fc2300939a05bca37f7ea9434c.jpg" alt="¿Cómo funcionan las máquinas receptoras de Envases Retornables? Tecnología y experiencia desde 2012 en Costa Rica"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Automatización</span> &nbsp;•&nbsp; Para consumidores y comercios &nbsp;•&nbsp; 2 de diciembre de 2026 &nbsp;•&nbsp; 6 min de lectura</p>
@@ -222,7 +222,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Envases Retornables" data-aud="General" href="blog-cuantas-veces-reutilizar-botella-retornable.html" class="glass bl-card">
+<a data-cat="Envases Retornables" data-aud="General" data-hide="false" href="blog-cuantas-veces-reutilizar-botella-retornable.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="720" src="assets/19a7dd6442abc6da42f23386310ba2e5.jpg" alt="Botellas retornables de vidrio en cajas dentro de una planta de recuperación e inspección"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Envases Retornables</span> &nbsp;•&nbsp; Para todo público &nbsp;•&nbsp; 11 de noviembre de 2026 &nbsp;•&nbsp; 6 min de lectura</p>
@@ -231,7 +231,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Soluciones Empresariales" data-aud="Comercios" href="blog-retornabilidad-digital-oportunidades-supermercados.html" class="glass bl-card">
+<a data-cat="Soluciones Empresariales" data-aud="Comercios" data-hide="false" href="blog-retornabilidad-digital-oportunidades-supermercados.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="720" src="assets/f89ab6c895b176ce43d8af50aab44cee.jpg" alt="Retornabilidad Digital: de cada devolución, nuevas oportunidades para supermercados"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Soluciones Empresariales</span> &nbsp;•&nbsp; Para comercios &nbsp;•&nbsp; 4 de noviembre de 2026 &nbsp;•&nbsp; 6 min de lectura</p>
@@ -240,7 +240,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Envases Retornables" data-aud="General" href="blog-de-quien-es-envase-retornable-en-circulacion.html" class="glass bl-card">
+<a data-cat="Envases Retornables" data-aud="General" data-hide="false" href="blog-de-quien-es-envase-retornable-en-circulacion.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="512" src="assets/e037fb33f098f4fb3feb0e3f17041bec.jpg" alt="¿De quién es un envase retornable cuando está en circulación? Consumidor, comercio, circulación y nuevo ciclo"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Envases Retornables</span> &nbsp;•&nbsp; Para todo público &nbsp;•&nbsp; 21 de octubre de 2026 &nbsp;•&nbsp; 7 min de lectura</p>
@@ -249,7 +249,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Retornabilidad Digital" data-aud="Consumidores" href="blog-devolver-envase-retornable-facil.html" class="glass bl-card">
+<a data-cat="Retornabilidad Digital" data-aud="Consumidores" data-hide="false" href="blog-devolver-envase-retornable-facil.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="853" src="assets/0c88432fd2bdac55b249f4aee715cc2e.jpg" alt="¿Por qué devolver un envase retornable debería ser fácil? Comprar, devolver, reutilizar y volver a empezar"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Retornabilidad Digital</span> &nbsp;•&nbsp; Para consumidores &nbsp;•&nbsp; 14 de octubre de 2026 &nbsp;•&nbsp; 4 min de lectura</p>
@@ -258,7 +258,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Envases Virtuales" data-aud="Consumidores" href="blog-valor-envase-retornable-cuando-lo-devolves.html" class="glass bl-card">
+<a data-cat="Envases Virtuales" data-aud="Consumidores" data-hide="false" href="blog-valor-envase-retornable-cuando-lo-devolves.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="1067" src="assets/7301803ec6f923d1122891b55e598c34.jpg" alt="Terminas la bebida. Su valor continúa. Un envase retornable no está diseñado para ser un residuo: está diseñado para volver"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Envases Virtuales</span> &nbsp;•&nbsp; Para consumidores &nbsp;•&nbsp; 7 de octubre de 2026 &nbsp;•&nbsp; 3 min de lectura</p>
@@ -267,7 +267,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Retornabilidad Digital" data-aud="General" href="blog-donde-entra-botellavirtual-ciclo-envases-retornables.html" class="glass bl-card">
+<a data-cat="Retornabilidad Digital" data-aud="General" data-hide="false" href="blog-donde-entra-botellavirtual-ciclo-envases-retornables.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="853" src="assets/c4b12f9420b6e5195e417093b7925575.jpg" alt="Dónde entra Botellavirtual en el ciclo de los envases retornables: el ciclo físico del envase y la capa de retornabilidad digital"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Retornabilidad Digital</span> &nbsp;•&nbsp; Para todo público &nbsp;•&nbsp; 30 de septiembre de 2026 &nbsp;•&nbsp; 5 min de lectura</p>
@@ -276,7 +276,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Soluciones Empresariales" data-aud="Comercios" href="blog-que-gana-supermercado-retornabilidad-digital.html" class="glass bl-card">
+<a data-cat="Soluciones Empresariales" data-aud="Comercios" data-hide="false" href="blog-que-gana-supermercado-retornabilidad-digital.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="853" src="assets/22216b852d4a4d91e83ebe8e219142ca.jpg" alt="¿Qué gana un supermercado con la retornabilidad digital? La tecnología puede hacer que la retornabilidad sea más sencilla para el consumidor y generar nuevas oportunidades para el supermercado"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Soluciones Empresariales</span> &nbsp;•&nbsp; Para comercios &nbsp;•&nbsp; 23 de septiembre de 2026 &nbsp;•&nbsp; 4 min de lectura</p>
@@ -285,7 +285,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Envases Virtuales" data-aud="Consumidores" href="blog-limitar-envases-retornables-una-bebida.html" class="glass bl-card">
+<a data-cat="Envases Virtuales" data-aud="Consumidores" data-hide="false" href="blog-limitar-envases-retornables-una-bebida.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="1024" src="assets/de7bac29413ffab59cce31cef23ac65e.jpg" alt="¿Por qué limitar tus envases retornables a una sola bebida? Los envases retornables existen para volver a utilizarse muchas veces"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Envases Virtuales</span> &nbsp;•&nbsp; Para consumidores &nbsp;•&nbsp; 16 de septiembre de 2026 &nbsp;•&nbsp; 2 min de lectura</p>
@@ -294,7 +294,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Impacto Ambiental" data-aud="General" href="blog-pais-donde-todos-los-envases-vuelven.html" class="glass bl-card">
+<a data-cat="Impacto Ambiental" data-aud="General" data-hide="false" href="blog-pais-donde-todos-los-envases-vuelven.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="853" src="assets/dafd685e3fa40b6b16f5fa599c83feb1.jpg" alt="Un país donde todos los envases vuelven. Nuestra independencia también se celebra cuidando lo que nos hace únicos. Hecho en Costa Rica"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Impacto Ambiental</span> &nbsp;•&nbsp; Para todo público &nbsp;•&nbsp; 15 de septiembre de 2026 &nbsp;•&nbsp; 3 min de lectura</p>
@@ -303,7 +303,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Envases Retornables" data-aud="Consumidores" href="blog-botellas-retornables-vacias.html" class="glass bl-card">
+<a data-cat="Envases Retornables" data-aud="Consumidores" data-hide="false" href="blog-botellas-retornables-vacias.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="853" src="assets/27fbc58344a95e2e30bf7ec2eda7904d.jpg" alt="¿Qué hacer con las botellas retornables vacías? Una persona se pregunta qué hacer con sus botellas retornables vacías mientras llega el momento de utilizarlas nuevamente"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Envases Retornables</span> &nbsp;•&nbsp; Para consumidores &nbsp;•&nbsp; 9 de septiembre de 2026 &nbsp;•&nbsp; 2 min de lectura</p>
@@ -312,7 +312,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Envases Retornables" data-aud="Consumidores" href="blog-guardar-botellas-retornables.html" class="glass bl-card">
+<a data-cat="Envases Retornables" data-aud="Consumidores" data-hide="false" href="blog-guardar-botellas-retornables.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="853" src="assets/524b3b808b4c3a47a09cb16871e5c59b.jpg" alt="¿Por qué guardar botellas retornables en casa? Guardar botellas vacías ocupa espacio y tiempo; digitalizarlas te da libertad"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Envases Retornables</span> &nbsp;•&nbsp; Para consumidores &nbsp;•&nbsp; 2 de septiembre de 2026 &nbsp;•&nbsp; 2 min de lectura</p>
@@ -321,7 +321,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Soluciones Empresariales" data-aud="Consumidores" href="blog-botellavirtual-supermercado.html" class="glass bl-card">
+<a data-cat="Soluciones Empresariales" data-aud="Consumidores" data-hide="false" href="blog-botellavirtual-supermercado.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="853" src="assets/ac266d0923bfef85de1965980c49f590.jpg" alt="¿Cómo funciona Botellavirtual en el supermercado? Una persona consulta sus envases virtuales en la app"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Soluciones Empresariales</span> &nbsp;•&nbsp; Para consumidores &nbsp;•&nbsp; 26 de agosto de 2026 &nbsp;•&nbsp; 4 min de lectura</p>
@@ -330,7 +330,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Envases Virtuales" data-aud="Consumidores" href="blog-virtualizar-envases-retornables.html" class="glass bl-card">
+<a data-cat="Envases Virtuales" data-aud="Consumidores" data-hide="false" href="blog-virtualizar-envases-retornables.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="853" src="assets/f717e54785ae4a702ecf649c36363e78.jpg" alt="Menos carga. Menos espacio. Más reutilización: no más envases en casa, siempre disponibles en tu cuenta"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Envases Virtuales</span> &nbsp;•&nbsp; Para consumidores &nbsp;•&nbsp; 19 de agosto de 2026 &nbsp;•&nbsp; 4 min de lectura</p>
@@ -339,7 +339,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Envases Virtuales" data-aud="Consumidores" href="blog-envases-virtuales.html" class="glass bl-card">
+<a data-cat="Envases Virtuales" data-aud="Consumidores" data-hide="false" href="blog-envases-virtuales.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="853" src="assets/6999d84270a704ccf9deb7447f58beee.jpg" alt="¿Qué son los Envases Virtuales? La representación digital de tus envases retornables"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Envases Virtuales</span> &nbsp;•&nbsp; Para consumidores &nbsp;•&nbsp; 12 de agosto de 2026 &nbsp;•&nbsp; 4 min de lectura</p>
@@ -348,7 +348,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Envases Retornables" data-aud="General" href="blog-envases-retornables.html" class="glass bl-card">
+<a data-cat="Envases Retornables" data-aud="General" data-hide="false" href="blog-envases-retornables.html" class="glass bl-card">
 <div class="im"><img fetchpriority="high" width="1280" height="853" src="assets/4e7f3bd9a658a7e598659f6b3d37caea.jpg" alt="¿Qué son los envases retornables? Comparación entre un envase desechable y un envase retornable"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Envases Retornables</span> &nbsp;•&nbsp; Para todo público &nbsp;•&nbsp; 7 de agosto de 2026 &nbsp;•&nbsp; 4 min de lectura</p>
@@ -357,7 +357,7 @@ body{margin:0}
 <span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
 </a>
-<a data-cat="Retornabilidad Digital" data-aud="General" href="blog-retornabilidad-digital.html" class="glass bl-card">
+<a data-cat="Retornabilidad Digital" data-aud="General" data-hide="false" href="blog-retornabilidad-digital.html" class="glass bl-card">
 <div class="im"><img loading="lazy" decoding="async" width="1280" height="853" src="assets/85f2cd847cc5a4f4fd3360a966fb46e0.jpg" alt="Botellavirtual: la nueva forma de reutilizar envases retornables"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Retornabilidad Digital</span> &nbsp;•&nbsp; Para todo público &nbsp;•&nbsp; 3 de agosto de 2026 &nbsp;•&nbsp; 4 min de lectura</p>
