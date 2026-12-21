@@ -261,7 +261,7 @@
  ],
  [
   "¿Tienen un blog?",
-  "Sí. El Blog de Botellavirtual tiene artículos sobre Retornabilidad Digital, Envases Virtuales y envases retornables: «¿Qué es la Retornabilidad Digital?», «Los envases retornables: mucho más que una botella», «¿Qué son los Envases Virtuales?», «¿Por qué virtualizar tus envases retornables?» y «¿Cómo funciona Botellavirtual en el supermercado?». Conozco el contenido de todos y puedo explicártelo.",
+  "Sí. El Blog de Botellavirtual tiene artículos sobre Retornabilidad Digital, Envases Virtuales y envases retornables: «¿Qué es la Retornabilidad Digital?», «Los envases retornables: mucho más que una botella», «¿Qué son los Envases Virtuales?», «¿Por qué virtualizar tus envases retornables?» «¿Cómo funciona Botellavirtual en el supermercado?» y «¿Por qué guardar botellas retornables en casa?». Conozco el contenido de todos y puedo explicártelo.",
   "blog articulos noticias publicaciones leer contenido envases retornables aprender tienen blog"
  ],
  [
@@ -276,7 +276,7 @@
  ],
  [
   "¿Qué artículos tiene el Blog de Botellavirtual?",
-  "El Blog tiene cinco artículos: 1) «¿Qué es la Retornabilidad Digital?» (3 de agosto de 2026); 2) «Los envases retornables: mucho más que una botella» (7 de agosto); 3) «¿Qué son los Envases Virtuales?» (12 de agosto); 4) «¿Por qué virtualizar tus envases retornables?» (19 de agosto); 5) «¿Cómo funciona Botellavirtual en el supermercado?» (26 de agosto). Puedo explicarte el contenido de cualquiera.",
+  "El Blog tiene seis artículos: 1) «¿Qué es la Retornabilidad Digital?» (3 de agosto de 2026); 2) «Los envases retornables: mucho más que una botella» (7 de agosto); 3) «¿Qué son los Envases Virtuales?» (12 de agosto); 4) «¿Por qué virtualizar tus envases retornables?» (19 de agosto); 5) «¿Cómo funciona Botellavirtual en el supermercado?» (26 de agosto); 6) «¿Por qué guardar botellas retornables en casa?» (2 de septiembre). Puedo explicarte el contenido de cualquiera.",
   "blog articulos publicaciones lista cuales temas leer contenido escribe publican ultimos recientes articulo post blog articulos"
  ],
  [
@@ -518,6 +518,46 @@
   "¿Qué idea hay detrás de Botellavirtual?",
   "Los envases retornables existen desde hace décadas y son una de las formas más sencillas de reutilización: el reto no es necesariamente inventar un nuevo envase, sino mejorar la manera de utilizar los que ya existen. Botellavirtual nace de usar tecnología para hacer más fácil la retornabilidad: devolvés tus envases, se acreditan a tu cuenta y los utilizás cuando los necesitás, sin tener que llevarlos siempre con vos. (Blog «¿Cómo funciona Botellavirtual en el supermercado?»)",
   "idea detras botellavirtual nace origen por que existe mision hacer facil retornabilidad mejorar envases existentes tres pasos idea botellavirtual nace"
+ ],
+ [
+  "¿Por qué guardar botellas retornables en casa?",
+  "Es uno de los hábitos más comunes: se guardan las botellas vacías (debajo de la pila, en una caja, en el patio, en la cochera o en un rincón de la cocina) hasta la próxima visita al supermercado, porque hace falta conservar el envase para poder utilizarlo nuevamente. La pregunta del artículo es qué pasaría si pudiéramos devolverlo antes y conservar digitalmente el derecho a utilizar otro envase retornable cuando realmente lo necesitemos. (Blog «¿Por qué guardar botellas retornables en casa?»)",
+  "por que guardar botellas retornables casa vacias acumular acumuladas almacenar guardarlas habito pila caja patio cochera cocina espacio guardar botellas casa"
+ ],
+ [
+  "¿Puedo devolver hoy mis botellas y utilizarlas después?",
+  "Sí. Con Botellavirtual podés devolver hoy tus botellas vacías y utilizar esos envases posteriormente, cuando vayás a comprar nuevamente una bebida retornable. No necesitás conservar las mismas botellas físicamente hasta ese momento: entregás tus envases en un punto habilitado y se acreditan en tu cuenta como Envases Virtuales. (Blog «¿Por qué guardar botellas retornables en casa?»)",
+  "devolver hoy utilizar despues luego despues posteriormente mismas botellas fisicamente conservar acreditan cuenta envases virtuales devolver hoy usar despues"
+ ],
+ [
+  "¿Qué dos momentos separa Botellavirtual?",
+  "Separa dos momentos que tradicionalmente ocurren juntos: devolver el envase y volver a utilizarlo. Así, devolver deja de depender necesariamente del momento de comprar. (Blog «¿Por qué guardar botellas retornables en casa?»)",
+  "separa dos momentos devolver envase volver utilizarlo juntos depender momento comprar tradicionalmente dos momentos"
+ ],
+ [
+  "¿Digitalizar un envase elimina el envase físico?",
+  "No. Digitalizar un envase no significa eliminar el envase físico: el envase continúa formando parte del sistema de retornabilidad, regresa, circula y puede volver a utilizarse. Lo que cambia es la experiencia de la persona: en lugar de mantener botellas vacías almacenadas esperando la próxima compra, Botellavirtual permite mantener esos envases disponibles en una cuenta. La tecnología no reemplaza la retornabilidad: la hace más práctica. (Blog «¿Por qué guardar botellas retornables en casa?»)",
+  "digitalizar envase eliminar fisico continua sistema retornabilidad regresa circula experiencia persona cuenta practica reemplaza digitalizar envase fisico"
+ ],
+ [
+  "¿Puedo entregar mis envases sin comprar una bebida nueva ese día?",
+  "Sí. Podés entregar tus envases sin necesidad de comprar una bebida nueva en ese mismo momento: quedan acreditados en tu cuenta y, días después, cuando decidás comprar una bebida retornable, podés utilizar los Envases Virtuales que ya tenés disponibles. (Blog «¿Por qué guardar botellas retornables en casa?»)",
+  "entregar sin comprar bebida nueva mismo momento acreditados cuenta dias despues decidas comprar utilizar disponibles semana acumulaste entregar sin comprar"
+ ],
+ [
+  "¿Cómo ayuda la comodidad a reutilizar más envases?",
+  "La comodidad puede parecer un detalle pequeño, pero tiene un impacto importante: mientras más sencillo sea devolver un envase y volver a utilizarlo posteriormente, más fácil resulta mantener el hábito de la retornabilidad. La tecnología puede eliminar pequeñas fricciones cotidianas sin cambiar aquello que funciona, porque el objetivo sigue siendo que los envases regresen y vuelvan a utilizarse. (Blog «¿Por qué guardar botellas retornables en casa?»)",
+  "comodidad ayuda reutilizar mas habito retornabilidad sencillo friccion cotidianas objetivo regresen vuelvan utilizarse hacer espacio comodidad habito"
+ ],
+ [
+  "¿Tengo que dejar las botellas en casa para que sigan siendo mías?",
+  "No. Tus envases no tienen que quedarse en casa para seguir siendo tuyos: quedan acreditados en tu cuenta de Botellavirtual y los utilizás cuando los necesitás. (Blog «¿Por qué guardar botellas retornables en casa?»)",
+  "dejar botellas casa seguir siendo mias tuyos quedarse envases cuenta propiedad envases siguen siendo tuyos casa"
+ ],
+ [
+  "¿Qué significa «Tus envases, en tu bolsillo»?",
+  "Es el lema de Botellavirtual. Busca llevar la retornabilidad a una experiencia más sencilla y compatible con la forma en que vivimos hoy: entregás tus envases, se acreditan en tu cuenta y los utilizás cuando los necesitás, con menos envases vacíos ocupando espacio en casa y más posibilidades de reutilización. (Blog «¿Por qué guardar botellas retornables en casa?»)",
+  "tus envases en tu bolsillo lema eslogan slogan significa frase tagline entregas acreditan utilizas menos espacio casa tus envases en tu bolsillo"
  ]
 ];
   var API = (window.BOTTLE_CONFIG && window.BOTTLE_CONFIG.apiUrl) || '';
