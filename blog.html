@@ -72,13 +72,13 @@ a:hover{opacity:.88}
 .bl-toc a:hover{color:#4CB80C;border-color:#4CB80C;opacity:1}
 .bl-card{display:flex;flex-direction:column;border-radius:26px;overflow:hidden;text-decoration:none;color:inherit}
 .bl-card .im{position:relative;overflow:hidden}
-.bl-card .im img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;transition:transform .5s}
+.bl-card .im img{display:block;width:100%;height:auto;object-fit:cover;transition:transform .5s}
 .bl-card:hover .im img{transform:scale(1.04)}
 .bl-card .ch{position:absolute;left:16px;top:16px;padding:6px 14px;border-radius:999px;border:1px solid rgba(76,184,12,.55);background:rgba(3,5,4,.75);backdrop-filter:blur(8px);color:#4CB80C;font-size:13px;font-weight:600}
-.bl-cards{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.bl-card.feat{grid-column:1/-1;flex-direction:row}.bl-card.feat .im{flex:0 0 54%}.bl-card.feat .im img{height:100%;aspect-ratio:auto;min-height:100%}.bl-card.feat .bl-ft{justify-content:center}
-@media (min-width:861px){.bl-cards>.bl-card:last-child:nth-child(even){grid-column:1/-1;flex-direction:row}.bl-cards>.bl-card:last-child:nth-child(even) .im{flex:0 0 54%}.bl-cards>.bl-card:last-child:nth-child(even) .im img{height:100%;aspect-ratio:auto;min-height:100%}.bl-cards>.bl-card:last-child:nth-child(even)>div:last-child{justify-content:center}}
-@media (max-width:860px){.bl-cards{grid-template-columns:1fr}.bl-card.feat{flex-direction:column}.bl-card.feat .im{flex:none}.bl-card.feat .im img{height:auto;aspect-ratio:3/2}}
+.bl-cards{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.bl-card.feat{grid-column:1/-1;flex-direction:row}.bl-card.feat .im{flex:0 0 54%;align-self:center}.bl-card.feat .im img{height:auto;aspect-ratio:auto;min-height:0}.bl-card.feat .bl-ft{justify-content:center}
+@media (min-width:861px){.bl-cards>.bl-card:last-child:nth-child(even){grid-column:1/-1;flex-direction:row}.bl-cards>.bl-card:last-child:nth-child(even) .im{flex:0 0 54%;align-self:center}.bl-cards>.bl-card:last-child:nth-child(even) .im img{height:auto;aspect-ratio:auto;min-height:0}.bl-cards>.bl-card:last-child:nth-child(even)>div:last-child{justify-content:center}}
+@media (max-width:860px){.bl-cards{grid-template-columns:1fr}.bl-card.feat{flex-direction:column}.bl-card.feat .im{flex:none}.bl-card.feat .im img{height:auto;aspect-ratio:auto}}
 .bl-chip{display:inline-block;padding:10px 18px;border-radius:999px;border:1px solid rgba(76,184,12,.4);background:rgba(76,184,12,.08);color:#E3EAE0;font-size:15px;font-weight:600;text-decoration:none;transition:background .2s,border-color .2s,color .2s}
 .bl-chip:hover{background:rgba(76,184,12,.18);border-color:#4CB80C;color:#fff;opacity:1}
 @media (max-width:900px){
@@ -239,7 +239,7 @@ body{margin:0}
 </div>
 </a>
 <a href="blog-valor-envase-retornable-cuando-lo-devolves.html" class="glass bl-card">
-<div class="im"><img loading="lazy" decoding="async" width="1280" height="1067" style="object-position:50% 68%" src="assets/7301803ec6f923d1122891b55e598c34.jpg" alt="Terminas la bebida. Su valor continúa. Un envase retornable no está diseñado para ser un residuo: está diseñado para volver"></div>
+<div class="im"><img loading="lazy" decoding="async" width="1280" height="1067" src="assets/7301803ec6f923d1122891b55e598c34.jpg" alt="Terminas la bebida. Su valor continúa. Un envase retornable no está diseñado para ser un residuo: está diseñado para volver"></div>
 <div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
 <p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Envases Retornables</span> &nbsp;•&nbsp; 7 de octubre de 2026 &nbsp;•&nbsp; 3 min de lectura</p>
 <h2 style="margin:0 0 14px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(22px,2.4vw,28px);line-height:1.15;letter-spacing:-.02em;color:#F4F7F2">¿Qué pasa con el valor de un envase retornable cuando lo devolvés?</h2>
