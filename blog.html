@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>¿Qué es la Retornabilidad Digital? | Blog Botellavirtual</title>
-<meta name="description" content="La Retornabilidad Digital simplifica la reutilización de envases retornables mediante tecnología. Conocé qué es, qué es un Envase Virtual y cuáles son sus beneficios para consumidores, comercios y fabricantes.">
-<meta property="og:title" content="¿Qué es la Retornabilidad Digital? | Blog Botellavirtual">
-<meta property="og:description" content="La Retornabilidad Digital simplifica la reutilización de envases retornables mediante tecnología. Conocé qué es, qué es un Envase Virtual y cuáles son sus beneficios para consumidores, comercios y fabricantes.">
+<title>Blog | Botellavirtual, Retornabilidad Digital</title>
+<meta name="description" content="Blog de Botellavirtual: ideas, innovación y conocimiento sobre envases retornables, economía circular, Envases Virtuales y Retornabilidad Digital.">
+<meta property="og:title" content="Blog | Botellavirtual, Retornabilidad Digital">
+<meta property="og:description" content="Blog de Botellavirtual: ideas, innovación y conocimiento sobre envases retornables, economía circular, Envases Virtuales y Retornabilidad Digital.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#030504">
 <link rel="icon" type="image/png" href="assets/c463c7d87ae772631f2966cfd5c6056b.png">
@@ -56,6 +56,13 @@ a:hover{opacity:.88}
 .bl-faq p{margin:0;padding:0 22px 22px;color:#C9D3C6;font-size:17px;line-height:1.65}
 .bl-toc a{display:block;padding:8px 0 8px 14px;border-left:2px solid rgba(255,255,255,.1);color:#9DB09A;font-size:15px;line-height:1.35;text-decoration:none;transition:color .2s,border-color .2s}
 .bl-toc a:hover{color:#4CB80C;border-color:#4CB80C;opacity:1}
+.bl-card{display:flex;flex-direction:column;border-radius:26px;overflow:hidden;text-decoration:none;color:inherit}
+.bl-card .im{position:relative;overflow:hidden}
+.bl-card .im img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .5s}
+.bl-card:hover .im img{transform:scale(1.04)}
+.bl-card .ch{position:absolute;left:16px;top:16px;padding:6px 14px;border-radius:999px;border:1px solid rgba(76,184,12,.55);background:rgba(3,5,4,.75);backdrop-filter:blur(8px);color:#4CB80C;font-size:13px;font-weight:600}
+.bl-cards{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media (max-width:860px){.bl-cards{grid-template-columns:1fr}}
 @media (max-width:900px){
 .bl-layout{flex-direction:column!important;gap:32px!important}
 .bl-aside{position:static!important;width:auto!important;flex:none!important}
@@ -124,195 +131,42 @@ body{margin:0}
 </nav>
 </div><div class="bl-prog" aria-hidden="true"></div></div>
 
-<!-- ENCABEZADO DEL ARTÍCULO -->
+<!-- ENCABEZADO -->
 <div style="position:relative">
 <div aria-hidden="true" style="position:absolute;inset:0;background-image:linear-gradient(rgba(76,184,12,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(76,184,12,.07) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 30%,#000 25%,transparent 75%)"></div>
 <div aria-hidden="true" style="position:absolute;left:50%;top:-120px;width:760px;height:420px;margin-left:-380px;background:radial-gradient(ellipse at center,rgba(76,184,12,.18),transparent 70%);pointer-events:none"></div>
 <div class="bl-hero" style="position:relative;max-width:900px;margin:0 auto;padding:72px 32px 8px;text-align:center">
-<p style="margin:0 0 22px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7F917C">Blog <span style="color:#4CB80C">/</span> Artículo 01</p>
-<p style="margin:0 0 24px"><span style="display:inline-block;padding:7px 16px;border-radius:999px;border:1px solid rgba(76,184,12,.5);background:rgba(76,184,12,.1);color:#4CB80C;font-size:14px;font-weight:600;letter-spacing:.02em">Envases Retornables</span></p>
-<h1 style="margin:0 0 24px;font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:-.035em;font-size:clamp(36px,5.6vw,64px);line-height:1.05">¿Qué es la <span style="color:#4CB80C">Retornabilidad Digital?</span></h1>
-<p style="margin:0 auto 32px;max-width:700px;color:#C9D3C6;font-size:clamp(18px,2vw,22px);line-height:1.5">La Retornabilidad Digital simplifica la reutilización de envases retornables mediante tecnología.</p>
-<div class="bl-meta" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 22px;color:#9DB09A;font-size:15px">
-<span style="display:inline-flex;align-items:center;gap:10px"><img src="assets/ef595b44832a1643b43d0da720c3380b.png" alt="" aria-hidden="true" style="display:block;width:34px;height:34px;object-fit:contain;padding:6px;border-radius:50%;background:rgba(76,184,12,.1);border:1px solid rgba(76,184,12,.35)"><span style="color:#E3EAE0;font-weight:600">Equipo Botellavirtual</span></span>
-<span aria-hidden="true" style="color:#3B4A38">•</span>
-<time datetime="2026-08-03">3 de agosto de 2026</time>
-<span aria-hidden="true" style="color:#3B4A38">•</span>
-<span>6 min de lectura</span>
-</div>
+<p style="margin:0 0 22px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#4CB80C">// Blog</p>
+<h1 style="margin:0 0 24px;font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:-.035em;font-size:clamp(38px,6vw,68px);line-height:1.05">Blog de <span style="color:#4CB80C">Botellavirtual</span></h1>
+<p style="margin:0 auto;max-width:720px;color:#C9D3C6;font-size:clamp(18px,2vw,22px);line-height:1.5">Ideas, innovación y conocimiento sobre envases retornables, economía circular, Envases Virtuales y Retornabilidad Digital.</p>
 </div>
 </div>
 
-<!-- PORTADA -->
-<div style="max-width:1040px;margin:0 auto;padding:48px 32px 8px">
-<div class="hud" style="border-radius:24px"><img src="assets/85f2cd847cc5a4f4fd3360a966fb46e0.jpg" alt="Botellavirtual: la nueva forma de reutilizar envases retornables, tecnología que hace más fácil, conveniente y sostenible el retorno de tus envases" style="display:block;width:100%;height:auto;border-radius:24px;border:1px solid rgba(76,184,12,.25)"></div>
+<!-- ARTÍCULOS -->
+<div style="max-width:1120px;margin:0 auto;padding:56px 32px 24px">
+<p style="margin:0 0 24px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7F917C">Artículos recientes</p>
+<div class="bl-cards">
+<a href="blog-envases-retornables.html" class="glass bl-card">
+<div class="im"><img src="assets/4e7f3bd9a658a7e598659f6b3d37caea.jpg" alt="¿Qué son los envases retornables? Comparación entre un envase desechable y un envase retornable"></div>
+<div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
+<p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Envases Retornables</span> &nbsp;•&nbsp; 7 de agosto de 2026 &nbsp;•&nbsp; 5 min de lectura</p>
+<h2 style="margin:0 0 14px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(22px,2.4vw,28px);line-height:1.15;letter-spacing:-.02em;color:#F4F7F2">Los envases retornables: mucho más que una botella</h2>
+<p style="margin:0 0 22px;color:#C9D3C6;font-size:17px;line-height:1.6">Qué son, cómo funcionan y por qué son una de las soluciones más eficientes para construir una economía circular.</p>
+<span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
-
-<!-- CUERPO -->
-<div class="bl-layout" style="display:flex;align-items:flex-start;gap:64px;max-width:1120px;margin:0 auto;padding:64px 32px 40px">
-
-<aside class="bl-aside" style="position:sticky;top:112px;flex:0 0 230px;width:230px">
-<div class="bl-toc glass" style="padding:20px 20px 14px;border-radius:20px">
-<p style="margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#4CB80C">En este artículo</p>
-<a href="#nueva-forma">Una nueva forma de entender los retornables</a>
-<a href="#que-es">¿Qué es la Retornabilidad Digital?</a>
-<a href="#envase-virtual">¿Qué es un Envase Virtual?</a>
-<a href="#evolucionar">¿Por qué evolucionar?</a>
-<a href="#como-ayuda">¿Cómo ayuda Botellavirtual?</a>
-<a href="#economia">Tecnología y economía circular</a>
-<a href="#beneficios">Beneficios para todos</a>
-<a href="#faq">Preguntas frecuentes</a>
-<a href="#futuro">El futuro ya comenzó</a>
+</a>
+<a href="blog-retornabilidad-digital.html" class="glass bl-card">
+<div class="im"><img src="assets/85f2cd847cc5a4f4fd3360a966fb46e0.jpg" alt="Botellavirtual: la nueva forma de reutilizar envases retornables"></div>
+<div style="padding:26px 28px 30px;display:flex;flex-direction:column;flex:1">
+<p style="margin:0 0 12px;color:#7F917C;font-size:14px"><span style="color:#4CB80C;font-weight:600">Envases Retornables</span> &nbsp;•&nbsp; 3 de agosto de 2026 &nbsp;•&nbsp; 6 min de lectura</p>
+<h2 style="margin:0 0 14px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(22px,2.4vw,28px);line-height:1.15;letter-spacing:-.02em;color:#F4F7F2">¿Qué es la Retornabilidad Digital?</h2>
+<p style="margin:0 0 22px;color:#C9D3C6;font-size:17px;line-height:1.6">La Retornabilidad Digital simplifica la reutilización de envases retornables mediante tecnología.</p>
+<span style="margin-top:auto;color:#4CB80C;font-weight:600">Leer artículo →</span>
 </div>
-</aside>
-
-<article style="flex:1 1 0;min-width:0;max-width:740px">
-
-<p style="margin:0 0 14px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-.02em;color:#F4F7F2">Bienvenidos al Blog de Botellavirtual</p>
-<p class="bl-p" style="font-size:21px;line-height:1.7;color:#E3EAE0">En Botellavirtual creemos que la tecnología tiene el poder de transformar la forma en que cuidamos el planeta. Por eso creamos este espacio, donde compartiremos ideas, innovación y conocimiento sobre <b>envases retornables</b>, <b>economía circular</b>, <b>Envases Virtuales</b> y un concepto que estamos impulsando con orgullo: la <b>Retornabilidad Digital</b>.</p>
-<p class="bl-p">Nuestro propósito es demostrar que reutilizar envases puede ser mucho más fácil, conveniente y accesible para las personas, al mismo tiempo que ayudamos a empresas, comercios e instituciones a construir modelos de consumo más sostenibles.</p>
-<div class="bl-quote">Si compartís nuestra visión de un futuro donde todos los envases retornables regresan, <span>este blog es para vos.</span></div>
-
-<section id="nueva-forma" class="bl-sec" style="margin-top:56px">
-<span class="bl-num">// 01</span>
-<h2 class="bl-h2">Botellavirtual y la Retornabilidad Digital: una nueva forma de entender los envases retornables</h2>
-<p class="bl-p">Durante décadas, los <b>envases retornables</b> han sido una de las mejores soluciones para reducir residuos y aprovechar mejor los recursos del planeta. Gracias a ellos, millones de botellas de vidrio y otros envases pueden reutilizarse una y otra vez, disminuyendo la necesidad de fabricar nuevos recipientes y reduciendo significativamente el impacto ambiental.</p>
-<p class="bl-p">Sin embargo, aunque este modelo ha demostrado ser exitoso durante muchos años, todavía enfrenta desafíos importantes. Muchas personas olvidan llevar sus envases al supermercado, pierden los comprobantes de devolución o simplemente consideran que el proceso resulta poco práctico para su estilo de vida.</p>
-<p class="bl-p" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;line-height:1.3;color:#4CB80C">La tecnología llegó para cambiar esa realidad.</p>
-<p class="bl-p">En Botellavirtual acuñamos el concepto de Retornabilidad Digital para describir una nueva generación de sistemas capaces de digitalizar la gestión de los envases retornables y convertir un proceso tradicional en una experiencia simple, moderna e inteligente.</p>
-<div class="bl-quote">La Retornabilidad Digital no busca reemplazar los envases físicos.<br><span>Busca hacer que reutilizarlos sea tan sencillo que millones de personas quieran hacerlo todos los días.</span></div>
-</section>
-
-<section id="que-es" class="bl-sec" style="margin-top:56px">
-<span class="bl-num">// 02</span>
-<h2 class="bl-h2">¿Qué es la Retornabilidad Digital?</h2>
-<p class="bl-p">La Retornabilidad Digital es un modelo desarrollado por Botellavirtual que utiliza tecnología para simplificar la administración de los envases retornables.</p>
-<p class="bl-p">Mientras que los sistemas tradicionales dependen de comprobantes físicos y procesos manuales, la Retornabilidad Digital permite registrar, administrar y utilizar los retornables mediante una plataforma digital.</p>
-<p class="bl-p">Su objetivo es eliminar las barreras que históricamente han dificultado la reutilización de envases y ofrecer una experiencia mucho más cómoda para consumidores, comercios y fabricantes.</p>
-<p class="bl-p" style="color:#F4F7F2;font-weight:500">En pocas palabras, la Retornabilidad Digital combina la sostenibilidad con la transformación digital para construir una economía circular más eficiente.</p>
-</section>
-
-<section id="envase-virtual" class="bl-sec" style="margin-top:56px">
-<span class="bl-num">// 03</span>
-<h2 class="bl-h2">¿Qué es un Envase Virtual?</h2>
-<p class="bl-p">Uno de los pilares de este nuevo modelo es el concepto de <b>Envase Virtual</b>.</p>
-<p class="bl-p">Un Envase Virtual representa digitalmente un envase retornable dentro de la plataforma Botellavirtual.</p>
-<p class="bl-p">Cuando un usuario entrega sus envases en un comercio participante, estos pueden acreditarse en su cuenta digital para administrarlos posteriormente desde la aplicación.</p>
-<p class="bl-p">Esto significa que la persona siempre puede conocer cuántos envases tiene disponibles, consultar su historial y utilizarlos cuando los necesite dentro de la red de establecimientos participantes.</p>
-<p class="bl-p">En lugar de depender únicamente de un comprobante físico o de recordar cuántos envases posee, toda la información queda organizada de forma segura dentro de su cuenta.</p>
-<div class="bl-quote">Los envases siguen existiendo físicamente.<br><span>Lo que cambia es la forma en que las personas los administran.</span></div>
-<p class="bl-p" style="color:#F4F7F2;font-weight:500">Así nace una nueva experiencia para los envases retornables.</p>
-</section>
-
-<section id="evolucionar" class="bl-sec" style="margin-top:56px">
-<span class="bl-num">// 04</span>
-<h2 class="bl-h2">¿Por qué era necesario evolucionar?</h2>
-<p class="bl-p">Los sistemas tradicionales de retorno han permitido reutilizar millones de envases durante décadas, pero todavía presentan limitaciones que afectan tanto a consumidores como a empresas.</p>
-<p class="bl-p" style="margin-bottom:16px">Entre las más comunes encontramos:</p>
-<div class="bl-grid2">
-<div class="bl-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7F917C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg>Olvido de llevar los envases al supermercado.</div>
-<div class="bl-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7F917C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg>Pérdida de comprobantes físicos.</div>
-<div class="bl-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7F917C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg>Procesos manuales que consumen tiempo.</div>
-<div class="bl-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7F917C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg>Poco control sobre el historial de retornos.</div>
-<div class="bl-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7F917C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg>Dificultad para conocer el comportamiento de los envases.</div>
-<div class="bl-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7F917C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg>Escasa información para optimizar la logística.</div>
-</div>
-<p class="bl-p">La Retornabilidad Digital elimina gran parte de estos obstáculos mediante la digitalización del proceso.</p>
-<p class="bl-p">Cuando toda la información está disponible desde un teléfono celular, reutilizar un envase deja de ser una tarea complicada y se convierte en una experiencia simple, segura y conveniente.</p>
-</section>
-
-<section id="como-ayuda" class="bl-sec" style="margin-top:56px">
-<span class="bl-num">// 05</span>
-<h2 class="bl-h2">¿Cómo ayuda Botellavirtual?</h2>
-<p class="bl-p">Botellavirtual fue diseñada para conectar consumidores, comercios, fabricantes e instituciones dentro de un mismo ecosistema digital.</p>
-<p class="bl-p">La plataforma permite administrar Envases Virtuales, consultar el historial de movimientos y facilitar el uso de los envases retornables mediante una experiencia intuitiva y accesible.</p>
-<p class="bl-p" style="margin-bottom:16px">Al digitalizar la gestión de los retornables se obtienen beneficios como:</p>
-<div class="bl-grid2">
-<div class="bl-item ok"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4CB80C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg>Mayor comodidad para los usuarios.</div>
-<div class="bl-item ok"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4CB80C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg>Mejor control de los envases.</div>
-<div class="bl-item ok"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4CB80C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg>Reducción de pérdidas.</div>
-<div class="bl-item ok"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4CB80C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg>Historial permanente de reutilización.</div>
-<div class="bl-item ok"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4CB80C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg>Mayor participación en programas de economía circular.</div>
-<div class="bl-item ok"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4CB80C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg>Información útil para empresas y comercios.</div>
-<div class="bl-item ok" style="grid-column:1/-1"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4CB80C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg>Procesos más rápidos y eficientes.</div>
-</div>
-<p class="bl-p">Todo esto sin cambiar la esencia del sistema retornable, sino potenciándolo mediante tecnología.</p>
-</section>
-
-<section id="economia" class="bl-sec" style="margin-top:56px">
-<span class="bl-num">// 06</span>
-<h2 class="bl-h2">La tecnología al servicio de la economía circular</h2>
-<p class="bl-p">Durante muchos años hablar de sostenibilidad significó principalmente reciclar.</p>
-<div class="bl-quote" style="margin-top:8px"><span>Hoy sabemos que reutilizar es aún mejor.</span></div>
-<p class="bl-p">Cada vez que un envase retornable vuelve a utilizarse, se evita fabricar uno nuevo. Esto reduce el consumo de materias primas, disminuye las emisiones de carbono y aprovecha mejor los recursos existentes.</p>
-<p class="bl-p">La tecnología permite que este proceso ocurra con mayor frecuencia y con menos obstáculos para las personas.</p>
-<p class="bl-p">La Retornabilidad Digital convierte la reutilización en una experiencia más eficiente, generando beneficios ambientales, económicos y sociales al mismo tiempo.</p>
-<p class="bl-p">Es una evolución natural de la economía circular y una oportunidad para que empresas y consumidores trabajen juntos por un futuro más sostenible.</p>
-</section>
-
-<section id="beneficios" class="bl-sec" style="margin-top:56px">
-<span class="bl-num">// 07</span>
-<h2 class="bl-h2">Beneficios de la Retornabilidad Digital</h2>
-<p class="bl-p">La implementación de un sistema digital para administrar envases retornables genera beneficios para todos.</p>
-</section>
-</article>
-</div>
-
-<!-- BENEFICIOS POR PÚBLICO (ancho completo) -->
-<div style="max-width:1120px;margin:0 auto;padding:0 32px 8px">
-<div class="bl-aud">
-<div class="glass"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#4CB80C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18.5h2"/></svg><h3>Para los consumidores</h3><ul><li>Más comodidad.</li><li>Historial permanente de sus movimientos.</li><li>Mayor control de sus envases.</li><li>Experiencia sencilla desde el teléfono celular.</li><li>Acceso rápido a sus Envases Virtuales.</li></ul></div>
-<div class="glass"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#4CB80C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M10 20v-6h4v6"/></svg><h3>Para los comercios</h3><ul><li>Procesos de atención más ágiles.</li><li>Menor uso de comprobantes físicos.</li><li>Mejor administración de los retornables.</li><li>Mayor fidelización de clientes.</li></ul></div>
-<div class="glass"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#4CB80C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5"/><path d="M12 12v10"/></svg><h3>Para fabricantes y empresas</h3><ul><li>Información para una mejor toma de decisiones.</li><li>Mayor trazabilidad de los envases.</li><li>Optimización logística.</li><li>Incremento en la recuperación de envases.</li><li>Fortalecimiento de sus programas de sostenibilidad.</li></ul></div>
+</a>
 </div>
 </div>
-
-<!-- FAQ + FUTURO -->
-<div style="max-width:800px;margin:0 auto;padding:40px 32px 24px">
-<section id="faq" class="bl-sec">
-<span class="bl-num">// 08</span>
-<h2 class="bl-h2">Preguntas frecuentes</h2>
-<details class="bl-faq" open><summary>¿La Retornabilidad Digital reemplaza los envases físicos?<span class="pl" aria-hidden="true"></span></summary><p>No. Los envases continúan siendo físicos. La Retornabilidad Digital únicamente transforma la forma en que se administran, registran y utilizan mediante tecnología.</p></details>
-<details class="bl-faq"><summary>¿Qué es un Envase Virtual?<span class="pl" aria-hidden="true"></span></summary><p>Es la representación digital de un envase retornable dentro de la plataforma Botellavirtual.</p></details>
-<details class="bl-faq"><summary>¿Necesito una aplicación para utilizar Botellavirtual?<span class="pl" aria-hidden="true"></span></summary><p>Sí. La aplicación permite administrar los Envases Virtuales, consultar el historial de movimientos y acceder a todas las funcionalidades disponibles.</p></details>
-<details class="bl-faq"><summary>¿Qué beneficios tiene reutilizar envases retornables?<span class="pl" aria-hidden="true"></span></summary><p>Reutilizar reduce residuos, disminuye la fabricación de nuevos envases, ahorra recursos naturales y fortalece la economía circular.</p></details>
-<details class="bl-faq"><summary>¿Qué tipo de empresas pueden implementar Botellavirtual?<span class="pl" aria-hidden="true"></span></summary><p>Supermercados, fabricantes de bebidas, distribuidores, comercios, instituciones públicas y cualquier organización que utilice sistemas de envases retornables.</p></details>
-</section>
-
-<section id="futuro" class="bl-sec" style="margin-top:64px">
-<span class="bl-num">// 09</span>
-<h2 class="bl-h2">El futuro de los envases retornables ya comenzó</h2>
-</section>
-</div>
-
-<div style="max-width:1040px;margin:0 auto;padding:0 32px 8px">
-<figure style="margin:0">
-<div class="hud" style="border-radius:24px"><img src="assets/7684f3f3e587cfd7bfd4e892a99010f8.jpg" alt="La evolución del retorno es digital: de comprobantes físicos, procesos manuales y poca información a todo en tu celular, más control y datos y más impacto positivo" style="display:block;width:100%;height:auto;border-radius:24px;border:1px solid rgba(76,184,12,.25)"></div>
-<figcaption style="margin:18px 0 0;text-align:center;color:#7F917C;font-size:14px;font-style:italic">La evolución de los envases retornables hacia la Retornabilidad Digital.</figcaption>
-</figure>
-</div>
-
-<div style="max-width:800px;margin:0 auto;padding:40px 32px 24px">
-<p class="bl-p" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;line-height:1.25;color:#F4F7F2;letter-spacing:-.015em">La sostenibilidad ya no depende únicamente de fabricar mejores envases.<br><span style="color:#4CB80C">También depende de crear mejores experiencias para las personas.</span></p>
-<p class="bl-p">En <b>Botellavirtual</b> creemos que la innovación puede acelerar la reutilización de envases y acercarnos a un modelo de consumo mucho más inteligente.</p>
-<p class="bl-p">Por eso desarrollamos el concepto de <b>Retornabilidad Digital</b>, una nueva forma de administrar los envases retornables mediante <b>Envases Virtuales</b>, permitiendo que consumidores, comercios y empresas interactúen de manera más sencilla, segura y eficiente.</p>
-<p class="bl-p">Creemos que cada envase tiene una nueva oportunidad.</p>
-<p class="bl-p">Y también creemos que la tecnología puede hacer que aprovechar esa oportunidad sea más fácil que nunca.</p>
-<div class="bl-quote" style="margin-top:36px"><span>Nuestro sueño es construir un país donde todos los envases retornables regresan.</span></div>
-<p class="bl-p">Porque el futuro no consiste únicamente en reutilizar más envases.</p>
-<p class="bl-p" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.25;letter-spacing:-.02em;color:#FFFFFF;margin-bottom:0">Consiste en hacer que reutilizarlos sea tan fácil que millones de personas quieran hacerlo todos los días.</p>
-</div>
-
-<!-- SOBRE BOTELLAVIRTUAL -->
-<div style="max-width:800px;margin:0 auto;padding:24px 32px 56px">
-<div class="glass" style="padding:28px;border-radius:24px;display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start">
-<img src="assets/ef595b44832a1643b43d0da720c3380b.png" alt="Botellavirtual" style="display:block;flex:none;width:64px;height:64px;object-fit:contain;padding:12px;border-radius:50%;background:rgba(76,184,12,.1);border:1px solid rgba(76,184,12,.35)">
-<div style="flex:1 1 320px;min-width:0">
-<p style="margin:0 0 8px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#4CB80C">Sobre Botellavirtual</p>
-<p style="margin:0;color:#C9D3C6;font-size:16px;line-height:1.65">Botellavirtual es una plataforma tecnológica desarrollada en Costa Rica que impulsa la Retornabilidad Digital, permitiendo administrar Envases Virtuales y modernizar la gestión de los envases retornables. Su misión es conectar consumidores, comercios y fabricantes para fortalecer la economía circular mediante soluciones digitales que faciliten la reutilización de envases y contribuyan a un futuro más sostenible.</p>
-</div>
-</div>
-</div>
+<div style="height:72px"></div>
 
 <div style="width:100%;font-family:Inter,system-ui,sans-serif;color:#F4F7F2;font-size:17px;line-height:1.55">
 <div style="max-width:1120px;margin:0 auto;padding:0 32px">
