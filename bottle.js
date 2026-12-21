@@ -90,6 +90,16 @@
   "historial movimientos devoluciones usos envios registro consultar"
  ],
  [
+  "¿Dónde veo la política de privacidad, los términos y condiciones y el tratamiento de datos del asistente?",
+  "En el pie de página de todas las páginas del sitio hay tres enlaces: Política de privacidad, Términos y condiciones y Tratamiento de datos del asistente virtual. Para consultas sobre tus datos escribí a contacto@botellavirtual.com.",
+  "politica privacidad terminos condiciones datos personales tratamiento asistente virtual bottle legal pie de pagina privacidad"
+ ],
+ [
+  "¿Qué pasa con mis datos cuando hablo con Bottle?",
+  "Usar el asistente no requiere registrarte ni dar datos personales. Tus mensajes se procesan para generar la respuesta y, según el modo de operación, pueden ser procesados por un servicio de inteligencia artificial de un proveedor externo. Recomendamos no escribir datos sensibles, contraseñas ni números de tarjetas o cuentas, ni información confidencial de tu empresa. El detalle está en la página Tratamiento de datos del asistente virtual.",
+  "datos asistente bottle privacidad conversacion mensajes ia proveedor sensibles tarjeta contrasena"
+ ],
+ [
   "¿Cómo mido mi impacto ambiental?",
   "La App estima el ahorro de agua, energía y materia prima, y la reducción de CO₂ que lográs con cada devolución de envases retornables. Se presenta como impacto ambiental estimado: son estimaciones que la App calcula a partir de los envases que devolvés, no mediciones directas. Los números que muestra el sitio (por ejemplo 478.80 l de agua, 30.52 kg de materia prima, 26.18 kWh de energía y 128 envases) son datos de ejemplo de una cuenta de prueba.",
   "impacto ambiental medir agua energia materia prima co2 carbono huella ahorro planeta ecologico cuidar"
