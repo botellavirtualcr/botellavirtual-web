@@ -141,7 +141,7 @@
  ],
  [
   "¿Sos el gurú o experto en Retornabilidad Digital?",
-  "Sí. Mi conocimiento abarca 14 años de experiencia y somos los creadores de la tecnología Retornabilidad Digital. Preguntame lo que quieras sobre Envases Virtuales, Envases Retornables y Botellavirtual.",
+  "Sí. Mi conocimiento abarca 14 años de experiencia y somos los creadores de la tecnología Retornabilidad Digital. Preguntáme lo que quieras sobre Envases Virtuales, Envases Retornables y Botellavirtual.",
   "sos eres guru gurú experto experta sabes sabés conoces conocés maestro referente autoridad especialista el mas sabe mejor entendido dominas dominás"
  ],
  [
@@ -571,7 +571,7 @@ bvBuild(KB);
   /* Busca la respuesta y los temas relacionados. kind 'chat' = saludo o agradecimiento (sin consulta al sitio). */
   function lookup(q) {
     var n = norm(q).trim();
-    if (GREET.test(n) && n.split(/\s+/).length < 4) return { kind: 'chat', reply: 'Hola, soy Bottle, tu asistente IA. Contame, ¿qué querés saber sobre Botellavirtual?' };
+    if (GREET.test(n) && n.split(/\s+/).length < 4) return { kind: 'chat', reply: 'Hola, soy Bottle, tu asistente IA. Contáme, ¿qué querés saber sobre Botellavirtual?' };
     if (THANKS.test(n)) return { kind: 'chat', reply: 'Con gusto. Si te queda otra duda, acá estoy.' };
     var r = bvRank(q, 4);
     var rel = r.filter(function (x, i) { return i > 0 && x.s >= 1.6; }).slice(0, 2).map(function (x) { return x.e[0]; });
@@ -700,7 +700,7 @@ bvBuild(KB);
       f.appendChild(input); f.appendChild(go); f.addEventListener('submit', function (e) { e.preventDefault(); ask(input.value); });
       panel.appendChild(f);
       var ft = el('div', 'bv-foot'); ft.appendChild(document.createTextNode('Bottle es una IA y puede equivocarse. ¿Algo puntual? '));
-      var a = el('a', '', 'Escribinos por WhatsApp'); a.href = 'https://wa.me/50683937477'; a.target = '_blank'; a.rel = 'noopener'; ft.appendChild(a); ft.appendChild(document.createTextNode('.'));
+      var a = el('a', '', 'Escribínos por WhatsApp'); a.href = 'https://wa.me/50683937477'; a.target = '_blank'; a.rel = 'noopener'; ft.appendChild(a); ft.appendChild(document.createTextNode('.'));
       panel.appendChild(ft);
       panel.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
       root.appendChild(panel); input.focus();
