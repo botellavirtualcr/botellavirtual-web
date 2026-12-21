@@ -261,7 +261,7 @@
  ],
  [
   "¿Tienen un blog?",
-  "Sí. El Blog de Botellavirtual tiene artículos sobre Retornabilidad Digital, Envases Virtuales y envases retornables: «¿Qué es la Retornabilidad Digital?», «Los envases retornables: mucho más que una botella», «¿Qué son los Envases Virtuales?», «¿Por qué virtualizar tus envases retornables?» «¿Cómo funciona Botellavirtual en el supermercado?», «¿Por qué guardar botellas retornables en casa?», «¿Qué hacer con las botellas retornables vacías?» «Un país donde todos los envases vuelven» «¿Por qué limitar tus envases retornables a una sola bebida?» «¿Qué gana un supermercado con la retornabilidad digital?» «Dónde entra Botellavirtual en el ciclo de los envases retornables» «¿Qué pasa con el valor de un envase retornable cuando lo devolvés?» «¿Por qué devolver un envase retornable debería ser fácil?» «¿De quién es un envase retornable cuando está en circulación?» «Retornabilidad Digital: nuevas oportunidades para supermercados» «¿Cuántas veces se puede reutilizar una botella retornable?» y «¿Cómo funcionan las máquinas receptoras de Envases Retornables?». Conozco el contenido de todos y puedo explicártelo.",
+  "Sí. El Blog de Botellavirtual tiene artículos sobre Retornabilidad Digital, Envases Virtuales y envases retornables: «¿Qué es la Retornabilidad Digital?», «Los envases retornables: mucho más que una botella», «¿Qué son los Envases Virtuales?», «¿Por qué virtualizar tus envases retornables?» «¿Cómo funciona Botellavirtual en el supermercado?», «¿Por qué guardar botellas retornables en casa?», «¿Qué hacer con las botellas retornables vacías?» «Un país donde todos los envases vuelven» «¿Por qué limitar tus envases retornables a una sola bebida?» «¿Qué gana un supermercado con la retornabilidad digital?» «Dónde entra Botellavirtual en el ciclo de los envases retornables» «¿Qué pasa con el valor de un envase retornable cuando lo devolvés?» «¿Por qué devolver un envase retornable debería ser fácil?» «¿De quién es un envase retornable cuando está en circulación?» «Retornabilidad Digital: nuevas oportunidades para supermercados» «¿Cuántas veces se puede reutilizar una botella retornable?» «¿Cómo funcionan las máquinas receptoras de Envases Retornables?» y «15 años de innovación en la recepción de envases». Conozco el contenido de todos y puedo explicártelo.",
   "blog articulos noticias publicaciones leer contenido envases retornables aprender tienen blog"
  ],
  [
@@ -276,7 +276,7 @@
  ],
  [
   "¿Qué artículos tiene el Blog de Botellavirtual?",
-  "El Blog tiene diecisiete artículos: 1) «¿Qué es la Retornabilidad Digital?» (3 de agosto de 2026); 2) «Los envases retornables: mucho más que una botella» (7 de agosto); 3) «¿Qué son los Envases Virtuales?» (12 de agosto); 4) «¿Por qué virtualizar tus envases retornables?» (19 de agosto); 5) «¿Cómo funciona Botellavirtual en el supermercado?» (26 de agosto); 6) «¿Por qué guardar botellas retornables en casa?» (2 de septiembre); 7) «¿Qué hacer con las botellas retornables vacías?» (9 de septiembre); 8) «Un país donde todos los envases vuelven» (15 de septiembre); 9) «¿Por qué limitar tus envases retornables a una sola bebida?» (16 de septiembre); 10) «¿Qué gana un supermercado con la retornabilidad digital?» (23 de septiembre); 11) «Dónde entra Botellavirtual en el ciclo de los envases retornables» (30 de septiembre); 12) «¿Qué pasa con el valor de un envase retornable cuando lo devolvés?» (7 de octubre); 13) «¿Por qué devolver un envase retornable debería ser fácil?» (14 de octubre); 14) «¿De quién es un envase retornable cuando está en circulación?» (21 de octubre); 15) «Retornabilidad Digital: nuevas oportunidades para supermercados» (4 de noviembre); 16) «¿Cuántas veces se puede reutilizar una botella retornable?» (11 de noviembre); 17) «¿Cómo funcionan las máquinas receptoras de Envases Retornables?» (2 de diciembre). Puedo explicarte el contenido de cualquiera.",
+  "El Blog tiene dieciocho artículos: 1) «¿Qué es la Retornabilidad Digital?» (3 de agosto de 2026); 2) «Los envases retornables: mucho más que una botella» (7 de agosto); 3) «¿Qué son los Envases Virtuales?» (12 de agosto); 4) «¿Por qué virtualizar tus envases retornables?» (19 de agosto); 5) «¿Cómo funciona Botellavirtual en el supermercado?» (26 de agosto); 6) «¿Por qué guardar botellas retornables en casa?» (2 de septiembre); 7) «¿Qué hacer con las botellas retornables vacías?» (9 de septiembre); 8) «Un país donde todos los envases vuelven» (15 de septiembre); 9) «¿Por qué limitar tus envases retornables a una sola bebida?» (16 de septiembre); 10) «¿Qué gana un supermercado con la retornabilidad digital?» (23 de septiembre); 11) «Dónde entra Botellavirtual en el ciclo de los envases retornables» (30 de septiembre); 12) «¿Qué pasa con el valor de un envase retornable cuando lo devolvés?» (7 de octubre); 13) «¿Por qué devolver un envase retornable debería ser fácil?» (14 de octubre); 14) «¿De quién es un envase retornable cuando está en circulación?» (21 de octubre); 15) «Retornabilidad Digital: nuevas oportunidades para supermercados» (4 de noviembre); 16) «¿Cuántas veces se puede reutilizar una botella retornable?» (11 de noviembre); 17) «¿Cómo funcionan las máquinas receptoras de Envases Retornables?» (2 de diciembre); 18) «15 años de innovación en la recepción de envases» (16 de diciembre). Puedo explicarte el contenido de cualquiera.",
   "blog articulos publicaciones lista cuales temas leer contenido escribe publican ultimos recientes articulo post blog articulos"
  ],
  [
@@ -593,6 +593,46 @@
   "¿Por qué más comodidad puede significar más reutilización?",
   "Porque si queremos que cada vez más personas elijan envases retornables, también tenemos que conseguir que reutilizar sea una opción cómoda para la vida cotidiana. (Blog «¿Qué hacer con las botellas retornables vacías?»)",
   "mas comodidad significar mas reutilizacion personas elijan retornables opcion comoda vida cotidiana comodidad reutilizacion"
+ ],
+ [
+  "¿De qué trata el Blog «15 años de innovación en la recepción de envases»?",
+  "Repasa la trayectoria de Botellavirtual desde 2012 en tecnologías de recepción manual y automatizada de Envases Retornables en Costa Rica: sus primeros pasos, el reconocimiento al SIDI, más de 53 implementaciones, el nacimiento de Botellavirtual en 2019 y la Retornabilidad Digital. Dice que la innovación no surge de la noche a la mañana, sino de años de investigación, desarrollo, implementaciones y experiencia en operaciones reales. (B18)",
+  "blog 15 anos innovacion recepcion envases trayectoria 2012 articulo diciembre blog"
+ ],
+ [
+  "¿Cuáles fueron los primeros pasos de Botellavirtual en Costa Rica?",
+  "En 2012 iniciaron la implementación de sistemas automatizados para la recepción de envases en establecimientos comerciales de Costa Rica. Ese mismo año su proyecto Sistema de Depósito Inteligente (SIDI) recibió un reconocimiento a la innovación de la Cámara de Industrias de Costa Rica. (B18)",
+  "primeros pasos costa rica 2012 sidi sistema deposito inteligente camara industrias reconocimiento"
+ ],
+ [
+  "¿En qué áreas tiene experiencia Botellavirtual según el Blog?",
+  "Implementación de máquinas receptoras de envases, integración tecnológica con establecimientos comerciales, identificación y contabilización automatizada de envases, gestión de inventarios, operación y mantenimiento de equipos, desarrollo de soluciones de software y experiencia del consumidor en los procesos de devolución. Cada implementación fue una oportunidad para entender mejor las necesidades del mercado. (B18)",
+  "areas experiencia implementacion integracion inventarios mantenimiento software consumidor devolucion"
+ ],
+ [
+  "¿Cuántas implementaciones ha realizado Botellavirtual?",
+  "Más de 53 implementaciones de sistemas de recepción de envases, con proyectos tecnológicos para las cadenas de supermercados más importantes y prestigiosas de Costa Rica. Esa experiencia les permitió conocer los desafíos operativos, tecnológicos, comerciales y logísticos de la gestión de Envases Retornables; su criterio es que la tecnología debe adaptarse a las necesidades del comercio y no al contrario. (B18)",
+  "cuantas implementaciones 53 supermercados cadenas experiencia tecnologia adaptarse comercio"
+ ],
+ [
+  "¿Por qué instalar una máquina receptora requiere más que el equipo?",
+  "Porque es necesario comprender la operación comercial, la infraestructura, la identificación de envases, la integración de sistemas, el mantenimiento y la experiencia del consumidor. La trayectoria de Botellavirtual les permitió desarrollar conocimiento especializado y entender cómo integrar estas máquinas dentro de una estrategia más amplia de retornabilidad. (B18)",
+  "maquina receptora implementacion requiere mas instalacion equipo infraestructura integracion mantenimiento"
+ ],
+ [
+  "¿Cuándo nació Botellavirtual y por qué?",
+  "En 2019 se desarrolló y lanzó Botellavirtual, tecnología propia costarricense, a partir de los conocimientos y la experiencia de los primeros años. La visión fue evolucionar más allá de la recepción física de los envases con herramientas digitales que faciliten su administración y utilización; de ahí nace la Retornabilidad Digital, que conecta los Envases Retornables físicos con los Envases Virtuales. (B18)",
+  "nacimiento botellavirtual 2019 lanzamiento tecnologia propia costarricense vision retornabilidad digital"
+ ],
+ [
+  "¿La Retornabilidad Digital se limita a las máquinas receptoras?",
+  "No: no se limita a la automatización. Botellavirtual integra tres modalidades de recepción: manual (mediante el personal del establecimiento), automatizada (mediante máquinas receptoras de envases) e híbrida (combinando ambas dentro de una misma solución). Esta flexibilidad permite adaptarla desde pequeños establecimientos hasta grandes cadenas de supermercados. (B18)",
+  "retornabilidad digital no se limita automatizacion modalidades manual automatizada hibrida formatos comerciales"
+ ],
+ [
+  "¿Qué dice el Blog sobre la tecnología desarrollada en Costa Rica?",
+  "Que desde Costa Rica es posible desarrollar tecnología especializada para atender los desafíos de la retornabilidad. Botellavirtual sigue trabajando para conectar consumidores, establecimientos comerciales y empresas productoras, y afirma que no está comenzando a conocer la retornabilidad: desde 2012 trabaja, aprende e innova en tecnologías de recepción de envases, y hoy esa experiencia se materializa en Botellavirtual. (B18)",
+  "tecnologia costa rica desarrollada especializada consumidores establecimientos productoras 2012 experiencia"
  ],
  [
   "¿Cómo funcionan las máquinas receptoras de Envases Retornables?",
