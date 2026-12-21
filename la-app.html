@@ -47,6 +47,10 @@ a:hover{opacity:.88}
 .steps.wide{padding-top:14px}
 .steps.wide>*{flex:0 0 86%!important;max-width:none!important}
 .steps:focus-visible{outline:2px solid #4CB80C;outline-offset:2px}
+.benes{flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px!important;margin:0 -32px;padding:0 32px 8px;scroll-padding:0 32px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.benes::-webkit-scrollbar{display:none}
+.benes>.glass{flex:0 0 78%!important;scroll-snap-align:center}
+.benes:focus-visible{outline:2px solid #4CB80C;outline-offset:2px}
 .envs{flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px!important;margin:0 -32px;padding:0 32px 8px;scroll-padding:0 32px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .envs::-webkit-scrollbar{display:none}
 .envs>.glass{flex:0 0 78%!important;scroll-snap-align:center}
@@ -214,7 +218,7 @@ body{margin:0}
 </div>
 <div style="flex:1 1 360px;min-width:0"><img src="assets/e03e9901b2ef5dc566f54266aa03e26b.jpg" alt="Una caja escaneando un envase retornable" style="display:block;width:100%;height:auto;border-radius:24px;border:1px solid rgba(76,184,12,.22)"></div>
 </div>
-<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div class="benes" data-carousel="beneficio" role="region" aria-label="Beneficios de usar tus envases en la App" tabindex="0" style="display:flex;flex-wrap:wrap;gap:20px">
 <div class="glass" style="flex:1 1 230px;padding:28px;border-radius:20px"><p style="margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#4CB80C">01</p><h3 style="margin:0 0 8px;font-family:'Space Grotesk',sans-serif;font-size:21px">Listos al instante</h3><p style="margin:0;color:#BFCABC;font-size:15px">Se acreditan automáticamente apenas devolvés.</p></div>
 <div class="glass" style="flex:1 1 230px;padding:28px;border-radius:20px"><p style="margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#4CB80C">02</p><h3 style="margin:0 0 8px;font-family:'Space Grotesk',sans-serif;font-size:21px">Aceptados en más lugares</h3><p style="margin:0;color:#BFCABC;font-size:15px">Usalos en los comercios adheridos a la red.</p></div>
 <div class="glass" style="flex:1 1 230px;padding:28px;border-radius:20px"><p style="margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#4CB80C">03</p><h3 style="margin:0 0 8px;font-family:'Space Grotesk',sans-serif;font-size:21px">Seguros y confiables</h3><p style="margin:0;color:#BFCABC;font-size:15px">Cada uso queda registrado de forma transparente.</p></div>
