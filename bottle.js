@@ -681,8 +681,8 @@
  ],
  [
   "¿Las máquinas receptoras necesitan mantenimiento y cuánto duran?",
-  "Sí: necesitan mantenimiento preventivo y, cuando corresponda, correctivo (limpieza, revisión de componentes, verificación de los sistemas de recepción y almacenamiento y de la impresora, y sustitución de piezas), además de capacitar al personal. La vida útil depende de la calidad del equipo, el volumen de envases, las condiciones de instalación, la frecuencia del mantenimiento, la disponibilidad de repuestos y el uso adecuado. (Blog 19)",
-  "mantenimiento vida util cuanto dura maquina receptora preventivo correctivo repuestos capacitar personal blog maquinas"
+  "Sí: necesitan mantenimiento preventivo y, cuando corresponda, correctivo (limpieza, revisión de componentes, verificación de los sistemas de recepción y almacenamiento y de la impresora, y sustitución de piezas), además de capacitar al personal. Con un mantenimiento efectivo, la vida útil es de 20 a 30 años, y depende de la calidad del equipo, el volumen de envases, las condiciones de instalación, la frecuencia del mantenimiento, la disponibilidad de repuestos y el uso adecuado. (Blog 19)",
+  "mantenimiento vida util cuanto dura 20 30 años maquina receptora preventivo correctivo repuestos capacitar personal blog maquinas"
  ],
  [
   "¿Se pueden comprar o alquilar las máquinas receptoras de Botellavirtual?",
