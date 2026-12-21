@@ -645,7 +645,7 @@ bvBuild(KB);
     function launcher() {
       root.textContent = '';
       var b = el('button', 'bv-launch'); b.type = 'button'; b.setAttribute('aria-label', 'Abrir chat con Bottle, tu asistente IA');
-      var l = el('span', 'bv-label'); l.appendChild(el('b', '', 'Soy Bottle')); l.appendChild(el('span', '', 'Tu asistente IA. Haceme consultas'));
+      var l = el('span', 'bv-label'); l.appendChild(el('b', '', 'Soy Bottle')); l.appendChild(el('span', '', 'Tu asistente IA. Hacéme consultas'));
       b.appendChild(l); b.appendChild(orb('', true));
       b.addEventListener('click', open);
       root.appendChild(b);
@@ -692,7 +692,7 @@ bvBuild(KB);
       var x = el('button', 'bv-x'); x.type = 'button'; x.setAttribute('aria-label', 'Cerrar chat'); x.innerHTML = SVG_X; x.addEventListener('click', close); h.appendChild(x);
       panel.appendChild(h);
       log = el('div', 'bv-log'); log.setAttribute('aria-live', 'polite'); panel.appendChild(log);
-      bubble('b', 'Soy Bottle, tu asistente IA. Haceme consultas.');
+      bubble('b', 'Soy Bottle, tu asistente IA. Hacéme consultas.');
       if (!hist.length) { var ch = el('div', 'bv-chips'); QUICK.forEach(function (q) { var c = el('button', 'bv-chip', q); c.type = 'button'; c.addEventListener('click', function () { ask(q); }); ch.appendChild(c); }); log.appendChild(ch); }
       else hist.forEach(function (m) { bubble(m.role === 'user' ? 'u' : 'b', m.content); });
       var f = el('form', 'bv-form'); input = el('input', 'bv-input'); input.type = 'text'; input.placeholder = 'Escribí tu consulta…'; input.maxLength = 400; input.autocomplete = 'off'; input.setAttribute('aria-label', 'Escribí tu consulta');
