@@ -261,7 +261,7 @@
  ],
  [
   "¿Tienen un blog?",
-  "Sí. El Blog de Botellavirtual tiene artículos sobre Retornabilidad Digital, Envases Virtuales y envases retornables: «¿Qué es la Retornabilidad Digital?», «Los envases retornables: mucho más que una botella», «¿Qué son los Envases Virtuales?», «¿Por qué virtualizar tus envases retornables?» «¿Cómo funciona Botellavirtual en el supermercado?», «¿Por qué guardar botellas retornables en casa?», «¿Qué hacer con las botellas retornables vacías?» «Un país donde todos los envases vuelven» «¿Por qué limitar tus envases retornables a una sola bebida?» «¿Qué gana un supermercado con la retornabilidad digital?» «Dónde entra Botellavirtual en el ciclo de los envases retornables» «¿Qué pasa con el valor de un envase retornable cuando lo devolvés?» «¿Por qué devolver un envase retornable debería ser fácil?» «¿De quién es un envase retornable cuando está en circulación?» «Retornabilidad Digital: nuevas oportunidades para supermercados» y «¿Cuántas veces se puede reutilizar una botella retornable?». Conozco el contenido de todos y puedo explicártelo.",
+  "Sí. El Blog de Botellavirtual tiene artículos sobre Retornabilidad Digital, Envases Virtuales y envases retornables: «¿Qué es la Retornabilidad Digital?», «Los envases retornables: mucho más que una botella», «¿Qué son los Envases Virtuales?», «¿Por qué virtualizar tus envases retornables?» «¿Cómo funciona Botellavirtual en el supermercado?», «¿Por qué guardar botellas retornables en casa?», «¿Qué hacer con las botellas retornables vacías?» «Un país donde todos los envases vuelven» «¿Por qué limitar tus envases retornables a una sola bebida?» «¿Qué gana un supermercado con la retornabilidad digital?» «Dónde entra Botellavirtual en el ciclo de los envases retornables» «¿Qué pasa con el valor de un envase retornable cuando lo devolvés?» «¿Por qué devolver un envase retornable debería ser fácil?» «¿De quién es un envase retornable cuando está en circulación?» «Retornabilidad Digital: nuevas oportunidades para supermercados» «¿Cuántas veces se puede reutilizar una botella retornable?» y «¿Cómo funcionan las máquinas receptoras de Envases Retornables?». Conozco el contenido de todos y puedo explicártelo.",
   "blog articulos noticias publicaciones leer contenido envases retornables aprender tienen blog"
  ],
  [
@@ -276,7 +276,7 @@
  ],
  [
   "¿Qué artículos tiene el Blog de Botellavirtual?",
-  "El Blog tiene dieciséis artículos: 1) «¿Qué es la Retornabilidad Digital?» (3 de agosto de 2026); 2) «Los envases retornables: mucho más que una botella» (7 de agosto); 3) «¿Qué son los Envases Virtuales?» (12 de agosto); 4) «¿Por qué virtualizar tus envases retornables?» (19 de agosto); 5) «¿Cómo funciona Botellavirtual en el supermercado?» (26 de agosto); 6) «¿Por qué guardar botellas retornables en casa?» (2 de septiembre); 7) «¿Qué hacer con las botellas retornables vacías?» (9 de septiembre); 8) «Un país donde todos los envases vuelven» (15 de septiembre); 9) «¿Por qué limitar tus envases retornables a una sola bebida?» (16 de septiembre); 10) «¿Qué gana un supermercado con la retornabilidad digital?» (23 de septiembre); 11) «Dónde entra Botellavirtual en el ciclo de los envases retornables» (30 de septiembre); 12) «¿Qué pasa con el valor de un envase retornable cuando lo devolvés?» (7 de octubre); 13) «¿Por qué devolver un envase retornable debería ser fácil?» (14 de octubre); 14) «¿De quién es un envase retornable cuando está en circulación?» (21 de octubre); 15) «Retornabilidad Digital: nuevas oportunidades para supermercados» (4 de noviembre); 16) «¿Cuántas veces se puede reutilizar una botella retornable?» (11 de noviembre). Puedo explicarte el contenido de cualquiera.",
+  "El Blog tiene diecisiete artículos: 1) «¿Qué es la Retornabilidad Digital?» (3 de agosto de 2026); 2) «Los envases retornables: mucho más que una botella» (7 de agosto); 3) «¿Qué son los Envases Virtuales?» (12 de agosto); 4) «¿Por qué virtualizar tus envases retornables?» (19 de agosto); 5) «¿Cómo funciona Botellavirtual en el supermercado?» (26 de agosto); 6) «¿Por qué guardar botellas retornables en casa?» (2 de septiembre); 7) «¿Qué hacer con las botellas retornables vacías?» (9 de septiembre); 8) «Un país donde todos los envases vuelven» (15 de septiembre); 9) «¿Por qué limitar tus envases retornables a una sola bebida?» (16 de septiembre); 10) «¿Qué gana un supermercado con la retornabilidad digital?» (23 de septiembre); 11) «Dónde entra Botellavirtual en el ciclo de los envases retornables» (30 de septiembre); 12) «¿Qué pasa con el valor de un envase retornable cuando lo devolvés?» (7 de octubre); 13) «¿Por qué devolver un envase retornable debería ser fácil?» (14 de octubre); 14) «¿De quién es un envase retornable cuando está en circulación?» (21 de octubre); 15) «Retornabilidad Digital: nuevas oportunidades para supermercados» (4 de noviembre); 16) «¿Cuántas veces se puede reutilizar una botella retornable?» (11 de noviembre); 17) «¿Cómo funcionan las máquinas receptoras de Envases Retornables?» (2 de diciembre). Puedo explicarte el contenido de cualquiera.",
   "blog articulos publicaciones lista cuales temas leer contenido escribe publican ultimos recientes articulo post blog articulos"
  ],
  [
@@ -593,6 +593,46 @@
   "¿Por qué más comodidad puede significar más reutilización?",
   "Porque si queremos que cada vez más personas elijan envases retornables, también tenemos que conseguir que reutilizar sea una opción cómoda para la vida cotidiana. (Blog «¿Qué hacer con las botellas retornables vacías?»)",
   "mas comodidad significar mas reutilizacion personas elijan retornables opcion comoda vida cotidiana comodidad reutilizacion"
+ ],
+ [
+  "¿Cómo funcionan las máquinas receptoras de Envases Retornables?",
+  "Incorporan sistemas que reconocen los envases introducidos por el consumidor; según el modelo pueden usar lectores de códigos de barras, sensores ópticos y mecanismos de reconocimiento de las características físicas. Una vez identificado y aceptado el envase, la máquina registra su recepción y lo almacena en un compartimento interno para su posterior gestión; al final puede generar un comprobante físico con el detalle y su valor. En los Envases Retornables es fundamental preservar su integridad física, porque deben regresar al ciclo de distribución para ser reutilizados. (B17)",
+  "como funcionan maquinas receptoras envases retornables lectores codigos barras sensores comprobante tiquete blog maquinas"
+ ],
+ [
+  "¿Qué es una máquina receptora de envases o RVM?",
+  "Una máquina receptora de envases, conocida internacionalmente como Reverse Vending Machine (RVM), es un equipo tecnológico diseñado para recibir, identificar y contabilizar automáticamente diferentes tipos de envases. A diferencia de una máquina expendedora, que entrega un producto, realiza el proceso inverso: recibe los envases que el consumidor devuelve. (B17)",
+  "que es maquina receptora envases rvm reverse vending machine expendedora proceso inverso"
+ ],
+ [
+  "¿Qué tipos de envases puede recibir una máquina receptora?",
+  "Según su configuración y propósito: botellas retornables de vidrio, botellas retornables de plástico, envases de diferentes capacidades y presentaciones, y envases reciclables cuando el equipo está diseñado para ese propósito. No todas las máquinas cumplen la misma función: unas están destinadas al reciclaje de materiales y otras específicamente a la recepción de Envases Retornables. (B17)",
+  "tipos envases recibe maquina receptora vidrio plastico reciclables capacidades"
+ ],
+ [
+  "¿Es lo mismo recibir envases para reciclar que para reutilizar?",
+  "No. El reciclaje busca recuperar los materiales de un envase para transformarlos en materia prima de nuevos productos; la retornabilidad busca mantener el envase dentro de un ciclo de utilización, para que regrese a la industria para su inspección, lavado y posterior llenado. Por eso las máquinas para Envases Retornables deben responder a necesidades operativas diferentes de las diseñadas solo para reciclaje: la tecnología debe estar alineada con el destino final del envase. (B17)",
+  "reciclar reutilizar diferencia reciclaje retornabilidad economia circular maquina destino final"
+ ],
+ [
+  "¿Qué beneficios tienen las máquinas receptoras para los supermercados?",
+  "Facilitar la recepción y contabilización de envases, mejorar el control de las operaciones, estandarizar los procesos, reducir la intervención manual en ciertas tareas, facilitar la disponibilidad de información operativa, mejorar la experiencia de compra y promover la devolución y reutilización de Envases Retornables. Pero implementarlas requiere conocimiento especializado: no se trata simplemente de instalar una máquina, sino de integrar una solución que responda a las características reales del negocio. (B17)",
+  "beneficios maquinas receptoras supermercados control operaciones estandarizar manual informacion"
+ ],
+ [
+  "¿Qué experiencia tiene Botellavirtual con máquinas receptoras?",
+  "Desde 2012 Botellavirtual desarrolla e implementa soluciones de recepción automatizada de envases en Costa Rica y Centroamérica, con más de 53 implementaciones y proyectos con las cadenas de supermercados más importantes de Costa Rica. En 2012 su Sistema de Depósito Inteligente (SIDI) recibió un reconocimiento a la innovación de la Cámara de Industrias de Costa Rica. Tiene conocimientos en implementación, configuración, integración, operación, mantenimiento y soporte. (B17)",
+  "experiencia botellavirtual maquinas receptoras 2012 53 implementaciones sidi camara industrias reconocimiento"
+ ],
+ [
+  "¿Cómo se pasó de las máquinas receptoras a la Retornabilidad Digital?",
+  "La experiencia desde 2012 permitió desarrollar y lanzar, en 2019, Botellavirtual, tecnología propia que conecta el mundo físico con el digital. Con Botellavirtual el consumidor puede registrar desde la aplicación móvil el tiquete físico generado por una máquina receptora, o entregar sus envases al personal del establecimiento, y administrar sus Envases Virtuales desde el celular. (B17)",
+  "maquinas receptoras retornabilidad digital 2019 lanzamiento tiquete fisico aplicacion movil envases virtuales celular"
+ ],
+ [
+  "¿Qué modalidades de recepción admite Botellavirtual?",
+  "Tres: recepción manual (atención directa del personal del comercio), recepción automatizada (con máquinas receptoras de envases que ofrece como parte de su servicio, integradas con su plataforma) y recepción híbrida (combinación de ambas en un mismo establecimiento o cadena). Esto permite implementar la Retornabilidad Digital desde pequeños establecimientos hasta grandes cadenas de supermercados. (B17)",
+  "modalidades recepcion manual automatizada hibrida maquinas pequenos establecimientos cadenas supermercados"
  ],
  [
   "¿Cuántas veces se puede reutilizar una botella retornable?",
