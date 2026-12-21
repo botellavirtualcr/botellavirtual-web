@@ -10,7 +10,7 @@
 // Contrato:  POST /  { "messages": [ { "role": "user"|"assistant", "content": "texto" } ] }
 //            ->  { "reply": "texto de Bottle" }
 
-const ALLOWED_ORIGINS = ["https://botellavirtual.com", "https://www.botellavirtual.com"];
+const ALLOWED_ORIGINS = ["https://botellavirtual.com", "https://www.botellavirtual.com", "https://botellavirtualcr.github.io"];
 const MAX_TURNS = 10, MAX_CHARS = 500, MAX_ROUNDS = 4;
 
 // Base de conocimiento: únicamente el contenido que muestra el sitio web.
