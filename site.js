@@ -104,8 +104,8 @@ document.querySelectorAll('[data-carousel]').forEach(function (c) {
 
 /* Filtros del índice del Blog: categoría y público (combinables) */
 (function () {
-  var cb = document.querySelector('[data-catfilter]'), ab = document.querySelector('[data-audfilter]'), wrap = document.querySelector('.bl-cards');
-  if (!cb || !wrap) return;
+  var cb = document.querySelector('[data-catfilter]') || { querySelectorAll: function () { return []; } }, ab = document.querySelector('[data-audfilter]'), wrap = document.querySelector('.bl-cards');
+  if (!ab || !wrap) return;
   var cbtn = [].slice.call(cb.querySelectorAll('button')), abtn = ab ? [].slice.call(ab.querySelectorAll('button')) : [];
   var cards = [].slice.call(wrap.children), st = { cat: 'all', aud: 'all' };
   var empty = document.createElement('p'); empty.className = 'bl-empty'; empty.hidden = true; empty.setAttribute('role', 'status');

@@ -276,12 +276,12 @@
  ],
  [
   "¿Para qué público es cada artículo del Blog de Botellavirtual?",
-  "Cada artículo del Blog indica a quién va dirigido. Para consumidores: 3, 4, 5, 6, 7, 9, 12 y 13. Para comercios: 10, 15 y 19. Para consumidores y comercios: 17. Para empresas: 18. Para todo público: 1, 2, 8, 11, 14 y 16. En la página del Blog se puede filtrar por público (Consumidores, Comercios o Empresas) y combinarlo con la categoría. Los números son el orden de publicación.",
+  "Cada artículo del Blog indica a quién va dirigido. Para consumidores: 3, 4, 5, 6, 7, 9, 12 y 13. Para comercios: 10, 15 y 19. Para consumidores y comercios: 17. Para empresas: 18. Para todo público: 1, 2, 8, 11, 14 y 16. En la página del Blog se puede filtrar por público (Consumidores, Comercios o Empresas). Los números son el orden de publicación.",
   "publico audiencia dirigido consumidores comercios empresas supermercados articulo blog filtrar para quien blog"
  ],
  [
   "¿Qué categorías tiene el Blog de Botellavirtual?",
-  "El Blog organiza sus artículos en seis categorías: Envases Retornables (2, 6, 7, 14 y 16), Envases Virtuales (3, 4, 9 y 12), Retornabilidad Digital (1, 11 y 13), Automatización (17, 18 y 19), Soluciones Empresariales (5, 10 y 15) e Impacto Ambiental (8). En la página del Blog se pueden filtrar los artículos por categoría. Los números son el orden de publicación de cada artículo.",
+  "El Blog organiza sus artículos en seis categorías: Envases Retornables (2, 6, 7, 14 y 16), Envases Virtuales (3, 4, 9 y 12), Retornabilidad Digital (1, 11 y 13), Automatización (17, 18 y 19), Soluciones Empresariales (5, 10 y 15) e Impacto Ambiental (8). Los números son el orden de publicación de cada artículo.",
   "categorias blog temas filtrar envases retornables virtuales retornabilidad digital automatizacion soluciones empresariales impacto ambiental blog"
  ],
  [

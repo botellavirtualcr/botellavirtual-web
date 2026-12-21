@@ -100,7 +100,7 @@ a:hover{opacity:.88}
 .bl-cats button{font:inherit;font-weight:600;font-size:14px;padding:9px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:#D6DED3;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
 .bl-cats button:hover{border-color:rgba(76,184,12,.6);color:#fff}
 .bl-cats button[aria-pressed=true]{background:#4CB80C;border-color:#4CB80C;color:#06100A}
-.bl-auds{margin-top:-14px}.bl-auds .bl-lab{align-self:center;font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7F917C;margin-right:4px;flex:0 0 auto}.bl-cats button:focus-visible{outline:2px solid #4CB80C;outline-offset:2px}
+.bl-auds{margin-top:0}.bl-auds .bl-lab{align-self:center;font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7F917C;margin-right:4px;flex:0 0 auto}.bl-cats button:focus-visible{outline:2px solid #4CB80C;outline-offset:2px}
 .bl-filtered .bl-card.feat{grid-column:auto;flex-direction:column}
 .bl-filtered .bl-card.feat .im{flex:none}
 .bl-filtered>.bl-card:last-child:nth-child(even){grid-column:auto;flex-direction:column}
@@ -192,7 +192,6 @@ body{margin:0}
 
 <!-- ARTÍCULOS -->
 <div class="sc" style="max-width:1120px;margin:0 auto;padding:32px 32px 32px">
-<div class="bl-cats" data-catfilter role="group" aria-label="Filtrar artículos por categoría"><button type="button" data-cat="all" aria-pressed="true">Todas</button><button type="button" data-cat="Envases Retornables" aria-pressed="false">Envases Retornables</button><button type="button" data-cat="Envases Virtuales" aria-pressed="false">Envases Virtuales</button><button type="button" data-cat="Retornabilidad Digital" aria-pressed="false">Retornabilidad Digital</button><button type="button" data-cat="Automatización" aria-pressed="false">Automatización</button><button type="button" data-cat="Soluciones Empresariales" aria-pressed="false">Soluciones Empresariales</button><button type="button" data-cat="Impacto Ambiental" aria-pressed="false">Impacto Ambiental</button></div>
 <div class="bl-cats bl-auds" data-audfilter role="group" aria-label="Filtrar artículos por público"><span class="bl-lab">Público</span><button type="button" data-aud="all" aria-pressed="true">Todos</button><button type="button" data-aud="Consumidores" aria-pressed="false">Consumidores</button><button type="button" data-aud="Comercios" aria-pressed="false">Comercios</button><button type="button" data-aud="Empresas" aria-pressed="false">Empresas</button></div>
 <p style="margin:0 0 24px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7F917C">Artículos recientes</p>
 <div class="bl-cards" data-carousel="artículo" role="region" aria-label="Artículos del Blog" tabindex="0">
