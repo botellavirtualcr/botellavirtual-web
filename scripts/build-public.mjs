@@ -5,7 +5,7 @@ import path from "node:path";
 
 const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const DIST = path.join(RAIZ, "dist");
-const ARCHIVOS_RAIZ = /^(?:[a-z0-9-]+\.html|bottle\.js|bottle-config\.js|site\.js|robots\.txt|sitemap\.xml|_headers|_redirects)$/;
+const ARCHIVOS_RAIZ = /^(?:[a-z0-9-]+\.html|bottle\.js|bottle-config\.js|site\.js|analytics\.js|robots\.txt|sitemap\.xml|_headers|_redirects)$/;
 const CARPETAS = { assets: /\.(?:jpe?g|png|webp|gif|svg|ico|mp4)$/i, fonts: /\.woff2$/i };
 
 fs.rmSync(DIST, { recursive: true, force: true });
