@@ -7,12 +7,10 @@
   "workers_dev": true,
   "preview_urls": true,
   "assets": {
-    "directory": "./dist",
+    "directory": "./",
     "binding": "ASSETS",
     "html_handling": "none",
     "not_found_handling": "404-page",
-    // El Worker solo atiende las páginas HTML; imágenes, fuentes, video, JS y CSS se sirven directo
-    // desde los assets y no consumen peticiones del Worker.
-    "run_worker_first": ["/", "/*.html", "/robots.txt"]
+    "run_worker_first": true
   }
 }
