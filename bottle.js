@@ -1877,6 +1877,7 @@ function bvRank(q, k) {
 bvBuild(KB);
   var GREET = /^(hola|buenas|buen dia|buenos dias|buenas tardes|buenas noches|hey|saludos)\b/, THANKS = /^(gracias|muchas gracias|mil gracias|ok gracias|perfecto gracias)/;
   /* Busca la respuesta y los temas relacionados. kind 'chat' = saludo o agradecimiento (sin consulta al sitio). */
+function tidy(a) { a = String(a || '').trim(); if (!a || /([.?!»”")\u2026]|\d|\.com)$/.test(a)) return a; var m = a.match(/^[\s\S]*[.?!»”"](?=\s|$)/); return m && m[0].length > a.length * 0.4 ? m[0] : a + '\u2026'; }
   function lookup(q) {
     var n = norm(q).trim();
     if (GREET.test(n) && n.split(/\s+/).length < 4) return { kind: 'chat', reply: 'Hola, soy Bottle, tu asistente IA. Contáme, ¿qué querés saber sobre Botellavirtual?' };
@@ -2011,7 +2012,7 @@ bvBuild(KB);
       function wait(fn) { var left = Math.max(0, 1200 - (Date.now() - started)); setTimeout(fn, left); }
       fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: hist.slice(-9) }), signal: ctl.signal })
         .then(function (r) { if (!r.ok) throw new Error('http'); return r.json(); })
-        .then(function (d) { if (!d || !d.reply) throw new Error('empty'); wait(function () { finish(String(d.reply), 'Consultado en el sitio web de Botellavirtual', info.related); }); })
+        .then(function (d) { if (!d || !d.reply) throw new Error('empty'); wait(function () { finish(tidy(d.reply), 'Consultado en el sitio web de Botellavirtual', info.related); }); })
         .catch(function () { wait(localDone); })
         .then(function () { clearTimeout(timer); });
     }
