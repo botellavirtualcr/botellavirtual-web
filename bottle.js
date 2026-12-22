@@ -56,8 +56,8 @@
  ],
  [
   "¿Puedo enviar envases a otra persona?",
-  "Sí. Podés transferir tus envases virtuales a seres queridos u otras personas, de forma digital y sin moverte de casa. Cada transferencia queda registrada de forma segura y transparente.",
-  "enviar mandar transferir regalar otra persona hermano familiar seres queridos amigo compartir"
+  "Sí. Podés transferir tus envases virtuales a seres queridos u otras personas, de forma digital y sin moverte de casa. Cada transferencia queda registrada de forma segura y transparente. Si el envío no se completa satisfactoriamente, podés contactarnos para ayudarte con la gestión: escribinos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "enviar mandar transferir regalar otra persona hermano familiar seres queridos amigo compartir no llegan llega llegó falla fallo error problema transferencia incompleta no se completa gestion ayuda"
  ],
  [
   "¿Mis Envases Virtuales vencen?",
