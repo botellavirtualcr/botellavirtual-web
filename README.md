@@ -24,3 +24,11 @@ Abrir `index.html`, o con un servidor local: `python3 -m http.server`.
 - `.assetsignore`: lo que NO se publica en Cloudflare (`servicio-ia/`, `src/`, documentación).
 - Cada `git push` a `main` publica automáticamente (Workers Builds). La API de Bottle (`bottle-api`) es un Worker aparte y no se toca desde aquí. Ninguna clave vive en este repositorio.
 - Volver atrás: Cloudflare > Workers > botellavirtual-web > Deployments > Rollback, o `git revert` y push.
+
+## Optimización y seguridad (22 dic 2026)
+- Fuentes autoalojadas en `fonts/` (Inter, Space Grotesk, JetBrains Mono, licencia OFL): sin peticiones a Google Fonts.
+- Imágenes recomprimidas sin pérdida visual perceptible (PSNR >= 38,5 dB), dimensiones declaradas para evitar saltos de contenido.
+- `_headers`: CSP estricta, caché de 1 año para fuentes y 7 días para imágenes.
+- `.assetsignore`: lista de exclusión (archivos internos, claves, mapas, `servicio-ia/`, `bottle-kb.json`).
+- `_redirects`: 301 de las URLs del sitio anterior, incluidos los artículos `/blog/f/<título>`.
+- Respaldo previo a estos cambios: etiqueta `respaldo-pre-optimizacion-2026-12-22`.
