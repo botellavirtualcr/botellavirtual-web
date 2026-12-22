@@ -51,8 +51,8 @@
  ],
  [
   "¿Dónde puedo usar Botellavirtual actualmente?",
-  "La última información confirmada el 14 de diciembre de 2026 identifica al Centro Internacional de Comercio, en Alajuela, como establecimiento activo. Te recomendamos consultar a nuestro equipo antes de visitarlo para confirmar horarios, acceso y formatos habilitados. No contamos con una lista adicional confirmada. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
-  "donde usar hoy actualmente ahora comercios activos funciona sucursales lugares establecimiento centro internacional comercio alajuela supermercados disponible cerca en donde puedo devolver lista de comercios uso la uso hoy dondevo comercios activos"
+  "Por ahora no tenemos una lista pública de comercios donde puedas usar Botellavirtual, ni un punto de acceso abierto al público confirmado. Lo que existe es un prototipo funcional implementado internamente de forma privada: lo utiliza una empresa privada para uso interno, por lo que no está abierto al público. Si querés saber cuándo y dónde estará disponible para el público, consultá a nuestro equipo. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "donde usar hoy actualmente ahora comercios activos funciona sucursales lugares establecimiento supermercados disponible cerca en donde puedo devolver lista de comercios prototipo empresa privada uso interno uso la uso hoy dondevo comercios activos"
  ],
  [
   "¿Dónde descargo la App? ¿Está en Google Play o App Store?",
@@ -211,7 +211,7 @@
  ],
  [
   "¿Puedo usar mis Envases Virtuales en otro comercio?",
-  "Sí, siempre que ese establecimiento pertenezca a la red Botellavirtual y esté habilitado para el formato que necesitás. No se garantiza su uso en cualquier comercio fuera de la red.",
+  "Sí, siempre que ese establecimiento pertenezca a la red Botellavirtual y esté habilitado para el formato que necesitás. No se garantiza su uso en cualquier comercio fuera de la red. Por ahora no hay una lista pública de comercios confirmada.",
   "otro comercio otra tienda otro supermercado usar envases virtuales red donde usar uso utilizo utilizar usarlos comercios adheridos supermercados lugares canjear donde los puedo usar sirven cualquier supermercado en cualquier comercio"
  ],
  [
