@@ -1,0 +1,14 @@
+# Direcciones del sitio anterior (GoDaddy) -> sitio nuevo. 301 permanente.
+/la-app        /la-app.html       301
+/la-app/       /la-app.html       301
+/impacto       /impacto.html      301
+/impacto/      /impacto.html      301
+/blog          /blog.html         301
+/blog/         /blog.html         301
+/utilizá       /la-app.html       301
+/utilizá/      /la-app.html       301
+/compartí      /la-app.html       301
+/compartí/     /la-app.html       301
+/contactános   /contacto.html     301
+/contactános/  /contacto.html     301
+/index         /                  301

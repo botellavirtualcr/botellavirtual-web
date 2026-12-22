@@ -13,3 +13,14 @@ Mientras `bottle-config.js` tenga `apiUrl: ''`, Bottle responde en modo básico 
 
 ## Ver el sitio
 Abrir `index.html`, o con un servidor local: `python3 -m http.server`.
+
+
+## Publicación en Cloudflare (Workers + Static Assets)
+- `wrangler.jsonc`: configuración del Worker `botellavirtual-web` que sirve este mismo contenido como archivos estáticos (plan gratuito).
+- `src/worker.js`: pide a los buscadores no indexar cualquier dirección `*.workers.dev` (pruebas) y sirve `index.html` en la raíz. En el dominio oficial no agrega nada.
+- `_redirects`: redirecciones 301 de las direcciones del sitio anterior (GoDaddy) a las nuevas.
+- `_headers`: cabeceras de seguridad y caché.
+- `404.html`: página de error real (código 404).
+- `.assetsignore`: lo que NO se publica en Cloudflare (`servicio-ia/`, `src/`, documentación).
+- Cada `git push` a `main` publica automáticamente (Workers Builds). La API de Bottle (`bottle-api`) es un Worker aparte y no se toca desde aquí. Ninguna clave vive en este repositorio.
+- Volver atrás: Cloudflare > Workers > botellavirtual-web > Deployments > Rollback, o `git revert` y push.
