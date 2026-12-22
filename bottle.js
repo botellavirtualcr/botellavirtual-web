@@ -1831,6 +1831,8 @@
   var WA = "No tengo esa información confirmada. Podés consultar al equipo de Botellavirtual en contacto@botellavirtual.com o WhatsApp +506 8393-7477.";
   var COMFB = "Con gusto lo orientamos. Para darle una respuesta útil necesito conocer un poco su operación: ¿representa a un productor, un comercio o un distribuidor, y qué busca lograr: vender más, recuperar más envases, diferenciar su marca o mejorar la operación? Y si le parece, coordinemos una reunión con nuestro equipo para una demostración y presentación de Botellavirtual: escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.";
   var COMCLOSE = "¿Le gustaría coordinar una reunión con nuestro equipo para una demostración y presentación de Botellavirtual? Escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.";
+  var DEMO_RE = /demostraci[oó]n|reuni[oó]n con nuestro equipo/i;
+  var DEMO_URL = 'https://wa.me/50683937477?text=' + encodeURIComponent('Hola, me gustaría solicitar una demostración de Botellavirtual para mi empresa');
   var COMRE = /(empresa|marca|ventas|vender|inversion|invertir|retorno|roi\b|\bceo\b|gerente|gerencia|director|directorio|junta|piloto|propuesta|demostracion|cotiz|productor|distribuidor|supermercado|cadena|cerveceri|embotell|presupuesto|competenc|mercado|negocio|rentabil|contrato|alianza|reunion|cliente|\bcaro\b|costoso|precio|tarifa|competidor|prueba|evidencia|junta|jefe|aprobar|aprueben|implementar)/;
 
 /*RANK-START*/
@@ -1929,6 +1931,7 @@ function tidy(a) { a = String(a || '').trim(); if (!a || /([.?!»”")\u2026]|\d
     '.bv-st.cur i::before{content:"";width:10px;height:10px;border-radius:50%;border:2px solid rgba(76,184,12,.3);border-top-color:#4CB80C;animation:bvspin .8s linear infinite}' +
     '.bv-st.done{color:#7E947B}.bv-st.done i::before{content:"\\2713";color:#4CB80C;font-size:12px;font-weight:700}' +
     '.bv-b a{color:#4CB80C;font-weight:600;text-decoration:underline;text-underline-offset:2px}' +
+    '.bv-b a.bv-demo{display:inline-block;margin-top:11px;padding:9px 15px;border-radius:999px;background:#4CB80C;color:#031004;font-weight:700;font-size:13.5px;text-decoration:none}.bv-b a.bv-demo:hover{background:#5FD11A}' +
     '.bv-src{margin-top:9px;padding-top:8px;border-top:1px solid rgba(255,255,255,.09);font-size:12px;line-height:1.4;color:#8FA38C}' +
     '.bv-rel{padding-top:2px;font-size:12px;color:#8FA38C}' +
     '.bv-chips{display:flex;flex-wrap:wrap;gap:8px;padding-top:4px}' +
@@ -1998,6 +2001,8 @@ function tidy(a) { a = String(a || '').trim(); if (!a || /([.?!»”")\u2026]|\d
       var b = bubble('b', ''), info = lookup(t), started = Date.now();
       function finish(a, caption, rel) {
                 fill(b, a); b.classList.remove('bv-wait'); b.removeAttribute('role'); b.removeAttribute('aria-label');
+        /* Una sola vez por conversación: invitación a pedir la demostración por WhatsApp con el mensaje ya escrito. */
+        if (DEMO_RE.test(a) && (!log.querySelector('.bv-demo') || /demostr|reuni|propuesta|agendar|cotiz/i.test(norm(t)))) { var dm = el('a', 'bv-demo', 'Agendar demostración por WhatsApp'); dm.href = DEMO_URL; dm.target = '_blank'; dm.rel = 'noopener'; dm.style.display = 'table'; b.appendChild(dm); }
         if (caption) b.appendChild(el('div', 'bv-src', caption));
         hist.push({ role: 'assistant', content: a });
         log.scrollTop = log.scrollHeight; busy = false; go.disabled = false; input.focus();
