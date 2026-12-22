@@ -33,7 +33,6 @@ document.querySelectorAll('[data-carousel]').forEach(function (c) {
       bar.appendChild(b); return b;
     });
     bar.appendChild(next);
-    if (items.length > 8) bar.classList.add('many');
     cur = 0; mark();
   }
   c.parentNode.insertBefore(bar, c.nextSibling);
