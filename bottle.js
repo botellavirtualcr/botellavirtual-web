@@ -1880,6 +1880,21 @@ bvBuild(KB);
   var GREET = /^(hola|buenas|buen dia|buenos dias|buenas tardes|buenas noches|hey|saludos)\b/, THANKS = /^(gracias|muchas gracias|mil gracias|ok gracias|perfecto gracias)/;
   /* Busca la respuesta y los temas relacionados. kind 'chat' = saludo o agradecimiento (sin consulta al sitio). */
 function tidy(a) { a = String(a || '').trim(); if (!a || /([.?!»”")\u2026]|\d|\.com)$/.test(a)) return a; var m = a.match(/^[\s\S]*[.?!»”"](?=\s|$)/); return m && m[0].length > a.length * 0.4 ? m[0] : a + '\u2026'; }
+  /* El Worker recorta a 500 caracteres cada mensaje del historial. Para que Bottle no vea sus propias respuestas cortadas a mitad de palabra
+     (y las imite), se compactan aquí, cortando en la última oración completa. */
+  function histOut(h) {
+    function sent(s, max, fromEnd) {
+      s = String(s).trim();
+      if (!fromEnd) { var cut = s.slice(0, max), k = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '), cut.lastIndexOf('\n')); return k > 60 ? cut.slice(0, k + 1) : cut.slice(0, Math.max(cut.lastIndexOf(' '), 0) || max) + '\u2026'; }
+      var lines = s.split(/\n+/).filter(Boolean), last = lines.length ? lines[lines.length - 1] : s, parts = last.match(/[^.?!]+[.?!]+(?=\s|$)|[^.?!]+$/g) || [last], out = parts[parts.length - 1].trim();
+      return out.length > max ? out.slice(out.length - max) : out;
+    }
+    return h.map(function (m) {
+      var c = String(m.content || '');
+      if (m.role !== 'assistant' || c.length <= 480) return { role: m.role, content: c.slice(0, 500) };
+      return { role: 'assistant', content: sent(c, 230, false) + ' [\u2026] ' + sent(c, 200, true) };
+    });
+  }
   function lookup(q) {
     var n = norm(q).trim();
     if (GREET.test(n) && n.split(/\s+/).length < 4) return { kind: 'chat', reply: 'Hola, soy Bottle, tu asistente IA. Contáme, ¿qué querés saber sobre Botellavirtual?' };
@@ -2015,7 +2030,7 @@ function tidy(a) { a = String(a || '').trim(); if (!a || /([.?!»”")\u2026]|\d
       if (!API) { setTimeout(localDone, info.kind === 'chat' ? 700 : 1300); return; }
       var ctl = new AbortController(); var timer = setTimeout(function () { ctl.abort(); }, 40000);
       function wait(fn) { var left = Math.max(0, 1200 - (Date.now() - started)); setTimeout(fn, left); }
-      fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: hist.slice(-9) }), signal: ctl.signal })
+      fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: histOut(hist.slice(-9)) }), signal: ctl.signal })
         .then(function (r) { if (!r.ok) throw new Error('http'); return r.json(); })
         .then(function (d) { if (!d || !d.reply) throw new Error('empty'); wait(function () { finish(tidy(d.reply), 'Consultado en el sitio web de Botellavirtual', info.related); }); })
         .catch(function () { wait(localDone); })
