@@ -240,9 +240,9 @@
   "beneficios empresas oportunidades negocio ventajas gestion digital indicadores reportes economia circular flexibilidad"
  ],
  [
-  "¿Funciona fuera de Costa Rica?",
-  "Botellavirtual es tecnología costarricense con visión internacional: está diseñada para adaptarse a diferentes mercados, formatos de Envases Retornables y necesidades comerciales. Trabajamos con empresas interesadas en incorporar la Retornabilidad Digital a sus operaciones nacionales e internacionales.",
-  "internacional exterior fuera mercados paises extranjero costarricense alcance"
+  "¿Funciona fuera de Costa Rica? ¿Se puede implementar en otros países?",
+  "Sí. Botellavirtual puede implementarse en cualquier país que tenga Envases Retornables. Es tecnología costarricense con visión internacional: está diseñada para adaptarse a diferentes mercados, formatos de Envases Retornables y necesidades comerciales. Trabajamos con empresas interesadas en incorporar la Retornabilidad Digital a sus operaciones nacionales e internacionales.",
+  "internacional exterior fuera mercados paises pais otros otro implementar implementarse implementacion extranjero costarricense alcance cualquier latinoamerica centroamerica disponible expandir"
  ],
  [
   "¿Qué ofrece Botellavirtual a las empresas en general?",
