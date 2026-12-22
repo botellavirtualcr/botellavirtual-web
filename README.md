@@ -32,3 +32,13 @@ Abrir `index.html`, o con un servidor local: `python3 -m http.server`.
 - `.assetsignore`: lista de exclusión (archivos internos, claves, mapas, `servicio-ia/`, `bottle-kb.json`).
 - `_redirects`: 301 de las URLs del sitio anterior, incluidos los artículos `/blog/f/<título>`.
 - Respaldo previo a estos cambios: etiqueta `respaldo-pre-optimizacion-2026-12-22`.
+
+## Directorio público (`dist/`)
+Cloudflare publica **solo** `dist/`, que se arma en cada despliegue con `scripts/build-public.mjs` (lista de archivos permitidos:
+páginas `.html`, `assets/`, `fonts/`, `bottle.js`, `bottle-config.js`, `site.js`, `robots.txt`, `sitemap.xml`, `_headers`, `_redirects`).
+Cualquier otro archivo del repositorio (código del Worker, `servicio-ia/`, `bottle-kb.json`, configuración, etc.) nunca se publica.
+`.assetsignore` queda como segunda capa de protección.
+
+## Bottle
+La base de conocimiento completa y las instrucciones de Bottle viven en un repositorio **privado** (Worker `bottle-api`).
+El navegador solo recibe la información pública del sitio.
