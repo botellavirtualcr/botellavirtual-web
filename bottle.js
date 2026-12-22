@@ -5,29 +5,494 @@
   'use strict';
   var KB = [
  [
-  "¿Quién o qué es Bottle?",
-  "Soy Bottle, el asistente IA de Botellavirtual. Respondo con la información que muestra este sitio web y puedo equivocarme.",
-  "quien bottle asistente ia agente eres sos robot bot inteligente nombre hola"
- ],
- [
-  "¿Qué es Botellavirtual?",
-  "Botellavirtual es una tecnología propia de Retornabilidad Digital, desarrollada en Costa Rica. Convierte tus envases retornables en envases virtuales: los devolvés una vez y los usás donde quieras, sin cargarlos y sin complicaciones. Tus envases, en tu bolsillo.",
-  "que es botellavirtual plataforma explicame tecnologia propia bolsillo sirve para que hace de que se trata"
- ],
- [
-  "¿Qué es la Retornabilidad Digital?",
-  "Es la forma en que Botellavirtual conecta a consumidores, comercios y productores: convierte los envases retornables que reciben los comercios en envases virtuales que la persona administra desde su App.",
-  "retornabilidad digital significa concepto definicion conecta consumidores supermercados"
- ],
- [
-  "¿Qué es un Envase Virtual?",
-  "Es el resultado de transformar un Envase Retornable con Botellavirtual. Lo usás en los comercios de la red Botellavirtual, lo enviás a otras personas o lo mantenés en tu cuenta sin fecha de vencimiento.",
-  "envase virtual envases virtuales que son significa inventario cuenta"
- ],
- [
   "¿Cómo funciona Botellavirtual?",
   "Son tres pasos. 1) Devolvé tus envases: directamente en el comercio (entregás tus envases retornables e indicás tu número de teléfono o identificación) o en una máquina receptora (introducís tus envases y recibís un tiquete físico). 2) Convertí tus envases en virtuales: en el comercio se acreditan en tu cuenta Botellavirtual; con la máquina, escaneás el tiquete con la App para incorporarlos a tu inventario. 3) Usalos cuando quieras en los comercios de la red, enviálos a otras personas o mantenelos en tu cuenta sin fecha de vencimiento.",
   "como funciona pasos proceso paso a paso tres pasos devolver convertir usar explicame"
+ ],
+ [
+  "¿Qué es Botellavirtual?",
+  "Es una tecnología costarricense de Retornabilidad Digital que conecta la devolución física de Envases Retornables con su gestión digital. Podés devolver tus envases, conservarlos como Envases Virtuales, utilizarlos cuando los necesités en comercios habilitados y compartirlos con otras personas. Tus envases, en tu bolsillo.",
+  "que es botellavirtual plataforma tecnologia explicame de que se trata sirve para que hace costarricense bolsillo conecta devolucion fisica gestion digital en que consiste hacen ustedes a que se dedican hola que hacen"
+ ],
+ [
+  "¿Qué es la Retornabilidad Digital?",
+  "Es la gestión digital de los Envases Retornables sin sustituir su devolución física ni su reutilización. Permite que el envase siga circulando mientras el consumidor conserva en su cuenta el derecho de utilizar el depósito correspondiente.",
+  "retornabilidad digital significa concepto definicion que es gestion digital envases retornables sin sustituir devolucion fisica reutilizacion deposito derecho cuenta"
+ ],
+ [
+  "¿Qué son los Envases Virtuales? ¿Qué es un Envase Virtual?",
+  "Son la representación digital de Envases Retornables en tu cuenta de Botellavirtual. Se utilizan para aplicar el depósito de envases en una compra de bebidas retornables dentro de la red habilitada. Permanecen en tu cuenta sin fecha de vencimiento y podés enviarlos a otras personas. No son puntos, monedas, criptomonedas ni dinero electrónico retirable.",
+  "envase virtual envases virtuales que son que es significa inventario cuenta puntos monedas criptomonedas cripto dinero electronico representacion digital definicion"
+ ],
+ [
+  "¿Qué diferencia hay entre reutilizar y reciclar?",
+  "La reutilización permite que un mismo envase regrese al productor para volver a utilizarse. El reciclaje transforma materiales para fabricar otros productos, por eso la reutilización suele generar un menor impacto ambiental. Botellavirtual está orientada a la retornabilidad y la reutilización.",
+  "diferencia reciclar reutilizar reciclaje reutilizacion retornabilidad material mismo envase mejor impacto ambiental reciclado reusar"
+ ],
+ [
+  "¿Botellavirtual es una empresa de máquinas receptoras?",
+  "Botellavirtual es una tecnología de Retornabilidad Digital. Las máquinas receptoras son una herramienta complementaria; también es posible recibir envases directamente mediante el personal del comercio.",
+  "empresa de maquinas receptoras vende maquinas solo maquinas dedicada rvm tecnologia o maquinas fabrican maquinas son una empresa de maquinas complementaria ustedes se dedican dedican maquinas dedicados"
+ ],
+ [
+  "¿Por qué devolver los envases antes de necesitarlos?",
+  "Podés devolverlos cuando te convenga y mantenerlos en circulación. Conservás tus Envases Virtuales en la App para futuras compras y evitás acumular envases físicos en casa.",
+  "por que devolver antes necesitarlos devolver hoy utilizar despues acumular casa guardar espacio adelantado antes de comprar conviene para que devuelvo hoy si compro despues hoy compro despues"
+ ],
+ [
+  "¿Quién creó Botellavirtual y dónde nació?",
+  "Paulo Ortiz Mora es el creador y titular de la tecnología Botellavirtual, desarrollada en Costa Rica.",
+  "quien creo creador dueno titular fundador paulo ortiz mora autor inventor propietario donde nacio origen costa rica desarrollada quien invento quien esta detras"
+ ],
+ [
+  "¿Cuándo nació Botellavirtual y qué experiencia tiene?",
+  "Nuestra trayectoria en sistemas de recepción de envases comenzó en 2012. Botellavirtual nació en 2019 a partir de esa experiencia. Hemos realizado más de 53 implementaciones históricas de tecnologías de recepción; esa cifra no corresponde a comercios activos de la plataforma actual.",
+  "cuando nacio desde cuando existe empresa lanzo lanzamiento 2012 2019 trayectoria experiencia años implementaciones 53 historia origen historicas cuanto tiempo llevan antiguedad"
+ ],
+ [
+  "¿Dónde puedo usar Botellavirtual actualmente?",
+  "La última información confirmada el 14 de diciembre de 2026 identifica al Centro Internacional de Comercio, en Alajuela, como establecimiento activo. Te recomendamos consultar a nuestro equipo antes de visitarlo para confirmar horarios, acceso y formatos habilitados. No contamos con una lista adicional confirmada. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "donde usar hoy actualmente ahora comercios activos funciona sucursales lugares establecimiento centro internacional comercio alajuela supermercados disponible cerca en donde puedo devolver lista de comercios uso la uso hoy dondevo comercios activos"
+ ],
+ [
+  "¿Dónde descargo la App? ¿Está en Google Play o App Store?",
+  "De acuerdo con la información confirmada el 14 de diciembre de 2026, la App todavía no está disponible públicamente para Android ni iOS. Cuando se anuncie su liberación oficial, los enlaces se comunicarán por los canales de Botellavirtual. Podés consultar las condiciones de acceso con nuestro equipo. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "descargar descargo instalar play store google play app store apple link bajar disponible iphone android ios apps tienda celular enlace conseguir la app donde esta la app bajo aplicacion bajo la aplicacion"
+ ],
+ [
+  "¿Cuándo será el lanzamiento de la App?",
+  "No tenemos una fecha de lanzamiento público confirmada. Te recomendamos seguir los canales oficiales de Botellavirtual.",
+  "cuando lanzamiento fecha lanzan sale app disponible publica liberacion estreno cuando va a estar lista la app cuando sale"
+ ],
+ [
+  "¿Utilizar Botellavirtual tiene algún costo para mí?",
+  "El uso del servicio es gratuito para los consumidores, incluyendo el envío de Envases Virtuales entre usuarios. Esto no significa que las bebidas o sus depósitos sean gratuitos.",
+  "costo cuesta gratis gratuito pagar cobran comision tarifa usar app consumidor precio mensualidad enviar envases gratis tiene costo suscripcion cobro cobran por enviar envases virtuales cobran enviar envio"
+ ],
+ [
+  "¿Pueden utilizar Botellavirtual personas extranjeras?",
+  "Sí. Pueden identificarse mediante pasaporte, DIMEX o número de teléfono celular, según las condiciones de acceso habilitadas. El procedimiento específico debe consultarse con soporte.",
+  "extranjero extranjeros extranjera turista pasaporte dimex cedula residente identificarse registrarse telefono celular no soy costarricense nacional aceptan pasaporte aceptan dimex sirve con pasaporte registrarme"
+ ],
+ [
+  "¿Pueden utilizar Botellavirtual las personas menores de edad?",
+  "Para la gestión de envases asociados a bebidas alcohólicas se exige tener 18 años o más. Para gaseosas, las condiciones específicas de registro de menores y tratamiento de datos deben confirmarse con Botellavirtual.",
+  "menor menores edad ninos niños adolescentes 18 años mayor de edad alcohol cerveza gaseosa joven puede usar un menor hijo aceptan menores devolver cerveza un menor"
+ ],
+ [
+  "¿Puedo acceder desde fuera de Costa Rica?",
+  "La tecnología está diseñada para adaptarse a otros países. La disponibilidad para consumidores depende de que exista una red habilitada en ese mercado; no podemos garantizar acceso en países no confirmados.",
+  "fuera de costa rica exterior otro pais viajo acceso extranjero internacional desde otro pais consumidor mercado usar la app en otro pais salgo del pais"
+ ],
+ [
+  "¿Qué envases aceptan las máquinas receptoras?",
+  "Botellas retornables de cerveza de vidrio de 350 ml y 1 litro, y botellas plásticas retornables de gaseosas de 2,5 litros de productores participantes, siempre que estén configuradas y habilitadas en la máquina.",
+  "que envases maquina receptora maquinas botellas vidrio cerveza 350 litro 1 gaseosa gaseosas plastica plasticas 2.5 2,5 productores participantes configuradas habilitadas formatos tipos cuales reciben recibe"
+ ],
+ [
+  "¿Qué envases puedo devolver directamente al comercio?",
+  "Los formatos habilitados: botella de cerveza de vidrio de 1 litro y de 350 ml, envase plástico retornable de refresco gaseoso de 2,5 litros (de productores participantes) y bidón retornable de agua de 18,9 litros. El comercio debe estar habilitado para el formato y productor correspondiente.",
+  "que envases devolver puedo devolver directamente comercio personal compatibles reciben recibe formatos bidon bidones garrafon garrafones agua 18.9 18,9 cerveza refresco gaseoso cuales tipos se pueden devolver"
+ ],
+ [
+  "¿Puedo devolver un bidón de agua de 18,9 litros en la máquina?",
+  "No se incluye entre los formatos confirmados de recepción automatizada. Entregalo directamente al personal de un comercio habilitado para recibirlo.",
+  "bidon bidones garrafon garrafones agua 18.9 18,9 litros maquina dejar devolver recepcion manual galon"
+ ],
+ [
+  "¿Aceptan todas las marcas de cerveza o refrescos?",
+  "No. Solo los formatos de Envases Retornables de productores participantes que estén habilitados en ese comercio o máquina. Que una botella tenga el mismo tamaño no garantiza que sea aceptada.",
+  "todas las marcas marca cerveza refrescos gaseosas aceptan cualquier misma botella tamano otra marca productor participante cualquier botella"
+ ],
+ [
+  "¿Aceptan latas, botellas desechables o plástico de un solo uso?",
+  "Estos materiales no están incluidos en el catálogo confirmado de Botellavirtual. No debe confundirse el servicio de Retornabilidad Digital con un programa de reciclaje de envases desechables.",
+  "latas lata aluminio desechables desechable plastico un solo uso pet no retornable reciclaje reciclar botellas desechables enlatado"
+ ],
+ [
+  "¿Debo retirar la tapa o la etiqueta?",
+  "No. Los envases pueden entregarse con o sin tapa y con o sin etiqueta. Deben estar limpios y se recomienda entregarlos vacíos.",
+  "tapa tapas etiqueta etiquetas quitar retirar sin tapa con tapa limpio vacio quitarle aceptan con tapa entregar la botella con tapa"
+ ],
+ [
+  "¿Puedo entregar envases rotos, sucios o con líquido?",
+  "Los envases deben estar limpios. Entregalos vacíos y no introduzcás vidrio roto en una máquina. Si el envase está dañado o presenta alguna condición especial, consultá al personal del establecimiento.",
+  "rotos roto quebrado sucio sucios liquido liquidos llenos vacio danado dañado vidrio roto limpios con liquido mugrosos aceptan botellas sucias quebrada quebrada rota"
+ ],
+ [
+  "¿Puedo devolver una botella que compré en otro establecimiento?",
+  "Sí, siempre que sea un formato retornable de un productor participante y el punto receptor esté habilitado para aceptarlo. No es necesario que la compra y la devolución ocurran siempre en el mismo establecimiento.",
+  "otro establecimiento otro comercio compre comprada otra tienda otro supermercado misma tienda devolver botella comprada en otro lado aceptan botella de otro lugar compre en otro lugar"
+ ],
+ [
+  "¿Cuánto vale el depósito de cada envase? ¿Cuánto pagan por devolver una botella?",
+  "Depende del formato y las condiciones del productor y comercio participante. Consultá el valor vigente antes de realizar la operación; las capturas de pantalla de la App no constituyen una lista de precios actual.",
+  "cuanto vale valor deposito envase precio botella cuanto pagan cuanto dan monto colones tarifa cuanto cuesta un envase captura deposito de envase cuanto es dan por devolver una botella reciben pagan por devolver"
+ ],
+ [
+  "¿Cómo devuelvo mis envases directamente en el comercio?",
+  "Entregá los envases al personal del comercio participante, indicá tu número de teléfono o cédula según el procedimiento habilitado y verificá que los formatos y cantidades de la devolución queden registrados en tu cuenta.",
+  "devolver directamente comercio personal entregar atencion servicio al cliente telefono cedula procedimiento registrar manual como devuelvo mis envases en el comercio sin maquina entrego entrego las botellas al personal hago para devolver"
+ ],
+ [
+  "¿Cómo utilizo una máquina receptora?",
+  "Introducí los envases aceptados uno por uno, seguí las indicaciones del equipo y finalizá la devolución. Recogé el tiquete físico, escanealo inmediatamente con la App de Botellavirtual y verificá que los envases se acrediten correctamente en tu inventario.",
+  "usar utilizar maquina receptora introducir envases uno por uno tiquete escanear paso a paso como se usa como funciona la maquina meter botellas uso como uso"
+ ],
+ [
+  "¿La máquina acredita automáticamente mis Envases Virtuales? ¿Qué hago con el tiquete de la máquina?",
+  "No. La máquina genera un tiquete físico. Para incorporar los envases a tu cuenta, debés escanearlo con la App y verificar la acreditación.",
+  "maquina acredita automaticamente acreditan tiquete fisico escanear app inventario recibo comprobante acreditacion automatico que hago con el tiquete de la maquina ticket"
+ ],
+ [
+  "¿Cuándo puedo utilizar el tiquete físico de la máquina?",
+  "El tiquete físico se utiliza en el momento de su impresión. Si querés conservar los Envases Virtuales para una compra futura, escanealo inmediatamente con la App antes de retirarte.",
+  "cuando utilizar tiquete fisico usar momento impresion ticket de la maquina escanear se usa imprime que imprime"
+ ],
+ [
+  "¿Puedo guardar el tiquete físico para la próxima semana?",
+  "No. El tiquete físico debe utilizarse en el momento en que se imprime. Para utilizar los envases después, escanealo inmediatamente y confirmá que queden en tu cuenta como Envases Virtuales.",
+  "guardar guardo conservar tiquete recibo comprobante ticket proxima semana otro dia mañana luego despues futuro vence usar mas tarde para otro dia me guardo usar el recibo de la maquina otro dia me guardo este recibo"
+ ],
+ [
+  "¿Puedo utilizar solo una parte del tiquete físico?",
+  "No. El tiquete físico debe utilizarse completo. Si querés administrar los envases para futuras compras, escanealo de inmediato con la App.",
+  "parte mitad solo una parte usar parcial completo fraccion dividir tiquete fisico usar la mitad utilizar una parte partes por partes se puede usar por partes"
+ ],
+ [
+  "¿Qué pasa si pierdo el tiquete físico sin haberlo escaneado?",
+  "Si se pierde antes de escanearlo, se pierden los envases asociados a ese tiquete. Por eso es importante escanearlo de inmediato y verificar que la acreditación sea correcta.",
+  "perdi perdio perdido pierdo perder extravie extravio recuperar recuperarlo tiquete fisico sin escanear tiquete perdido compensacion se me perdio el tiquete ticket que hago si perdi el tiquete hago perdi"
+ ],
+ [
+  "¿Qué hago si la máquina rechaza una botella?",
+  "Retirá el envase de la cámara de recepción, giralo e intentá introducirlo nuevamente. Si sigue siendo rechazado, solicitá ayuda al personal. No forcés ni abrás el equipo.",
+  "rechaza rechazo no acepta botella maquina no recibe atascada devuelve girar intentar de nuevo no la toma no entra no recibe mi envase la maquina no recibe envase"
+ ],
+ [
+  "¿Qué hago si la máquina recibe el envase, pero no imprime el tiquete?",
+  "Avisá inmediatamente al personal del comercio y explicá lo que ocurrió. El establecimiento deberá revisar el incidente; Bottle no puede garantizar una acreditación o compensación sin validación.",
+  "no imprime tiquete sin tiquete no salio papel recibio envase maquina no dio tiquete sin recibo se acabo el papel no sale el ticket"
+ ],
+ [
+  "¿Qué hago si la máquina está llena o fuera de servicio?",
+  "Consultá al personal si la recepción manual está habilitada. No dejés envases abandonados junto a la máquina.",
+  "maquina llena fuera de servicio danada descompuesta no funciona apagada sin servicio averiada no sirve"
+ ],
+ [
+  "¿Puedo dejar mis botellas en un buzón o contenedor?",
+  "No se ha confirmado un sistema de buzones. La recepción manual consiste en entregar los envases a una persona del comercio; la automatizada se realiza mediante una máquina receptora habilitada.",
+  "buzon contenedor dejar botellas dejarlas afuera sin atender depositar contenedor dejar las botellas en la entrada"
+ ],
+ [
+  "¿Qué sucede con mis botellas físicas después de devolverlas? ¿A dónde van?",
+  "Regresan al circuito de retornabilidad según la operación del comercio y el productor, para continuar su ciclo de reutilización. Los Envases Virtuales representan la gestión digital del depósito; no sustituyen la existencia del envase físico.",
+  "que pasa con mis botellas fisicas despues devolverlas destino regresan productor reutilizan reciclan a donde van las botellas"
+ ],
+ [
+  "¿Dónde puedo consultar mis Envases Virtuales? ¿Dónde veo mi inventario?",
+  "En el inventario de la App, cuando tengás acceso habilitado. Ahí podés consultar los formatos y cantidades disponibles en tu cuenta.",
+  "consultar ver revisar mis envases virtuales inventario cuantos tengo envases disponibles app donde veo mis envases consulto tengo cuantos envases tengo como consulto"
+ ],
+ [
+  "¿Cuántos Envases Virtuales puedo tener? ¿Hay un límite?",
+  "Podés conservar todos los que necesités; no hay un límite de cantidad confirmado para el inventario.",
+  "cuantos puedo tener limite maximo cantidad inventario acumular tope"
+ ],
+ [
+  "¿Los Envases Virtuales tienen fecha de vencimiento?",
+  "No. Los Envases Virtuales permanecen disponibles en tu cuenta sin fecha de vencimiento.",
+  "vencen vencimiento caducan expiran fecha tiempo limite duran envases virtuales vencen"
+ ],
+ [
+  "¿Cómo utilizo mis Envases Virtuales al comprar bebidas retornables?",
+  "Seleccioná en la App los formatos y cantidades que necesitás, generá el tiquete digital y presentalo al momento de la compra en un comercio habilitado para esos formatos. El tiquete permite aplicar el depósito de envases correspondiente.",
+  "utilizo usar mis envases virtuales comprar bebidas retornables tiquete digital seleccionar formatos cantidades caja compra aplicar deposito como los uso canjear aplico aplicar mis envases en una compra"
+ ],
+ [
+  "¿Puedo usar mis Envases Virtuales en otro comercio?",
+  "Sí, siempre que ese establecimiento pertenezca a la red Botellavirtual y esté habilitado para el formato que necesitás. No se garantiza su uso en cualquier comercio fuera de la red.",
+  "otro comercio otra tienda otro supermercado usar envases virtuales red donde usar uso utilizo utilizar usarlos comercios adheridos supermercados lugares canjear donde los puedo usar sirven cualquier supermercado en cualquier comercio"
+ ],
+ [
+  "¿Puedo canjear mis Envases Virtuales por efectivo o transferirlos a mi banco?",
+  "No. Los Envases Virtuales se utilizan como depósito de envases retornables. No son un saldo bancario ni un mecanismo para retirar dinero.",
+  "efectivo sacar retirar plata dinero cash banco cuenta bancaria canjear canje cobrar convertir saldo transferir a mi banco sacar efectivo me dan plata dan dinero por los envases virtuales"
+ ],
+ [
+  "¿Puedo pagar una bebida o toda mi compra con Envases Virtuales?",
+  "Los Envases Virtuales se utilizan para aplicar el depósito de envases, no para pagar el precio de la bebida ni otros productos.",
+  "pagar bebida compra completa pagar con envases virtuales precio bebida pago medio de pago pagar la compra"
+ ],
+ [
+  "¿Qué diferencia hay entre el tiquete físico y el tiquete digital? ¿Qué es el tiquete digital?",
+  "El tiquete físico lo imprime la máquina al recibir tus envases. El tiquete digital lo generás desde la App al seleccionar Envases Virtuales que necesitás utilizar en una compra.",
+  "diferencia tiquete fisico tiquete digital impreso app generar ticket fisico digital"
+ ],
+ [
+  "¿El tiquete digital vence?",
+  "No se ha confirmado una fecha de vencimiento del tiquete digital. Su utilización está sujeta a que siga siendo válido y a las condiciones de la red. No debe confundirse con el tiquete físico ni con los Envases Virtuales, que no tienen fecha de vencimiento.",
+  "tiquete digital vence vencimiento caduca validez duracion expira ticket digital"
+ ],
+ [
+  "¿Puedo utilizar parcialmente, anular o modificar un tiquete digital?",
+  "Esas condiciones no están confirmadas. Consultá al equipo de soporte antes de intentar utilizarlo parcialmente, anularlo o modificarlo. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "parcial parcialmente anular cancelar modificar cambiar editar tiquete digital deshacer usar la mitad del tiquete digital usar solo parte de un tiquete digital solo parte"
+ ],
+ [
+  "¿Puedo volver a utilizar un tiquete que ya fue registrado o aplicado?",
+  "No debés intentar duplicar el depósito. Si tenés dudas sobre el estado de un tiquete, solicitá al comercio o a soporte que lo revise.",
+  "volver a utilizar reutilizar tiquete usado ya registrado aplicado duplicado duplicar repetido doble ya escaneado"
+ ],
+ [
+  "¿Puedo enviar Envases Virtuales a familiares o amigos?",
+  "Sí. Seleccioná en la App los formatos y cantidades que querés enviar, identificá correctamente al destinatario y verificá los datos antes de confirmar. El envío es gratuito y cada transferencia queda registrada de forma segura y transparente. Si el envío no se completa satisfactoriamente, podés contactarnos para ayudarte con la gestión: escribinos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "enviar mandar transferir regalar compartir otra persona hermano familiar familiares amigo amigos seres queridos no llegan llega llego falla fallo error problema transferencia incompleta gratis gratuito destinatario enviar envases a otra persona no se completo la transferencia completo completa hago"
+ ],
+ [
+  "¿La persona que recibe los envases necesita una cuenta?",
+  "Sí, necesita una cuenta Botellavirtual para utilizarlos. No está confirmado si puede recibirlos antes de registrarse.",
+  "destinatario recibe necesita cuenta registrarse registro sin cuenta no tiene cuenta persona que recibe la otra persona"
+ ],
+ [
+  "¿Puedo cancelar una transferencia o recuperar envases enviados por error?",
+  "No. Una vez confirmado el envío, la transferencia no se puede cancelar. Si te equivocaste, contactá a soporte para recibir orientación, sin garantía de reversión. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "cancelar transferencia recuperar enviados error equivocado equivocarme revertir devolver envio equivocado me equivoque envie por error mande a la persona equivocada persona equivocada me equivoque de persona al enviar"
+ ],
+ [
+  "¿Puedo vender mis Envases Virtuales?",
+  "La función confirmada es la transferencia gratuita entre usuarios. No existe un mercado de compraventa confirmado ni un mecanismo de retiro en efectivo.",
+  "vender venta compraventa mercado comprar envases virtuales de otros comerciar ganar plata vendiendo venderle vendo vender a otra persona venderle envases"
+ ],
+ [
+  "¿Puedo consultar los movimientos de mi cuenta?",
+  "Sí. La App permite consultar el historial de devoluciones, envases recibidos, transferencias realizadas y tiquetes generados, cuando tengás acceso habilitado.",
+  "movimientos historial cuenta consultar devoluciones transferencias tiquetes generados registro actividad ver mis movimientos"
+ ],
+ [
+  "¿Es obligatorio comprar o instalar una máquina para implementar Botellavirtual?",
+  "No. Botellavirtual puede implementarse mediante recepción manual, automatizada o híbrida. Las máquinas complementan la tecnología, pero no son un requisito. Un comercio puede iniciar la Retornabilidad Digital con su infraestructura y personal, previa habilitación.",
+  "obligatorio comprar instalar maquina equipo sin comprar sin equipo sin maquina necesario necesito necesaria requisito implementar plataforma manual automatizada hibrida pulperia infraestructura complemento receptora es necesario tener una maquina"
+ ],
+ [
+  "¿Botellavirtual funciona para pulperías y pequeños comercios?",
+  "Sí. La recepción manual permite incorporar la tecnología sin necesidad de automatizar la recepción física. El alcance se evalúa según los formatos retornables y la operación del establecimiento.",
+  "pulperia pulperias pequeno pequeños comercios tienda minisuper negocio chico manual sin equipo comercio pequeno funciona para pulperia minisuper super tienda pequena usarlo en mi"
+ ],
+ [
+  "¿Qué necesita mi negocio para implementar Botellavirtual?",
+  "Se coordina con nuestro equipo la habilitación del comercio, los formatos y productores participantes, el flujo de recepción y la forma en que los envases regresarán al productor, y se define una modalidad adecuada a su operación. Con recepción manual, basta conocer los envases (marca, tamaño y valor) y los puntos de recolección o comercios afiliados. Escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "necesita negocio implementar requisitos que necesito empezar habilitacion comercio formatos productores flujo recepcion modalidad que se necesita para implementar"
+ ],
+ [
+  "¿Qué diferencia hay entre recepción manual, automatizada e híbrida?",
+  "En la manual, el personal recibe y registra los envases. En la automatizada, las máquinas los reconocen y contabilizan y generan un tiquete. La híbrida combina ambas modalidades bajo la misma tecnología de Retornabilidad Digital. Así se puede implementar desde pequeños establecimientos hasta grandes cadenas de supermercados.",
+  "manual automatizada hibrida modalidades modalidad recepcion diferencia tipos que modalidades ofrecen admite adapta operacion como se recibe pequenos establecimientos cadenas"
+ ],
+ [
+  "¿Qué beneficios tiene para un supermercado?",
+  "Facilita la devolución y gestión de los envases, ofrece mayor flexibilidad al consumidor y aporta información para administrar la retornabilidad. Los resultados operativos y comerciales dependen de cada implementación.",
+  "beneficios supermercado supermercados cadena ventajas gana que gana me sirve punto de venta botellavirtual con botellavirtual gana"
+ ],
+ [
+  "¿Se puede integrar Botellavirtual con mi aplicación, sistema de cajas o ERP?",
+  "Sí, Botellavirtual contempla integración con aplicaciones y sistemas empresariales. La compatibilidad, el alcance de la integración, las interfaces y los tiempos se evalúan con el equipo técnico. Escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "integrar integracion api aplicacion app propia sistema cajas caja pos erp software conectar sistema empresarial tecnica interfaces integracion tecnologica"
+ ],
+ [
+  "¿Puedo implementar Botellavirtual en varias sucursales?",
+  "Sí, se puede evaluar un proyecto para varias sucursales. El alcance, los formatos, los procesos y la modalidad de recepción se definen con el equipo comercial.",
+  "varias sucursales sucursal cadena multiples locales tiendas proyecto muchas tiendas"
+ ],
+ [
+  "¿Botellavirtual ofrece inventarios, reportes y conciliaciones para empresas?",
+  "La tecnología está orientada a la gestión de envases físicos y virtuales y a la disponibilidad de información e indicadores de retornabilidad. El alcance de inventarios, reportes y conciliaciones se define para cada implementación.",
+  "inventarios reportes conciliacion conciliaciones indicadores informes datos empresas control liquidacion comercio comercios supermercado hay conciliaciones para el comercio"
+ ],
+ [
+  "¿Qué ofrece Botellavirtual a una cervecería o embotelladora?",
+  "Permite incorporar sus propios formatos de Envases Retornables a un ecosistema de gestión digital que conecta productores, comercios, distribuidores y consumidores. Los procesos de aceptación, distribución y liquidación se definen con cada productor.",
+  "cerveceria embotelladora productor productores bebidas fabricante formatos propios liquidacion marca cervecera soy productor me sirve soy productor de bebidas me sirve sirve botellavirtual cervecerias embotelladoras productores ofrecen"
+ ],
+ [
+  "¿Es posible incorporar nuevos tamaños o formatos de envases retornables?",
+  "Sí. Se evalúan las características del envase, los productores y comercios participantes, la modalidad de recepción y las condiciones de aceptación antes de habilitarlo.",
+  "nuevos tamanos formatos envases retornables incorporar agregar habilitar nuevo envase otro tamano nueva botella"
+ ],
+ [
+  "¿Qué ofrece Botellavirtual a los distribuidores de bebidas?",
+  "Herramientas para apoyar la gestión, el control y la coordinación de los Envases Retornables entre comercios y distribución. Los módulos, integraciones y procesos de conciliación disponibles se acuerdan según el proyecto.",
+  "distribuidor distribuidores distribucion logistica bebidas control coordinacion camiones soy distribuidor me sirve soy distribuidor me sirve sirve botellavirtual distribucion y logistica de bebidas herramientas"
+ ],
+ [
+  "¿Puedo rastrear individualmente cada envase en tiempo real? ¿Se puede ver dónde está cada botella?",
+  "No se ha confirmado trazabilidad individual en tiempo real de todos los envases. Consulte con el equipo técnico el alcance de la visibilidad y los reportes disponibles.",
+  "rastrear rastreo trazabilidad individual tiempo real cada envase seguimiento visibilidad trazar ver donde esta cada botella ubicacion de cada botella donde esta cada envase"
+ ],
+ [
+  "¿Cuánto cuesta implementar Botellavirtual para una empresa? ¿Cómo pido una cotización?",
+  "Las condiciones comerciales se definen según el alcance, el país, la cantidad de establecimientos, los formatos y las necesidades de integración. Solicite una propuesta; no hay una tarifa pública universal. Escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "cuanto cuesta implementar implementacion precio empresa tarifa costo propuesta presupuesto cotizar cotizacion comercial cuanto vale implementar"
+ ],
+ [
+  "¿Se puede implementar Botellavirtual fuera de Costa Rica?",
+  "Sí. Botellavirtual puede implementarse en cualquier país que tenga Envases Retornables. Es tecnología costarricense con visión internacional: está diseñada para adaptarse a diferentes mercados, formatos de Envases Retornables y necesidades comerciales, y ofrecemos implementación internacional. La viabilidad de cada mercado se evalúa según su red comercial, normativa, moneda, productores y condiciones operativas. Trabajamos con empresas interesadas en incorporar la Retornabilidad Digital a sus operaciones nacionales e internacionales.",
+  "internacional exterior fuera mercados paises pais otros otro implementar implementarse implementacion extranjero costarricense alcance cualquier latinoamerica centroamerica funciona fuera de costa rica otros paises"
+ ],
+ [
+  "¿Cómo solicito una demostración o propuesta comercial?",
+  "Escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477. Puede indicar su empresa, país, cantidad de establecimientos, tipos de Envases Retornables y si le interesa recepción manual, automatizada o integración tecnológica. También puede solicitar una demostración desde el sitio.",
+  "demostracion demo propuesta comercial solicitar cotizacion contratar sumo sumarme unirme quiero llevar negocio implementar adherirme productor distribuidor soy supermercado soy empresa como me sumo contacto comercial"
+ ],
+ [
+  "¿Cuántos envases puede recibir una máquina antes de requerir atención? ¿Cuántas botellas recibe?",
+  "Depende del equipo, los tamaños y la configuración. Como referencia de nuestra experiencia, algunos equipos pueden almacenar alrededor de 700 envases; un depósito especializado para vidrio ha almacenado aproximadamente 350 botellas de 330 ml. Son referencias de capacidad, no un catálogo de formatos aceptados ni una garantía para cualquier equipo.",
+  "cuantos envases botellas recibe puede recibir maquina capacidad antes de requerir atencion 700 350 330 almacenamiento deposito lleno cuantas botellas aguanta"
+ ],
+ [
+  "¿Cómo avisa la máquina cuando está llena o necesita atención?",
+  "Los equipos disponen de indicadores de estado para alertar al personal sobre depósitos llenos, limpieza, interrupciones y asistencia técnica. El monitoreo remoto puede complementar la supervisión según la configuración de cada implementación.",
+  "como avisa maquina llena necesita atencion indicadores estado alerta monitoreo remoto limpieza personal comercio sabe cuando atender notificacion"
+ ],
+ [
+  "¿Cuántos tiquetes imprime con un rollo de papel?",
+  "Como referencia, algunos equipos han permitido imprimir cerca de 4.700 tiquetes por rollo. La cantidad varía según la longitud y contenido del tiquete. Se utiliza impresión térmica que no requiere cartuchos de tinta.",
+  "cuantos tiquetes imprime rollo papel 4.700 4700 impresora termica tinta cartucho cuantos tickets rollo"
+ ],
+ [
+  "¿Cuánto espacio ocupa una máquina receptora?",
+  "Un equipo compacto utilizado en nuestra experiencia mide aproximadamente 1,83 m de alto, 0,80 m de ancho y 0,60 m de profundidad; ocupa 0,48 m² y pesa alrededor de 140 kg. Debe reservarse espacio adicional para acceso, atención, mantenimiento y circulación de personas.",
+  "espacio ocupa dimensiones tamano peso altura ancho profundidad metros kilos superficie cuanto mide maquina cuanto pesa cuanto espacio necesita instalacion grande pequena tan grande es la maquina"
+ ],
+ [
+  "¿Cuál es la velocidad de recepción? ¿Cuántos envases por minuto recibe?",
+  "Algunos equipos compactos de nuestra experiencia pueden recibir hasta 20 envases por minuto. El rendimiento efectivo depende del equipo, el formato, su configuración y la operación.",
+  "velocidad recepcion envases por minuto rapida rapido rendimiento 20 que tan rapido cuanto tarda recibe cuantos envases recibe por minuto maquina rapida tan rapida"
+ ],
+ [
+  "¿Cuánto consume de electricidad una máquina?",
+  "Algunos equipos compactos tienen una potencia de referencia entre 40 y 110 W. El consumo de energía en kWh depende del tiempo y de la actividad real del equipo. Los requisitos eléctricos y de conectividad se verifican en cada instalación.",
+  "consumo electricidad electrico potencia watts vatios kwh energia 40 110 W cuanta luz gasta consume corriente conectividad"
+ ],
+ [
+  "¿Cuánto tiempo puede durar una máquina receptora?",
+  "La vida útil depende de su calidad, uso, mantenimiento y disponibilidad de repuestos. Como referencia, con un mantenimiento efectivo se menciona una vida útil de 20 a 30 años; no es una vida útil garantizada y debe confirmarse para el equipo propuesto.",
+  "vida util duracion cuanto dura cuanto tiempo años 20 30 durabilidad maquina cuantos anos dura"
+ ],
+ [
+  "¿Requieren mantenimiento las máquinas?",
+  "Sí. Requieren mantenimiento preventivo y correctivo cuando corresponda, además de limpieza y revisión de recepción, almacenamiento, impresora y componentes. La frecuencia se determina según el equipo y volumen de uso. También es necesario capacitar al personal que las atiende.",
+  "mantenimiento preventivo correctivo limpieza revision componentes impresora frecuencia requieren necesitan mantenimiento capacitar personal requiere que mantenimiento requiere una maquina"
+ ],
+ [
+  "¿Tienen repuestos y asistencia técnica?",
+  "Las condiciones de suministro de repuestos y asistencia técnica se definen según los equipos y servicios contratados. La disponibilidad específica debe confirmarse al cotizar.",
+  "repuestos asistencia tecnica soporte tecnico garantia suministro piezas servicio tecnico maquinas conseguir consiguen repuestos para las maquinas"
+ ],
+ [
+  "¿Se pueden comprar o alquilar las máquinas receptoras?",
+  "Sí. Botellavirtual ofrece venta y alquiler de máquinas receptoras como alternativas complementarias a su tecnología de Retornabilidad Digital, para supermercados, comercios, productores y distribuidores de bebidas. Con el alquiler se incorpora la recepción automatizada sin una inversión inicial equivalente a la compra; con la compra, el establecimiento adquiere sus propios equipos. Solicite una propuesta según la operación de su empresa. Escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "comprar alquilar venta alquiler venden alquilan maquinas receptoras rentar adquirir propuesta modalidad inversion departamento comercial"
+ ],
+ [
+  "¿El mantenimiento viene incluido en el alquiler?",
+  "Depende de las condiciones del servicio contratado. El alcance del mantenimiento, la atención y el soporte técnico debe quedar establecido en la propuesta comercial. No hay una tarifa pública de alquiler: el valor y el alcance se definen en una propuesta individual según su operación. Escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "mantenimiento incluido alquiler incluye mantenimiento soporte contrato condiciones servicio contratado cuanto vale el alquiler cuanto cuesta alquilar precio alquiler tarifa alquiler"
+ ],
+ [
+  "¿Si compro una máquina debo pagar el mantenimiento por separado?",
+  "Las condiciones de garantía, mantenimiento, repuestos y asistencia se definen según el equipo adquirido y los servicios contratados. Consulte la propuesta comercial antes de adquirirlo.",
+  "comprar maquina mantenimiento por separado garantia repuestos asistencia compra pagar mantenimiento precio de compra cuanto cuesta comprar una maquina"
+ ],
+ [
+  "¿Qué marcas o modelos de máquinas ofrecen?",
+  "Trabajamos con tecnologías de recepción automatizada que se evalúan según las características de la operación. Nuestro equipo comercial puede asesorarle sobre la solución adecuada. No divulgamos marcas ni modelos de equipos. Escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "marcas modelos maquinas que marca fabricante venden ofrecen proveedor cual marca modelo marca de la maquina quien fabrica"
+ ],
+ [
+  "¿Qué beneficio ambiental tiene la Retornabilidad Digital?",
+  "Facilita que los envases físicos regresen a su ciclo de reutilización, en lugar de permanecer acumulados en casa. La reutilización puede reducir la necesidad de fabricar nuevos envases y contribuir a la economía circular.",
+  "beneficio ambiental retornabilidad digital economia circular reutilizacion fabricar nuevos envases ambiente ecologico planeta sostenibilidad ayuda ambiente cuida ambiente botellavirtual como ayuda al ambiente beneficios planeta"
+ ],
+ [
+  "¿Cómo mide Botellavirtual mi impacto ambiental?",
+  "La App presenta estimaciones de ahorro de agua, energía y materia prima, y reducción de CO₂ asociadas a las devoluciones. Se muestran como impacto ambiental estimado: son estimaciones que la App calcula a partir de los envases que devolvés, no son mediciones directas del impacto de cada envase. Los números que muestra el sitio (por ejemplo 478.80 l de agua, 30.52 kg de materia prima, 26.18 kWh de energía y 128 envases) son datos de ejemplo de una cuenta de prueba.",
+  "impacto ambiental medir mido mide medicion metodologia calcula agua energia materia prima co2 carbono huella ahorro planeta ecologico cuidar estimado estimaciones como mide mi impacto"
+ ],
+ [
+  "¿Los indicadores que aparecen en la página web son resultados reales de mi cuenta?",
+  "No. Los indicadores ilustrados en el sitio son datos de ejemplo de una cuenta de prueba. Las estimaciones específicas dependen de los movimientos de cada usuario y de la metodología aplicada.",
+  "indicadores pagina web resultados reales mi cuenta ejemplo cuenta de prueba cifras 478.80 30.52 26.18 128 impacto numeros son reales son de verdad"
+ ],
+ [
+  "¿Cuántas veces se puede reutilizar un envase retornable?",
+  "Depende del material, diseño, cuidado, condiciones de uso y controles del productor. No hay un número universal de ciclos que pueda garantizarse para todos los envases. Como referencia, en determinados sistemas industriales las botellas de vidrio retornable pueden completar aproximadamente entre 20 y 30 ciclos y algunos envases PET retornables entre 10 y 25 veces; son cifras orientativas, sin garantía.",
+  "cuantas veces reutilizar reutilizarse envase botella retornable ciclos vida util vidrio pet maxima cantidad reutilizaciones decenas duran cuantos usos"
+ ],
+ [
+  "¿Qué hago si el inventario no coincide con los envases que entregué? ¿Me faltan envases en mi cuenta?",
+  "Revisá los formatos y cantidades, conservá el tiquete si existe y solicitá revisión al personal o a soporte con la fecha, comercio y descripción del incidente. Bottle no puede acreditar envases por sí mismo. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "inventario no coincide faltan envases diferencia cantidad entregue reclamo no aparecen envases no se acreditaron me faltan botellas error en mi inventario"
+ ],
+ [
+  "¿Qué hago si no puedo escanear mi tiquete físico?",
+  "Seguí las indicaciones de la App y pedí ayuda de inmediato al personal del comercio. El tiquete físico se utiliza en el momento de su impresión; no esperés hasta una futura visita.",
+  "no puedo escanear tiquete fisico escaner no lee error escaneo qr codigo no escanea no me deja escanear ticket"
+ ],
+ [
+  "¿Qué hago si no puedo entrar a mi cuenta o cambié de teléfono? ¿Cómo recupero mi cuenta?",
+  "Contactá a soporte para conocer el procedimiento de recuperación. Evitá crear cuentas duplicadas como solución automática. La recuperación de inventario debe ser revisada por el equipo. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "no puedo entrar cuenta cambie telefono cambio de celular recuperar cuenta acceso perdi telefono nuevo numero duplicada iniciar sesion no puedo ingresar"
+ ],
+ [
+  "¿Qué hago si no aceptan mi tiquete en caja?",
+  "Verificá si el comercio y el formato están habilitados en la red. Pedí al personal que revise el tiquete y, de ser necesario, contactá a soporte.",
+  "no aceptan tiquete caja rechazan tiquete digital cajero comercio no lo aceptan no me reciben el tiquete en caja"
+ ],
+ [
+  "¿Cómo elimino mi cuenta o solicito conocer mis datos?",
+  "Contactá a Botellavirtual por sus canales oficiales para que el equipo atienda la solicitud. Las condiciones específicas y su efecto sobre el inventario deben confirmarse. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "eliminar cuenta borrar cuenta darme de baja conocer mis datos datos personales privacidad solicitar acceso supresion cerrar cuenta saber datos tienen de mi quiero saber que datos"
+ ],
+ [
+  "¿Puedo compartir mi contraseña, código de verificación o tiquete con Bottle?",
+  "No compartás contraseñas, códigos de acceso, documentos de identidad completos, imágenes de tiquetes con códigos utilizables ni datos bancarios en el chat. Para revisar una operación personal, utilizá el canal oficial de soporte.",
+  "contrasena clave claves codigo verificacion compartir tiquete bottle datos bancarios documento identidad enviar foto password pin"
+ ],
+ [
+  "¿Bottle puede verificar mi saldo, acreditar envases, cancelar envíos o hacer una compra?",
+  "Bottle es el asistente informativo del sitio web. No tiene acceso confirmado a tu cuenta ni puede ejecutar esas operaciones. Utilizá la App o contactá a soporte. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "saldo verificar acreditar acreditame cancelar envios comprar hacer una compra ejecutar operaciones cuenta acceso bottle puede darme saldo claves consultar mi cuenta podes darme podes hacer compra por mi"
+ ],
+ [
+  "¿Puedo utilizar Botellavirtual sin internet? ¿Funciona sin conexión?",
+  "No se ha confirmado el funcionamiento sin conexión. Consultá las condiciones del servicio con el comercio o soporte.",
+  "sin internet offline sin conexion sin senal sin datos funciona sin red wifi sirve funciona sirve offline"
+ ],
+ [
+  "¿Qué pasa si un comercio o productor deja de participar?",
+  "Las reglas de continuidad, sustitución o compensación no están confirmadas. Consultá al equipo para revisar tu caso; no se garantiza canje por efectivo ni equivalencias automáticas. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "comercio productor deja de participar dejan salen cierra desaparece continuidad cierra el comercio se va el productor que pasa si cierran"
+ ],
+ [
+  "¿Cómo contacto con Botellavirtual?",
+  "Escribí a contacto@botellavirtual.com o por WhatsApp al +506 8393-7477. El sitio oficial es www.botellavirtual.com. Nuestra ubicación: Escazú, San José, San Rafael, Costa Rica.",
+  "contacto contactar telefono whatsapp correo email numero escribir hablar comunicarme llamar ubicacion donde estan ubicados direccion oficina sede escazu sitio oficial pagina web"
+ ],
+ [
+  "¿Cuál es el horario de atención?",
+  "La información previamente confirmada indica oficina de lunes a viernes, de 8:00 a. m. a 5:00 p. m., y servicio al cliente de 8:00 a. m. a 8:00 p. m. Los días de atención al cliente y feriados deben confirmarse. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "horario horarios atencion oficina servicio al cliente abierto abren cierran hora horas lunes viernes feriados sabado domingo a que hora"
+ ],
+ [
+  "¿Puedo obtener código fuente, documentación interna o información sobre contratos?",
+  "No. El código, la arquitectura y los desarrollos de Botellavirtual están protegidos por propiedad intelectual. Para documentación técnica, acuerdos de confidencialidad y propuestas, comuníquese con nuestro equipo comercial: contacto@botellavirtual.com. Bottle no comparte información privada, credenciales, código, configuraciones ni acuerdos internos.",
+  "codigo fuente arquitectura algoritmo copiar clonar replicar tecnologia secreto documentacion interna contratos acuerdos confidencialidad nda configuraciones credenciales darme dar el codigo de botellavirtual botellavirtual"
+ ],
+ [
+  "¿Quién o qué es Bottle?",
+  "Soy Bottle, el asistente IA de Botellavirtual. Respondo con la información que muestra este sitio web y puedo equivocarme.",
+  "quien bottle asistente ia agente eres sos robot bot inteligente nombre hola"
  ],
  [
   "¿Cómo y dónde devuelvo mis envases?",
@@ -40,39 +505,14 @@
   "tengo que usar maquina obligatorio necesito sin maquina"
  ],
  [
-  "¿Qué hago con el tiquete de la máquina?",
-  "Cuando devolvés tus envases en una máquina receptora recibís un tiquete físico. Lo escaneás con la App para incorporar los envases a tu inventario de Envases Virtuales.",
-  "tiquete ticket escanear escaneo recibo maquina inventario imprime"
- ],
- [
   "¿Cuándo se acreditan mis envases?",
-  "Si los devolvés directamente en el comercio, se acreditan en tu cuenta Botellavirtual (el sitio indica que se acreditan automáticamente al devolver). Si usás una máquina receptora, se incorporan a tu inventario cuando escaneás el tiquete con la App.",
+  "Si los devolvés directamente en el comercio, se acreditan en tu cuenta Botellavirtual (el sitio indica que se acreditan automáticamente al devolver). Si usás una máquina receptora, se incorporan a tu inventario cuando escaneás el tiquete con la App. Verificá siempre en tu inventario que los envases hayan quedado acreditados.",
   "cuando acreditan acreditados cuanto tarda tiempo inmediato instante automaticamente listos"
- ],
- [
-  "¿Dónde puedo usar mis Envases Virtuales?",
-  "En los comercios de la red Botellavirtual (comercios adheridos a la red). El sitio no detalla una lista de comercios.",
-  "donde usar uso utilizo utilizar usarlos gasto comercios red adheridos supermercados lugares canjear donde uso"
- ],
- [
-  "¿Puedo enviar envases a otra persona?",
-  "Sí. Podés transferir tus envases virtuales a seres queridos u otras personas, de forma digital y sin moverte de casa. Cada transferencia queda registrada de forma segura y transparente. Si el envío no se completa satisfactoriamente, podés contactarnos para ayudarte con la gestión: escribinos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
-  "enviar mandar transferir regalar otra persona hermano familiar seres queridos amigo compartir no llegan llega llegó falla fallo error problema transferencia incompleta no se completa gestion ayuda"
- ],
- [
-  "¿Mis Envases Virtuales vencen?",
-  "No. Podés mantenerlos en tu cuenta sin fecha de vencimiento.",
-  "vencen vencimiento caducan expiran fecha tiempo limite"
  ],
  [
   "¿Qué es la App de Botellavirtual y qué puedo hacer en ella?",
   "En la App administrás tus Envases Virtuales desde el celular. Tiene menú principal, inventario, tiquete, historial e impacto. Podés usar tus envases en la red de comercios, enviarlos a otras personas y consultar tus devoluciones, usos y envíos.",
   "app aplicacion que ofrece pantallas menu inventario historial funciones celular movil hacer puedo que puedo hacer en la app"
- ],
- [
-  "¿Dónde descargo la App?",
-  "No tengo esa información confirmada: el sitio no indica dónde ni cuándo descargar la App. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
-  "descargar descargo instalar play store app store link bajar disponible iphone android ios apps tienda celular"
  ],
  [
   "¿Qué beneficios tiene para el consumidor?",
@@ -100,11 +540,6 @@
   "datos asistente bottle privacidad conversacion mensajes ia proveedor sensibles tarjeta contrasena"
  ],
  [
-  "¿Cómo mido mi impacto ambiental?",
-  "La App estima el ahorro de agua, energía y materia prima, y la reducción de CO₂ que lográs con cada devolución de envases retornables. Se presenta como impacto ambiental estimado: son estimaciones que la App calcula a partir de los envases que devolvés, no mediciones directas. Los números que muestra el sitio (por ejemplo 478.80 l de agua, 30.52 kg de materia prima, 26.18 kWh de energía y 128 envases) son datos de ejemplo de una cuenta de prueba.",
-  "impacto ambiental medir agua energia materia prima co2 carbono huella ahorro planeta ecologico cuidar"
- ],
- [
   "¿Qué son las máquinas receptoras?",
   "Son máquinas que automatizan la recepción, identificación y contabilización de envases retornables en un establecimiento. Reciben los envases, los identifican y contabilizan de forma automática y entregan un tiquete con el resultado de la devolución.",
   "maquinas receptoras que son maquina automatizada recepcion identificacion contabilizacion"
@@ -115,39 +550,14 @@
   "operan funcionan maquina pasos cuatro reconoce cuenta tiquete segundos escanear app"
  ],
  [
-  "¿Qué envases acepta una máquina receptora?",
-  "Según el sitio, las máquinas reciben botellas de cerveza de vidrio de 1 litro y de 350 ml, y envases plásticos retornables de refresco gaseoso de 2.5 L (de productores participantes). El bidón de agua de 18.9 L no lo gestionan las máquinas: se gestiona en la App y se devuelve directamente en los comercios habilitados. Para otros formatos: Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
-  "que envases acepta botellas latas vidrio plastico garrafon tamano tipos marcas recibe maquina acepta latas"
- ],
- [
   "¿Qué ofrece Botellavirtual a los comercios?",
   "Digitalizar la experiencia de los envases retornables y ofrecer una forma más inteligente, cómoda y sostenible de retornar envases. Botellavirtual convierte los envases retornables que reciben tus clientes en envases virtuales, conectando consumidores y supermercados: más libertad para elegir y más oportunidades para tu negocio.",
   "comercios supermercado negocio ofrece beneficios para comercios tienda pulperia"
  ],
  [
-  "Soy empresa, ¿cómo me sumo?",
-  "Si es un comercio, productor de bebidas o distribuidor, puede solicitar una demostración desde el sitio o escribirnos por WhatsApp (+506 8393 7477) o a contacto@botellavirtual.com, y le contamos cómo integrar Botellavirtual a su empresa.",
-  "empresa comercio sumo sumarme unirme contratar demostracion demo quiero llevar negocio implementar solicitar adherirme productor distribuidor soy supermercado supermercados tienda pulperia cadena"
- ],
- [
   "¿Cómo se conectan consumidor, plataforma y comercio?",
   "Es una conexión de tres partes: el consumidor, Botellavirtual (la plataforma) y el comercio. El consumidor devuelve sus envases retornables en el comercio y Botellavirtual los convierte en envases virtuales.",
   "conexion consumidor plataforma comercio tres partes relacion"
- ],
- [
-  "¿Tienen API o integración con mi aplicación?",
-  "Sí. Botellavirtual puede integrarse con las aplicaciones y plataformas tecnológicas de su empresa, incorporando funcionalidades de Retornabilidad Digital dentro de su propio ecosistema (API e integración). Para conversarlo, escriba a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
-  "api integracion integrar aplicacion sistema software app propia erp pos productores tecnica su app nuestra tecnologia"
- ],
- [
-  "¿La recepción es manual o automatizada?",
-  "Botellavirtual se adapta al modelo de operación de cada empresa, con una misma tecnología: recepción manual (atención directa en sus establecimientos), recepción automatizada (máquinas receptoras de Envases Retornables) o recepción híbrida (combinación de ambas).",
-  "manual automatizada hibrida modelo operacion adapta recepcion"
- ],
- [
-  "¿Desde cuándo existe la empresa y cuándo se lanzó Botellavirtual?",
-  "Desde 2012 desarrollamos sistemas de recepción de envases en Costa Rica (14 años de experiencia y más de 53 implementaciones, según el sitio). Botellavirtual, nuestra tecnología propia de Retornabilidad Digital, se lanzó en 2019 como resultado de esa experiencia.",
-  "desde cuando 2012 2019 anos experiencia empresa fundada creada lanzamiento historia trayectoria implementaciones 53 antiguedad lanzo"
  ],
  [
   "¿Sos el gurú o experto en Retornabilidad Digital?",
@@ -165,19 +575,9 @@
   "creador creadores inventor inventaron crearon creo creó autor retornabilidad digital tecnologia tecnología sos vos ustedes"
  ],
  [
-  "¿Quién creó Botellavirtual?",
-  "Botellavirtual fue creada por Paulo Ortiz Mora, creador y titular de la tecnología Botellavirtual, desarrollada en Costa Rica.",
-  "quien creo creador creo dueno titular fundador paulo ortiz mora autor inventor"
- ],
- [
   "¿Dónde están ubicados?",
   "Escazú, San José, San Rafael, Costa Rica.",
   "donde ubicados ubicacion direccion oficina sede escazu san jose san rafael"
- ],
- [
-  "¿Cómo los contacto?",
-  "WhatsApp: +506 8393 7477. Correo: contacto@botellavirtual.com. Ubicación: Escazú, San José, San Rafael, Costa Rica.",
-  "contacto contactar telefono whatsapp correo email numero escribir hablar comunicarme llamar"
  ],
  [
   "¿Tienen redes sociales?",
@@ -190,11 +590,6 @@
   "quienes pueden usar para quien consumidores productores comercios publico"
  ],
  [
-  "¿Cuánto cuesta o cuánto vale un envase?",
-  "No tengo esa información confirmada: el sitio no publica precios ni valores. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
-  "cuanto cuesta precio costo vale valor tarifa pagar pagan pago paga botella botellas cobran comision deposito dinero cuanto cuesta"
- ],
- [
   "¿Dónde se desarrolló Botellavirtual?",
   "Botellavirtual es tecnología propia de Retornabilidad Digital, hecha y desarrollada en Costa Rica.",
   "hecho hecha desarrollo desarrollada nacional origen tica costarricense"
@@ -205,29 +600,9 @@
   "propiedad intelectual derechos de autor copyright legal licencia reproducir copiar prohibido secretos ingenieria inversa marca registrada reservados"
  ],
  [
-  "¿Me pueden dar el código o la arquitectura de Botellavirtual?",
-  "No. El código, la arquitectura y los desarrollos de Botellavirtual están protegidos por propiedad intelectual y la información que se comparte no implica cesión de derechos ni licencia. Para autorizaciones o licenciamiento: contacto@botellavirtual.com.",
-  "codigo fuente arquitectura algoritmo copiar clonar replicar tecnologia secreto"
- ],
- [
   "¿Qué trayectoria tiene Botellavirtual?",
-  "Desde 2012 desarrollamos e implementamos sistemas automatizados de recepción de envases en Costa Rica, con más de 53 implementaciones, 14 años de experiencia y reconocimiento a la innovación (Cámara de Industrias de Costa Rica, 2012). Los conocimientos y la experiencia adquiridos durante esos años nos permitieron desarrollar y lanzar, en 2019, Botellavirtual, nuestra propia tecnología de Retornabilidad Digital.",
+  "Desde 2012 desarrollamos e implementamos sistemas automatizados de recepción de envases en Costa Rica, con más de 53 implementaciones, 14 años de experiencia y reconocimiento a la innovación (Cámara de Industrias de Costa Rica, 2012). Los conocimientos y la experiencia adquiridos durante esos años nos permitieron desarrollar y lanzar, en 2019, Botellavirtual, nuestra propia tecnología de Retornabilidad Digital. Las más de 53 implementaciones son históricas; esa cifra no corresponde a comercios activos de la plataforma actual.",
   "trayectoria experiencia años implementaciones 53 2012 2019 historia reconocimiento camara industrias nació origen empresa"
- ],
- [
-  "¿Qué modalidades de recepción ofrecen?",
-  "Tres modalidades, con una misma tecnología: recepción manual (incorporar la Retornabilidad Digital mediante la atención directa en sus establecimientos), recepción automatizada (integrar máquinas receptoras de Envases Retornables a su operación comercial) y recepción híbrida (combinar ambas modalidades).",
-  "modalidades modalidad recepcion manual automatizada hibrida adapta operacion negocio"
- ],
- [
-  "¿Qué envases se pueden devolver?",
-  "Según el sitio: botella de cerveza de vidrio de 1 litro, botella de cerveza de vidrio de 350 ml, envase plástico retornable de refresco gaseoso de 2.5 L (de productores participantes) y bidón plástico de agua de 18.9 L. Las máquinas receptoras reciben los tres primeros; el bidón de 18.9 L no lo gestionan las máquinas: se gestiona en la App y se devuelve directamente en los comercios habilitados.",
-  "envases compatibles aceptan acepta reciben recibe botella botellas cerveza vidrio litro 350 refresco gaseoso plastico bidon agua 18.9 tipos cuales que puedo usar utilizar devolver sirven valen funcionan formatos lista permitidos admiten"
- ],
- [
-  "¿Venden o alquilan las máquinas?",
-  "Sí: ofrecemos venta de máquinas (adquisición de equipos para su operación) y alquiler de máquinas (una modalidad flexible de implementación), para supermercados, comercios, productores y distribuidores de bebidas. Puede pedir una propuesta comercial desde el sitio o escribiendo a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
-  "venta alquiler alquilar alquilan alquilo maquinas comprar rentar adquirir propuesta comercial equipos precio supermercados"
  ],
  [
   "¿A qué empresas está dirigida Botellavirtual?",
@@ -245,24 +620,9 @@
   "implementacion implementar implementando cuanto tarda dura duracion tiempo plazo plazos demora dias requisitos necesito necesita que se necesita empezar muestreo envases marca tamano valor puntos de recoleccion comercios afiliados recepcion manual automatizada hibrida maquina en sitio"
  ],
  [
-  "¿Funciona fuera de Costa Rica? ¿Se puede implementar en otros países?",
-  "Sí. Botellavirtual puede implementarse en cualquier país que tenga Envases Retornables. Es tecnología costarricense con visión internacional: está diseñada para adaptarse a diferentes mercados, formatos de Envases Retornables y necesidades comerciales. Trabajamos con empresas interesadas en incorporar la Retornabilidad Digital a sus operaciones nacionales e internacionales.",
-  "internacional exterior fuera mercados paises pais otros otro implementar implementarse implementacion extranjero costarricense alcance cualquier latinoamerica centroamerica disponible expandir"
- ],
- [
   "¿Qué ofrece Botellavirtual a las empresas en general?",
   "Transformamos la gestión de los Envases Retornables: Botellavirtual conecta comercios, productores, distribuidores y consumidores dentro de un mismo ecosistema, digitaliza la gestión de los envases y se adapta a las necesidades de cada operación comercial. Puede solicitar una demostración desde el sitio.",
   "soluciones empresariales ecosistema gestion envases retornables empresa transformamos conecta adapta demostracion ofrece empresas"
- ],
- [
-  "Soy productor de bebidas, ¿me sirve Botellavirtual?",
-  "Sí: el sitio incluye a cervecerías, embotelladoras y productores de bebidas, con la incorporación de sus propios formatos de Envases Retornables al ecosistema digital. Para conversar su caso, escriba a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
-  "productor productores bebidas cerveceria embotelladora formatos propios envases ecosistema fabricante marca cervecera"
- ],
- [
-  "Soy distribuidor, ¿me sirve Botellavirtual?",
-  "Sí: el sitio incluye a empresas de distribución y logística de bebidas, con herramientas digitales para la gestión, control y trazabilidad de envases. Para conversar su caso, escriba a contacto@botellavirtual.com o al WhatsApp +506 8393 7477.",
-  "distribuidor distribuidores distribucion logistica trazabilidad control bebidas camiones"
  ],
  [
   "¿Hay un video de cómo funciona?",
@@ -366,7 +726,7 @@
  ],
  [
   "¿Necesito una aplicación para utilizar Botellavirtual?",
-  "Sí. La aplicación de Botellavirtual permite administrar los Envases Virtuales, consultar el historial de movimientos y acceder a todas las funcionalidades disponibles. (Blog «¿Qué es la Retornabilidad Digital?» y Blog «¿Qué son los Envases Virtuales?»)",
+  "Sí. La aplicación de Botellavirtual permite administrar los Envases Virtuales, consultar el historial de movimientos y acceder a todas las funcionalidades disponibles. La disponibilidad pública de la App todavía no está confirmada: consultá las condiciones de acceso con nuestro equipo. (Blog «¿Qué es la Retornabilidad Digital?» y Blog «¿Qué son los Envases Virtuales?»)",
   "necesito aplicacion app obligatoria celular movil usar botellavirtual requiere hace falta necesito app"
  ],
  [
@@ -400,19 +760,9 @@
   "por que importantes importancia envases retornables beneficios ambientales economicos operativos reducen residuos materias primas emisiones co2 economia circular importancia retornables"
  ],
  [
-  "¿Cuántas veces puede reutilizarse un envase retornable?",
-  "Depende del tipo de envase y del fabricante. Muchos envases de vidrio pueden reutilizarse decenas de veces antes de reciclarse. (Blog «Los envases retornables: mucho más que una botella»)",
-  "cuantas veces reutilizarse reutilizar envase retornable vida util decenas vidrio duran cuantos usos cuantas veces"
- ],
- [
   "¿Un envase retornable también puede reciclarse?",
   "Sí. Cuando termina su vida útil, normalmente se recicla para fabricar nuevos productos. (Blog «Los envases retornables: mucho más que una botella»)",
   "envase retornable tambien reciclarse reciclar reciclaje fin vida util nuevos productos reciclarse"
- ],
- [
-  "¿Qué diferencia hay entre reciclar y reutilizar?",
-  "Reciclar transforma el material para fabricar uno nuevo. Reutilizar aprovecha el mismo envase varias veces antes de reciclarlo. Por eso la reutilización suele generar un menor impacto ambiental. (Blog «Los envases retornables: mucho más que una botella»)",
-  "diferencia reciclar reutilizar reciclaje reutilizacion mejor impacto ambiental material reciclar reutilizar"
  ],
  [
   "¿Cuáles son los desafíos del sistema tradicional de envases retornables?",
@@ -636,7 +986,7 @@
  ],
  [
   "¿Cuántas implementaciones ha realizado Botellavirtual?",
-  "Más de 53 implementaciones de sistemas de recepción de envases, con proyectos tecnológicos para las cadenas de supermercados más importantes y prestigiosas de Costa Rica. Esa experiencia les permitió conocer los desafíos operativos, tecnológicos, comerciales y logísticos de la gestión de Envases Retornables; su criterio es que la tecnología debe adaptarse a las necesidades del comercio y no al contrario. (B18)",
+  "Más de 53 implementaciones de sistemas de recepción de envases, con proyectos tecnológicos para las cadenas de supermercados más importantes y prestigiosas de Costa Rica. Esa experiencia les permitió conocer los desafíos operativos, tecnológicos, comerciales y logísticos de la gestión de Envases Retornables; su criterio es que la tecnología debe adaptarse a las necesidades del comercio y no al contrario. Son implementaciones históricas de tecnologías de recepción; esa cifra no corresponde a comercios activos de la plataforma actual. (B18)",
   "cuantas implementaciones 53 supermercados cadenas experiencia tecnologia adaptarse comercio"
  ],
  [
@@ -665,46 +1015,6 @@
   "guia comercios maquinas receptoras envases retornables preguntas frecuentes capacidad espacio mantenimiento venta alquiler blog 19 blog maquinas"
  ],
  [
-  "¿Es necesario tener una máquina receptora para implementar Botellavirtual?",
-  "No. Botellavirtual permite tres modalidades de recepción de Envases Retornables: manual (con el personal del establecimiento), automatizada (con máquinas receptoras) e híbrida (combinando ambas). Así la Retornabilidad Digital se puede incorporar tanto en pequeños comercios como en grandes cadenas de supermercados, sin importar su infraestructura y volumen de recepción. Las máquinas son herramientas de automatización que complementan la tecnología de Botellavirtual. (Blog 19)",
-  "necesaria maquina receptora implementar botellavirtual manual automatizada hibrida pequeños comercios blog maquinas"
- ],
- [
-  "¿Cuántos envases puede recibir una máquina receptora?",
-  "Depende del equipo, de las dimensiones de los envases y de la configuración de los depósitos internos. Como referencia, algunos equipos con los que Botellavirtual ha trabajado tienen una capacidad aproximada de 700 envases en ciertas configuraciones, y los depósitos para recepción amortiguada de envases de vidrio pueden almacenar unas 350 botellas de 330 ml. Los envases más grandes ocupan más espacio. El equipo se elige según el volumen de devolución de cada establecimiento. (Blog 19)",
-  "capacidad cuantos envases maquina receptora 700 350 botellas 330 ml almacenamiento blog maquinas"
- ],
- [
-  "¿Qué tipos de envases reciben las máquinas receptoras de Botellavirtual?",
-  "Pueden configurarse para reconocer varios formatos de Envases Retornables de los productores participantes: botellas retornables de cerveza de 350 ml y de un litro, y botellas plásticas retornables de gaseosas de 2,5 litros de distintas marcas participantes. Los bidones o garrafones de agua de 18,9 litros se gestionan con la recepción manual. A diferencia de los sistemas de reciclaje, se conserva la integridad física del envase para que regrese al productor y siga su ciclo de reutilización. (Blog 19)",
-  "tipos envases maquina receptora cerveza 350 litro gaseosa 2,5 bidon garrafon 18,9 reciclaje integridad blog maquinas"
- ],
- [
-  "¿Cuántos tiquetes imprime una máquina receptora y cómo se ve el tiquete?",
-  "Las máquinas usan impresoras térmicas, sin cartuchos de tinta. Como referencia, algunos equipos pueden imprimir unos 4.700 tiquetes por rollo de papel, cantidad que varía según la longitud y el contenido de cada tiquete. El cambio de papel es parte de las tareas habituales de atención. (Blog 19)",
-  "tiquetes rollo papel impresora termica 4.700 cuantos imprime maquina receptora blog maquinas"
- ],
- [
-  "¿Cuánto espacio, peso y electricidad necesita una máquina receptora?",
-  "Como referencia, un equipo compacto de las implementaciones de Botellavirtual mide 1,83 m de alto, 80 cm de ancho y 60 cm de profundidad (0,48 m² de superficie), pesa unos 140 kg y recibe hasta 20 envases por minuto. Su potencia eléctrica va de 40 W (mínima) a 110 W (máxima) y el consumo real depende del tiempo de funcionamiento y del volumen de operaciones. Los requisitos eléctricos y de conectividad se definen en la evaluación técnica de cada instalación, y hay que dejar espacio para el acceso de consumidores y para atención y mantenimiento. (Blog 19)",
-  "espacio dimensiones peso altura ancho profundidad consumo electrico potencia 40 W 110 W velocidad 20 envases por minuto maquina receptora blog maquinas"
- ],
- [
-  "¿Cómo sabe el comercio cuándo debe atender la máquina receptora?",
-  "Las máquinas tienen indicadores de estado que, según el equipo y su configuración, pueden avisar de depósitos llenos, necesidad de limpieza, situaciones que requieren asistencia técnica o interrupciones del servicio. El monitoreo remoto también puede complementar la supervisión. (Blog 19)",
-  "atencion indicadores estado deposito lleno limpieza asistencia tecnica monitoreo remoto maquina receptora comercio blog maquinas"
- ],
- [
-  "¿Las máquinas receptoras necesitan mantenimiento y cuánto duran?",
-  "Sí: necesitan mantenimiento preventivo y, cuando corresponda, correctivo (limpieza, revisión de componentes, verificación de los sistemas de recepción y almacenamiento y de la impresora, y sustitución de piezas), además de capacitar al personal. Con un mantenimiento efectivo, la vida útil es de 20 a 30 años, y depende de la calidad del equipo, el volumen de envases, las condiciones de instalación, la frecuencia del mantenimiento, la disponibilidad de repuestos y el uso adecuado. (Blog 19)",
-  "mantenimiento vida util cuanto dura 20 30 años maquina receptora preventivo correctivo repuestos capacitar personal blog maquinas"
- ],
- [
-  "¿Se pueden comprar o alquilar las máquinas receptoras de Botellavirtual?",
-  "Sí, Botellavirtual ofrece venta y alquiler. En el alquiler se incorpora la recepción automatizada sin una inversión inicial equivalente a comprar el equipo, y el mantenimiento y soporte técnico se definen en las condiciones de contratación. En la compra el establecimiento adquiere sus equipos y la garantía, el mantenimiento, la asistencia técnica y los repuestos se definen según los equipos y servicios contratados. El departamento comercial ayuda a elegir la alternativa más conveniente: se puede escribir desde la página de Contacto. (Blog 19)",
-  "comprar alquilar venta alquiler maquinas receptoras modalidad inversion garantia soporte departamento comercial contacto blog maquinas"
- ],
- [
   "¿Cómo funcionan las máquinas receptoras de Envases Retornables?",
   "Incorporan sistemas que reconocen los envases introducidos por el consumidor; según el modelo pueden usar lectores de códigos de barras, sensores ópticos y mecanismos de reconocimiento de las características físicas. Una vez identificado y aceptado el envase, la máquina registra su recepción y lo almacena en un compartimento interno para su posterior gestión; al final puede generar un comprobante físico con el detalle y su valor. En los Envases Retornables es fundamental preservar su integridad física, porque deben regresar al ciclo de distribución para ser reutilizados. (B17)",
   "como funcionan maquinas receptoras envases retornables lectores codigos barras sensores comprobante tiquete blog maquinas"
@@ -716,8 +1026,8 @@
  ],
  [
   "¿Qué tipos de envases puede recibir una máquina receptora?",
-  "Según su configuración y propósito: botellas retornables de vidrio, botellas retornables de plástico, envases de diferentes capacidades y presentaciones, y envases reciclables cuando el equipo está diseñado para ese propósito. No todas las máquinas cumplen la misma función: unas están destinadas al reciclaje de materiales y otras específicamente a la recepción de Envases Retornables. (B17)",
-  "tipos envases recibe maquina receptora vidrio plastico reciclables capacidades"
+  "Según su configuración y propósito: botellas retornables de vidrio, botellas retornables de plástico, envases de diferentes capacidades y presentaciones, y envases reciclables cuando el equipo está diseñado para ese propósito. No todas las máquinas cumplen la misma función: unas están destinadas al reciclaje de materiales y otras específicamente a la recepción de Envases Retornables. En Botellavirtual, las máquinas receptoras se configuran para los formatos de Envases Retornables de productores participantes (cerveza de vidrio de 350 ml y 1 litro y gaseosa plástica retornable de 2,5 litros); las latas y los envases desechables no están incluidos en el catálogo confirmado. (B17)",
+  "tipos envases recibe maquina receptora vidrio plastico reciclables capacidades latas desechables catalogo botellavirtual"
  ],
  [
   "¿Es lo mismo recibir envases para reciclar que para reutilizar?",
@@ -731,23 +1041,13 @@
  ],
  [
   "¿Qué experiencia tiene Botellavirtual con máquinas receptoras?",
-  "Desde 2012 Botellavirtual desarrolla e implementa soluciones de recepción automatizada de envases en Costa Rica y Centroamérica, con más de 53 implementaciones y proyectos con las cadenas de supermercados más importantes de Costa Rica. En 2012 su Sistema de Depósito Inteligente (SIDI) recibió un reconocimiento a la innovación de la Cámara de Industrias de Costa Rica. Tiene conocimientos en implementación, configuración, integración, operación, mantenimiento y soporte. (B17)",
+  "Desde 2012 Botellavirtual desarrolla e implementa soluciones de recepción automatizada de envases en Costa Rica y Centroamérica, con más de 53 implementaciones y proyectos con las cadenas de supermercados más importantes de Costa Rica. En 2012 su Sistema de Depósito Inteligente (SIDI) recibió un reconocimiento a la innovación de la Cámara de Industrias de Costa Rica. Tiene conocimientos en implementación, configuración, integración, operación, mantenimiento y soporte. Las más de 53 implementaciones son históricas de tecnologías de recepción; esa cifra no corresponde a comercios activos de la plataforma actual. (B17)",
   "experiencia botellavirtual maquinas receptoras 2012 53 implementaciones sidi camara industrias reconocimiento"
  ],
  [
   "¿Cómo se pasó de las máquinas receptoras a la Retornabilidad Digital?",
   "La experiencia desde 2012 permitió desarrollar y lanzar, en 2019, Botellavirtual, tecnología propia que conecta el mundo físico con el digital. Con Botellavirtual el consumidor puede registrar desde la aplicación móvil el tiquete físico generado por una máquina receptora, o entregar sus envases al personal del establecimiento, y administrar sus Envases Virtuales desde el celular. (B17)",
   "maquinas receptoras retornabilidad digital 2019 lanzamiento tiquete fisico aplicacion movil envases virtuales celular"
- ],
- [
-  "¿Qué modalidades de recepción admite Botellavirtual?",
-  "Tres: recepción manual (atención directa del personal del comercio), recepción automatizada (con máquinas receptoras de envases que ofrece como parte de su servicio, integradas con su plataforma) y recepción híbrida (combinación de ambas en un mismo establecimiento o cadena). Esto permite implementar la Retornabilidad Digital desde pequeños establecimientos hasta grandes cadenas de supermercados. (B17)",
-  "modalidades recepcion manual automatizada hibrida maquinas pequenos establecimientos cadenas supermercados"
- ],
- [
-  "¿Cuántas veces se puede reutilizar una botella retornable?",
-  "Depende de varios factores: el material, la resistencia, las condiciones de manipulación y los controles de calidad de cada productor. En determinados sistemas industriales, las botellas de vidrio retornable pueden completar aproximadamente entre 20 y 30 ciclos, y algunos envases PET retornables entre 10 y 25 veces, pero son cifras orientativas, sin garantía de duración ni cantidad universal. (B16)",
-  "cuantas veces reutilizar botella retornable ciclos vida util vidrio pet maxima cantidad reutilizaciones blog"
  ],
  [
   "¿Cuántas veces puede reutilizarse una botella de vidrio retornable?",
