@@ -1829,8 +1829,8 @@
   var ICON = 'assets/c463c7d87ae772631f2966cfd5c6056b.png';
   var QUICK = ["¿Qué es Botellavirtual?", "¿Cómo funciona?", "¿Puedo enviar envases a otra persona?", "¿Cómo mido mi impacto?", "Soy empresa, ¿cómo me sumo?"];
   var WA = "No tengo esa información confirmada. Podés consultar al equipo de Botellavirtual en contacto@botellavirtual.com o WhatsApp +506 8393-7477.";
-  var COMFB = "Con gusto lo orientamos. Para darle una respuesta útil necesito conocer un poco su operación: ¿representa a un productor, un comercio o un distribuidor, y qué busca lograr: vender más, recuperar más envases, diferenciar su marca o mejorar la operación? También puede escribirnos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477 para coordinar una conversación o una demostración.";
-  var COMCLOSE = "Si desea avanzar, ¿representa a un productor, un comercio o un distribuidor? Puede coordinar una conversación o una demostración en contacto@botellavirtual.com o por WhatsApp +506 8393-7477.";
+  var COMFB = "Con gusto lo orientamos. Para darle una respuesta útil necesito conocer un poco su operación: ¿representa a un productor, un comercio o un distribuidor, y qué busca lograr: vender más, recuperar más envases, diferenciar su marca o mejorar la operación? Y si le parece, coordinemos una reunión con nuestro equipo para una demostración y presentación de Botellavirtual: escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.";
+  var COMCLOSE = "¿Le gustaría coordinar una reunión con nuestro equipo para una demostración y presentación de Botellavirtual? Escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.";
   var COMRE = /(empresa|marca|ventas|vender|inversion|invertir|retorno|roi\b|\bceo\b|gerente|gerencia|director|directorio|junta|piloto|propuesta|demostracion|cotiz|productor|distribuidor|supermercado|cadena|cerveceri|embotell|presupuesto|competenc|mercado|negocio|rentabil|contrato|alianza|reunion|cliente|\bcaro\b|costoso|precio|tarifa|competidor|prueba|evidencia|junta|jefe|aprobar|aprueben|implementar)/;
 
 /*RANK-START*/
