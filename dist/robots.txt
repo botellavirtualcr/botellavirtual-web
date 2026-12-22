@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://botellavirtual.com/sitemap.xml
