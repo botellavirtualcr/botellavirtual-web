@@ -241,7 +241,7 @@
  ],
  [
   "¿Cuánto dura la implementación de Botellavirtual y qué se necesita?",
-  "La implementación es muy sencilla. En una recepción manual solo necesitamos conocer los envases que se van a incluir en el sistema (marca, tamaño y valor) y los puntos de recolección o comercios afiliados, y con eso queda todo listo. Si lo que se busca es una recepción automatizada, además se necesita hacer un muestreo de cada envase que se desea recibir por medio de las máquinas receptoras; una vez listo el muestreo, todo queda listo. En una recepción híbrida también se necesita el muestreo de envases. Este proceso puede durar de 3 a 5 días y es necesario tener una máquina en sitio.",
+  "La implementación es muy sencilla. En una recepción manual solo necesitamos conocer los envases que se van a incluir en el sistema (marca, tamaño y valor) y los puntos de recolección o comercios afiliados, y con eso queda todo listo. Si lo que se busca es una recepción automatizada, además se necesita hacer un muestreo de cada envase que se desea recibir por medio de las máquinas receptoras; una vez listo el muestreo, todo queda listo. En una recepción híbrida también se necesita el muestreo de envases. Todo el proceso de implementación, ya sea el muestreo o la implementación manual, puede durar de 3 a 5 días. Para la recepción automatizada o híbrida es necesario tener una máquina en sitio.",
   "implementacion implementar implementando cuanto tarda dura duracion tiempo plazo plazos demora dias requisitos necesito necesita que se necesita empezar muestreo envases marca tamano valor puntos de recoleccion comercios afiliados recepcion manual automatizada hibrida maquina en sitio"
  ],
  [
