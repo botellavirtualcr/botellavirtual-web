@@ -2014,7 +2014,9 @@ function tidy(a) { a = String(a || '').trim(); if (!a || /([.?!»”")\u2026]|\d
       log.querySelectorAll('.bv-chips').forEach(function (c) { c.remove(); });
       bubble('u', t); hist.push({ role: 'user', content: t });
       var b = bubble('b', ''), info = lookup(t), started = Date.now();
+      var fin = false;
       function finish(a, caption, rel) {
+        if (fin) return; fin = true;
                 fill(b, a); b.classList.remove('bv-wait'); b.removeAttribute('role'); b.removeAttribute('aria-label');
         /* Una sola vez por conversación: invitación a pedir la demostración por WhatsApp con el mensaje ya escrito. */
         if (DEMO_RE.test(a) && (!log.querySelector('.bv-demo') || /demostr|reuni|propuesta|agendar|cotiz/i.test(norm(t)))) { var dm = el('a', 'bv-demo', 'Agendar demostración por WhatsApp'); dm.href = DEMO_URL; dm.target = '_blank'; dm.rel = 'noopener'; dm.style.display = 'table'; b.appendChild(dm); }
@@ -2030,10 +2032,46 @@ function tidy(a) { a = String(a || '').trim(); if (!a || /([.?!»”")\u2026]|\d
       if (!API) { setTimeout(localDone, info.kind === 'chat' ? 700 : 1300); return; }
       var ctl = new AbortController(); var timer = setTimeout(function () { ctl.abort(); }, 40000);
       function wait(fn) { var left = Math.max(0, 1200 - (Date.now() - started)); setTimeout(fn, left); }
-      fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: histOut(hist.slice(-9)) }), signal: ctl.signal })
-        .then(function (r) { if (!r.ok) throw new Error('http'); return r.json(); })
-        .then(function (d) { if (!d || !d.reply) throw new Error('empty'); wait(function () { finish(tidy(d.reply), 'Consultado en el sitio web de Botellavirtual', info.related); }); })
-        .catch(function () { wait(localDone); })
+      var acc = '', raf = 0, CAP = 'Consultado en el sitio web de Botellavirtual';
+      /* Streaming: el texto se pinta a medida que llega; al terminar se arma la respuesta final (enlaces, botón de demostración). */
+      function paint() { raf = 0; if (!acc) return; fill(b, acc); b.classList.remove('bv-wait'); b.removeAttribute('role'); b.removeAttribute('aria-label'); log.scrollTop = log.scrollHeight; }
+      function onDelta(x) { if (!acc) clearTimeout(timer); acc += x; if (!raf) raf = requestAnimationFrame(paint); }
+      function closeStream() { if (raf) { cancelAnimationFrame(raf); raf = 0; } }
+      function readStream(r) {
+        var rd = r.body.getReader(), dec = new TextDecoder(), buf = '', ended = false;
+        function onEvent(ev) {
+          if (ev.t) onDelta(ev.t);
+          else if (ev.reset) { acc = ''; }
+          else if (ev.done) { ended = true; closeStream(); finish(tidy(acc), CAP, info.related); }
+          else if (ev.error) { throw new Error('stream'); }
+        }
+        function pump() {
+          return rd.read().then(function (x) {
+            if (x.value) buf += dec.decode(x.value, { stream: !x.done });
+            var i;
+            while ((i = buf.indexOf('\n\n')) >= 0) {
+              var chunk = buf.slice(0, i); buf = buf.slice(i + 2);
+              var line = chunk.split('\n').filter(function (l) { return l.indexOf('data:') === 0; })[0];
+              if (!line) continue;
+              var ev; try { ev = JSON.parse(line.slice(5)); } catch (e) { continue; }
+              onEvent(ev);
+            }
+            if (x.done) { if (!ended) throw new Error('cut'); return; }
+            return pump();
+          });
+        }
+        return pump();
+      }
+      fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ stream: true, messages: histOut(hist.slice(-9)) }), signal: ctl.signal })
+        .then(function (r) {
+          if (!r.ok) throw new Error('http');
+          var ct = r.headers.get('content-type') || '';
+          if (ct.indexOf('text/event-stream') < 0 || !r.body || !window.TextDecoder) {
+            return r.json().then(function (d) { if (!d || !d.reply) throw new Error('empty'); wait(function () { finish(tidy(d.reply), CAP, info.related); }); });
+          }
+          return readStream(r);
+        })
+        .catch(function () { closeStream(); if (acc && !fin) finish(tidy(acc), CAP, info.related); else if (!fin) wait(localDone); })
         .then(function () { clearTimeout(timer); });
     }
     function open() {
