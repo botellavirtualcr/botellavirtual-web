@@ -51,8 +51,8 @@
  ],
  [
   "¿Dónde puedo usar Botellavirtual actualmente?",
-  "Por ahora no tenemos una lista pública de comercios donde puedas usar Botellavirtual, ni un punto de acceso abierto al público confirmado. Lo que existe es un prototipo funcional implementado internamente de forma privada: lo utiliza una empresa privada para uso interno, por lo que no está abierto al público. Si querés saber cuándo y dónde estará disponible para el público, consultá a nuestro equipo. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
-  "donde usar hoy actualmente ahora comercios activos funciona sucursales lugares establecimiento supermercados disponible cerca en donde puedo devolver lista de comercios prototipo empresa privada uso interno uso la uso hoy dondevo comercios activos"
+  "Por ahora no tenemos una lista pública de comercios donde puedas usar Botellavirtual, ni un punto de acceso abierto al público confirmado. Lo que existe es un sistema funcional implementado internamente de forma privada: lo utiliza una empresa privada para uso interno, por lo que no está abierto al público. Si querés saber cuándo y dónde estará disponible para el público, consultá a nuestro equipo. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "donde usar hoy actualmente ahora comercios activos funciona sucursales lugares establecimiento supermercados disponible cerca en donde puedo devolver lista de comercios sistema funcional empresa privada uso interno uso la uso hoy dondevo comercios activos"
  ],
  [
   "¿Dónde descargo la App? ¿Está en Google Play o App Store?",
