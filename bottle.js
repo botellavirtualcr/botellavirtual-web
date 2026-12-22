@@ -1163,6 +1163,7 @@ bvBuild(KB);
     '.bv-st{display:flex;align-items:flex-start;gap:8px;animation:bvin .2s ease-out both}.bv-st i{width:14px;height:18px;flex:none;display:inline-flex;align-items:center;justify-content:center;font-style:normal}' +
     '.bv-st.cur i::before{content:"";width:10px;height:10px;border-radius:50%;border:2px solid rgba(76,184,12,.3);border-top-color:#4CB80C;animation:bvspin .8s linear infinite}' +
     '.bv-st.done{color:#7E947B}.bv-st.done i::before{content:"\\2713";color:#4CB80C;font-size:12px;font-weight:700}' +
+    '.bv-b a{color:#4CB80C;font-weight:600;text-decoration:underline;text-underline-offset:2px}' +
     '.bv-src{margin-top:9px;padding-top:8px;border-top:1px solid rgba(255,255,255,.09);font-size:12px;line-height:1.4;color:#8FA38C}' +
     '.bv-rel{padding-top:2px;font-size:12px;color:#8FA38C}' +
     '.bv-chips{display:flex;flex-wrap:wrap;gap:8px;padding-top:4px}' +
@@ -1176,6 +1177,22 @@ bvBuild(KB);
     '@media (prefers-reduced-motion:reduce){.bv-glow,.bv-spin,.bv-pulse,.bv-hint,.bv-panel,.bv-st,.bv-st.cur i::before{animation:none}.bv-b.bv-wait::before{animation:none;opacity:.5}.bv-d{animation:none;opacity:.85}.bv-b.bv-wait::before{animation:none}.bv-d{animation:none;opacity:.8}}';
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+  /* Texto con enlaces: el WhatsApp de Botellavirtual y los correos se vuelven enlaces; se arma con nodos de texto, nunca con HTML. */
+  var LINK_RE = /((?:WhatsApp\s*(?:al\s*)?)?\+?506[\s-]?8393[\s-]?7477)|([A-Za-z0-9._-]+@[A-Za-z0-9.-]+\.[a-z]{2,})/gi;
+  function fill(node, text) {
+    node.textContent = '';
+    var str = String(text || ''), last = 0, m;
+    LINK_RE.lastIndex = 0;
+    while ((m = LINK_RE.exec(str))) {
+      if (m.index > last) node.appendChild(document.createTextNode(str.slice(last, m.index)));
+      var a = document.createElement('a'); a.target = '_blank'; a.rel = 'noopener';
+      if (m[1]) { a.href = 'https://wa.me/50683937477'; a.textContent = 'WhatsApp'; }
+      else { a.href = 'mailto:' + m[2]; a.textContent = m[2]; }
+      node.appendChild(a);
+      last = m.index + m[0].length;
+    }
+    if (last < str.length) node.appendChild(document.createTextNode(str.slice(last)));
+  }
   function orb(extra, withPulse) {
     var o = el('span', 'bv-orb' + (extra ? ' ' + extra : ''));
     o.appendChild(el('span', 'bv-glow'));
@@ -1201,7 +1218,7 @@ bvBuild(KB);
       root.appendChild(b);
     }
     function bubble(role, text) {
-      var r = el('div', 'bv-row' + (role === 'u' ? ' u' : '')); var b = el('div', 'bv-b', text || ''); r.appendChild(b); log.appendChild(r); log.scrollTop = log.scrollHeight; return b;
+      var r = el('div', 'bv-row' + (role === 'u' ? ' u' : '')); var b = el('div', 'bv-b'); fill(b, text || ''); r.appendChild(b); log.appendChild(r); log.scrollTop = log.scrollHeight; return b;
     }
     function typing(b) {
       b.textContent = ''; b.classList.add('bv-wait'); b.setAttribute('role', 'status'); b.setAttribute('aria-label', 'Bottle está pensando');
@@ -1215,7 +1232,7 @@ bvBuild(KB);
       bubble('u', t); hist.push({ role: 'user', content: t });
       var b = bubble('b', ''), info = lookup(t), started = Date.now();
       function finish(a, caption, rel) {
-                b.textContent = a; b.classList.remove('bv-wait'); b.removeAttribute('role'); b.removeAttribute('aria-label');
+                fill(b, a); b.classList.remove('bv-wait'); b.removeAttribute('role'); b.removeAttribute('aria-label');
         if (caption) b.appendChild(el('div', 'bv-src', caption));
         hist.push({ role: 'assistant', content: a });
         log.scrollTop = log.scrollHeight; busy = false; go.disabled = false; input.focus();
