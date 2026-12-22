@@ -52,7 +52,7 @@
  [
   "¿Dónde puedo usar Botellavirtual actualmente?",
   "Por ahora no tenemos una lista pública de comercios donde puedas usar Botellavirtual, ni un punto de acceso abierto al público confirmado. Lo que existe es un sistema funcional implementado internamente de forma privada: lo utiliza una empresa privada para uso interno, por lo que no está abierto al público. Si querés saber cuándo y dónde estará disponible para el público, consultá a nuestro equipo. Podés escribir a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
-  "donde usar hoy actualmente ahora comercios activos funciona sucursales lugares establecimiento supermercados disponible cerca en donde puedo devolver lista de comercios sistema funcional empresa privada uso interno uso la uso hoy dondevo comercios activos"
+  "donde usar hoy actualmente ahora comercios activos funciona sucursales lugares establecimiento supermercados disponible cerca en donde puedo devolver lista de comercios sistema funcional empresa privada uso interno uso la uso hoy dondevo comercios activos donde la uso hoy donde lo uso hoy donde puedo usarla hoy cuales son los comercios activos cuales comercios participan hoy"
  ],
  [
   "¿Dónde descargo la App? ¿Está en Google Play o App Store?",
@@ -331,18 +331,18 @@
  ],
  [
   "¿Cuánto cuesta implementar Botellavirtual para una empresa? ¿Cómo pido una cotización?",
-  "Las condiciones comerciales se definen según el alcance, el país, la cantidad de establecimientos, los formatos y las necesidades de integración. Solicite una propuesta; no hay una tarifa pública universal. Escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
-  "cuanto cuesta implementar implementacion precio empresa tarifa costo propuesta presupuesto cotizar cotizacion comercial cuanto vale implementar"
+  "Las condiciones comerciales se definen según el alcance, el país, la cantidad de establecimientos, los formatos y las necesidades de integración. Solicite una propuesta; no hay una tarifa pública universal. Escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477. ¿En qué país opera su empresa y qué tipo de Envases Retornables gestiona?",
+  "cuanto cuesta implementar implementacion precio empresa tarifa costo propuesta presupuesto cotizar cotizacion comercial cuanto vale implementar cuanto cuesta contratar botellavirtual precio de contratar costo de contratacion necesito una cotizacion cotizacion de la implementacion"
  ],
  [
   "¿Se puede implementar Botellavirtual fuera de Costa Rica?",
-  "Sí. Botellavirtual puede implementarse en cualquier país que tenga Envases Retornables. Es tecnología costarricense con visión internacional: está diseñada para adaptarse a diferentes mercados, formatos de Envases Retornables y necesidades comerciales, y ofrecemos implementación internacional. La viabilidad de cada mercado se evalúa según su red comercial, normativa, moneda, productores y condiciones operativas. Trabajamos con empresas interesadas en incorporar la Retornabilidad Digital a sus operaciones nacionales e internacionales.",
-  "internacional exterior fuera mercados paises pais otros otro implementar implementarse implementacion extranjero costarricense alcance cualquier latinoamerica centroamerica funciona fuera de costa rica otros paises"
+  "Sí. Botellavirtual puede implementarse en cualquier país que tenga Envases Retornables. Es tecnología costarricense con visión internacional: está diseñada para adaptarse a diferentes mercados, formatos de Envases Retornables y necesidades comerciales, y ofrecemos implementación internacional. La viabilidad de cada mercado se evalúa según su red comercial, normativa, moneda, productores y condiciones operativas. Trabajamos con empresas interesadas en incorporar la Retornabilidad Digital a sus operaciones nacionales e internacionales. ¿En qué mercado desea implementarla?",
+  "internacional exterior fuera mercados paises pais otros otro implementar implementarse implementacion extranjero costarricense alcance cualquier latinoamerica centroamerica funciona fuera de costa rica otros paises adaptar la solucion a mi pais adaptarla a mi pais podemos adaptar"
  ],
  [
   "¿Cómo solicito una demostración o propuesta comercial?",
-  "Escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477. Puede indicar su empresa, país, cantidad de establecimientos, tipos de Envases Retornables y si le interesa recepción manual, automatizada o integración tecnológica. También puede solicitar una demostración desde el sitio.",
-  "demostracion demo propuesta comercial solicitar cotizacion contratar sumo sumarme unirme quiero llevar negocio implementar adherirme productor distribuidor soy supermercado soy empresa como me sumo contacto comercial"
+  "Escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477. Puede indicar su empresa, país, cantidad de establecimientos, tipos de Envases Retornables y si le interesa recepción manual, automatizada o integración tecnológica. También puede solicitar una demostración desde el sitio. ¿Representa a un productor, un comercio o un distribuidor?",
+  "demostracion demo propuesta comercial solicitar cotizacion contratar sumo sumarme unirme quiero llevar negocio implementar adherirme productor distribuidor soy supermercado soy empresa como me sumo contacto comercial que hago para recibir una propuesta recibir una demostracion"
  ],
  [
   "¿Cuántos envases puede recibir una máquina antes de requerir atención? ¿Cuántas botellas recibe?",
@@ -490,6 +490,371 @@
   "codigo fuente arquitectura algoritmo copiar clonar replicar tecnologia secreto documentacion interna contratos acuerdos confidencialidad nda configuraciones credenciales darme dar el codigo de botellavirtual botellavirtual"
  ],
  [
+  "¿Puedo posicionar mi marca con Botellavirtual? ¿Me sirve para fortalecer mi marca de cerveza?",
+  "Sí. Al incorporar Retornabilidad Digital, su marca puede diferenciarse por ofrecer una experiencia de devolución más cómoda y moderna. La reutilización pasa de ser una obligación operativa a ser parte de la propuesta de valor de la marca. Podemos explorar cómo comunicar esa ventaja a sus consumidores en los comercios participantes.",
+  "posicionar marca diferenciar marca cerveceria cervecera fortalecer marca bebida experiencia devolucion moderna propuesta de valor"
+ ],
+ [
+  "¿Puedo aumentar las ventas de mi marca con Botellavirtual? ¿Esto me puede ayudar a vender más?",
+  "Botellavirtual puede ayudar a crear condiciones favorables para aumentar las ventas de productos en Envases Retornables: reduce fricciones asociadas a guardar, transportar y utilizar los envases, y facilita futuras compras en la red habilitada. El crecimiento real depende de la adopción, distribución, precio y ejecución comercial. Recomendamos medir ventas y recompra en un piloto frente a una línea base.",
+  "aumentar ventas vender mas incrementar ventas marca retornables recompra linea base piloto crecimiento"
+ ],
+ [
+  "¿Me puedo posicionar como marca innovadora si contrato Botellavirtual?",
+  "Sí. Incorporar una tecnología de Retornabilidad Digital puede fortalecer su posicionamiento como marca que innova en la experiencia de consumo y la economía circular. Su empresa puede comunicar una solución práctica para gestionar Envases Retornables, en lugar de limitarse a comunicar un compromiso ambiental. El resultado en percepción de marca se puede medir con consumidores.",
+  "marca innovadora innovacion posicionamiento economia circular contratar percepcion de marca"
+ ],
+ [
+  "¿Qué diferencia aporta a mi marca frente a otras bebidas?",
+  "Una experiencia de retornabilidad más flexible puede convertirse en un atributo diferenciador del producto. El consumidor puede administrar Envases Virtuales sin depender de guardar los envases físicos en casa, cuando la red esté habilitada. La ventaja dependerá de la cobertura y de cómo la marca comunique el servicio.",
+  "diferencia frente a otras bebidas ventaja competitiva atributo diferenciador competencia marca"
+ ],
+ [
+  "¿Botellavirtual es una agencia de publicidad?",
+  "No. Somos una tecnología de Retornabilidad Digital. El valor para marketing surge de mejorar la experiencia de consumo, dar visibilidad a la reutilización y ofrecer una propuesta comercial distinta. Podemos trabajar con su equipo de marca para definir cómo comunicar el proyecto, sujeto al alcance acordado.",
+  "agencia de publicidad marketing comunicacion marca equipo de marca"
+ ],
+ [
+  "¿Mi marca puede aparecer en el ecosistema digital?",
+  "La plataforma permite incorporar formatos de Envases Retornables de productores participantes. Podemos evaluar la identificación de sus productos y las oportunidades de visibilidad de marca dentro de la experiencia acordada. Los espacios, identidad visual y funcionalidades específicas se definen en la propuesta.",
+  "marca aparecer ecosistema digital visibilidad de marca identidad visual formatos productores participantes"
+ ],
+ [
+  "¿Puede fortalecer la imagen de responsabilidad ambiental de la empresa?",
+  "Puede contribuir cuando se acompaña de acciones reales de reutilización y resultados verificables. La tecnología facilita la participación en el circuito retornable; recomendamos comunicar indicadores medidos y evitar afirmaciones ambientales que no estén sustentadas.",
+  "imagen responsabilidad ambiental sostenibilidad empresa reputacion indicadores medidos"
+ ],
+ [
+  "¿Puedo lanzar una campaña de innovación o retornabilidad junto con Botellavirtual?",
+  "Podemos explorar una campaña de lanzamiento o educación para consumidores, vinculada a los formatos y establecimientos que se habiliten. La campaña debe comunicar beneficios reales y condiciones de disponibilidad; las piezas, inversión y responsabilidades se acuerdan con su equipo de marca.",
+  "campana innovacion retornabilidad lanzamiento educacion consumidores campana conjunta"
+ ],
+ [
+  "¿Puede ayudarme a conectar con consumidores jóvenes o digitales?",
+  "La administración digital de envases puede resultar atractiva para consumidores que valoran comodidad y experiencias móviles. No obstante, conviene validar el interés por segmento y respetar las condiciones de edad aplicables a bebidas alcohólicas. La audiencia y los medios se definen junto con su equipo.",
+  "consumidores jovenes digitales millennials movil bebidas alcoholicas edad"
+ ],
+ [
+  "¿Cómo podría aumentar la recompra de mis productos retornables?",
+  "Al facilitar el uso futuro de Envases Virtuales en la red participante, Botellavirtual puede reducir una barrera para volver a comprar productos retornables. Podemos evaluar la frecuencia de compra y la recompra de los formatos habilitados, sin prometer un incremento específico.",
+  "recompra productos retornables volver a comprar frecuencia de compra"
+ ],
+ [
+  "¿Puede atraer consumidores que actualmente compran productos de un solo uso?",
+  "Es una oportunidad a evaluar. La comodidad de no tener que almacenar los envases puede hacer más atractivo el formato retornable para personas que hoy encuentran inconveniente su devolución. El piloto debe medir si aumenta la participación de retornables dentro de las ventas de la categoría.",
+  "atraer consumidores productos de un solo uso desechables descartables descartables presentaciones desechables"
+ ],
+ [
+  "¿Cómo ayuda a fidelizar a mis clientes?",
+  "Una experiencia de devolución y utilización más sencilla puede generar una razón adicional para volver a elegir el formato retornable. No es un programa de puntos ni garantiza lealtad exclusiva a una marca; la fidelización debe evaluarse mediante recompra y satisfacción.",
+  "fidelizar clientes lealtad fidelizacion programa de puntos recompra satisfaccion"
+ ],
+ [
+  "¿Me permite recuperar clientes que dejaron de comprar retornables?",
+  "Puede ofrecerles una nueva razón para reconsiderarlos: una forma de gestionar sus envases desde el celular, en establecimientos habilitados. Conviene identificar las causas de abandono y medir la respuesta antes y después de la implementación.",
+  "recuperar clientes dejaron de comprar abandono retornables reconsiderar"
+ ],
+ [
+  "¿Podemos diseñar promociones para impulsar el retorno o la compra?",
+  "Podemos evaluar iniciativas comerciales asociadas al retorno y al uso de formatos participantes. Los beneficios promocionales, reglas, financiación, aceptación y cumplimiento deben aprobarse antes del lanzamiento; no asumimos que existan cupones o campañas automatizadas disponibles.",
+  "promociones cupones campanas impulsar retorno compra incentivos descuentos"
+ ],
+ [
+  "¿Puede mejorar mi participación de mercado?",
+  "Puede apoyar una estrategia de diferenciación y fortalecer la competitividad de sus presentaciones retornables. La participación de mercado depende también de disponibilidad, precios, competencia y distribución; la mediríamos como resultado comercial, no como promesa de la tecnología.",
+  "participacion de mercado cuota de mercado competitividad presentaciones retornables"
+ ],
+ [
+  "¿Puede ayudar a lanzar una nueva presentación retornable?",
+  "Sí, podemos evaluar la incorporación de una nueva presentación a un proyecto de Retornabilidad Digital. Se revisan el formato, su circuito de retorno, comercios y experiencia del consumidor, para definir una implementación viable.",
+  "nueva presentacion retornable lanzar nuevo formato nuevo envase incorporar formato"
+ ],
+ [
+  "¿Cómo sé si la solución genera ventas adicionales y no solo traslada ventas existentes?",
+  "El piloto puede comparar unidades vendidas por presentación y participación de retornables antes y después, frente a establecimientos comparables cuando sea posible. También conviene considerar canibalización, promociones, estacionalidad y disponibilidad. Así diferenciamos crecimiento incremental de cambios de mezcla.",
+  "ventas adicionales incrementales canibalizacion sustitucion ventas nuevas o trasladadas estacionalidad"
+ ],
+ [
+  "¿Puedo usar Botellavirtual para conocer mejor a mis consumidores?",
+  "La gestión digital puede aportar indicadores sobre comportamiento agregado de uso y retornabilidad, según el alcance acordado y las reglas de privacidad. No ofrecemos acceso libre a información personal ni prometemos segmentación individual. Podemos definir qué indicadores ayudarían a su estrategia comercial.",
+  "conocer consumidores comportamiento datos agregados segmentacion privacidad indicadores"
+ ],
+ [
+  "¿Puedo recuperar más envases retornables de mi marca?",
+  "Botellavirtual busca facilitar la devolución y reutilización de envases, por lo que puede contribuir a mejorar la recuperación en una red habilitada. El efecto debe medirse con envases retornados utilizables por cada 100 vendidos y un período comparable.",
+  "recuperar mas envases retornables tasa de recuperacion devueltos por cada 100 vendidos"
+ ],
+ [
+  "¿Podría reducir la pérdida de envases?",
+  "Una experiencia de retorno más accesible puede contribuir a reducir envases que no regresan al circuito, y la gestión digital puede ayudar a identificar oportunidades de mejora. No se garantiza una disminución determinada; recomendamos medir pérdidas y devoluciones con los datos del productor.",
+  "reducir perdida de envases envases que no regresan mermas perdidas"
+ ],
+ [
+  "¿Puede reducir el gasto en compra de envases nuevos?",
+  "Si se recuperan más envases aptos para reutilización y estos sustituyen compras de reposición, puede existir un ahorro. Debe calcularse con el costo real del envase, tasas de rechazo, ciclos de uso y necesidades de abastecimiento. El valor del depósito no debe confundirse con el costo de reposición.",
+  "gasto compra envases nuevos ahorro reposicion costo de reposicion rechazo ciclos de uso deposito"
+ ],
+ [
+  "¿Cómo puedo calcular el retorno de inversión?",
+  "Podemos construir un caso de negocio con su equipo: valor de envases recuperados adicionales, margen de ventas incrementales y costos operativos evitados, menos los costos adicionales del proyecto. Se necesitan datos de referencia y un piloto; Bottle no debe inventar porcentajes de retorno.",
+  "retorno de inversion roi calcular caso de negocio rentabilidad inversion ahorro"
+ ],
+ [
+  "¿Cómo reduciría mis costos de operación?",
+  "La gestión digital puede ayudar a ordenar el proceso y, en una modalidad automatizada, reducir ciertas tareas manuales. El ahorro se valida con tiempo de atención, capacidad de recepción, incidencias, logística y costos reales, incluyendo implantación y mantenimiento.",
+  "reducir costos de operacion ahorro operativo tiempo de atencion mantenimiento implantacion"
+ ],
+ [
+  "¿Qué métricas recomendarían presentar al directorio?",
+  "Tasa de recuperación de envases aptos, ventas y participación de retornables, costo por devolución, recompra, satisfacción y evolución de costos del circuito. Seleccionamos pocos indicadores con valores iniciales y comparación posterior; no todos estarán necesariamente disponibles en el sistema por defecto.",
+  "metricas indicadores directorio junta kpi presentar tasa de recuperacion costo por devolucion"
+ ],
+ [
+  "¿Qué pasa si no alcanzo los resultados esperados?",
+  "Conviene pactar criterios de éxito antes del piloto y revisar resultados, adopción y ejecución. Si no se alcanzan, se puede evaluar qué ajustar antes de ampliar. Cualquier condición de continuidad, inversión o terminación se acuerda contractualmente.",
+  "no alcanzo resultados esperados criterios de exito piloto fracaso ajustar terminar contrato"
+ ],
+ [
+  "¿Tienen un esquema de precio por envase recuperado o una tarifa mensual?",
+  "Podemos evaluar el modelo comercial más adecuado para su operación. No hay una tarifa o porcentaje público que Bottle pueda cotizar; la modalidad económica y las condiciones se confirman en una propuesta comercial.",
+  "esquema de precio por envase recuperado tarifa mensual modelo comercial porcentaje cuanto cobran licencia"
+ ],
+ [
+  "¿Puedo comenzar sin hacer una inversión grande en máquinas?",
+  "Sí. Botellavirtual admite recepción manual mediante el personal del comercio; no exige máquinas para todos los establecimientos. Podemos evaluar un piloto de alcance limitado, su infraestructura y los costos correspondientes antes de invertir en automatización.",
+  "sin inversion grande en maquinas comenzar sin maquinas piloto recepcion manual costos arrancar barato"
+ ],
+ [
+  "¿Por qué debería un supermercado contratar Botellavirtual?",
+  "Puede mejorar la experiencia de las personas que compran y devuelven bebidas retornables, ordenar la gestión de envases y ofrecer una alternativa a la recepción tradicional. Para una cadena comercial, conviene evaluar flujo de atención, ventas de la categoría y satisfacción en establecimientos piloto.",
+  "supermercado contratar por que debe un supermercado cadena comercial experiencia de devolucion"
+ ],
+ [
+  "¿Me ayudaría a diferenciar mi supermercado y generar visitas?",
+  "La retornabilidad puede convertirse en un servicio de valor para el comprador. Una experiencia más cómoda puede incentivar la preferencia y visitas, pero la recurrencia debe medirse y no se garantiza. Podemos identificar establecimientos y categorías adecuados para evaluar el efecto.",
+  "diferenciar mi supermercado generar visitas trafico recurrencia servicio al comprador"
+ ],
+ [
+  "¿Tengo que cambiar toda mi operación para implementarlo?",
+  "No necesariamente. Botellavirtual contempla recepción manual, automatizada o híbrida y busca adaptarse a cada establecimiento. El proyecto se define evaluando el flujo actual, personal, infraestructura y coordinación con productores.",
+  "cambiar toda mi operacion implementar cambios operacion actual flujo personal infraestructura"
+ ],
+ [
+  "¿Puedo comenzar en una sola tienda y luego replicarlo?",
+  "Sí, podemos evaluar una implementación inicial en un establecimiento o grupo acotado. Si el piloto demuestra viabilidad, se puede plantear un plan de expansión por etapas, con condiciones y recursos acordados.",
+  "comenzar en una sola tienda replicar piloto expandir sucursales etapas una tienda"
+ ],
+ [
+  "¿Qué pasa si algunas sucursales tienen poco espacio o bajo volumen?",
+  "Se puede analizar recepción directa por personal en esos establecimientos y automatización donde el volumen y los recursos lo justifiquen. El modelo híbrido permite adaptar la modalidad sin asumir que todas las sucursales necesitan una máquina.",
+  "sucursales poco espacio bajo volumen tiendas pequenas recepcion directa personal hibrido"
+ ],
+ [
+  "¿Es útil para una empresa distribuidora de bebidas?",
+  "Sí, la gestión de Envases Retornables es relevante también para distribuidores que coordinan la circulación de envases entre productores y comercios. Podemos evaluar oportunidades de control y visibilidad relacionadas con su operación, con el alcance de reportes e integraciones definido en el proyecto.",
+  "distribuidora de bebidas distribuidor util control visibilidad circulacion de envases productores comercios"
+ ],
+ [
+  "¿Quién recupera, transporta y lava los envases físicos?",
+  "Botellavirtual aporta tecnología de gestión; no reemplaza automáticamente las responsabilidades de productores, comercios y distribuidores. La recolección, transporte, inspección y lavado se acuerdan dentro del circuito físico de cada proyecto.",
+  "quien recupera transporta lava envases fisicos logistica inversa lavado inspeccion responsabilidades"
+ ],
+ [
+  "¿La plataforma reemplaza nuestro sistema de depósito?",
+  "La solución busca incorporar gestión digital dentro de un circuito de retornabilidad existente. No es necesario asumir que cambian el valor del depósito ni las políticas comerciales; tales condiciones y la conciliación se definen con los participantes.",
+  "reemplaza sistema de deposito actual sistema deposito devolucion tradicional conciliacion"
+ ],
+ [
+  "¿Puedo integrar Botellavirtual dentro de la aplicación de mi marca?",
+  "Sí, podemos evaluar integrar funcionalidades de Retornabilidad Digital en las aplicaciones y plataformas de su empresa. Eso puede fortalecer su ecosistema y preservar una experiencia coherente para sus clientes. La viabilidad, alcance y condiciones se revisan con los equipos respectivos.",
+  "integrar dentro de la aplicacion de mi marca app de la marca integrar funcionalidades ecosistema"
+ ],
+ [
+  "¿Puedo conectarlo con mi ERP o sistema de punto de venta?",
+  "Es una posibilidad que evaluamos según el sistema y el alcance comercial. La integración busca facilitar la operación y la gestión de envases; la compatibilidad, esfuerzo, plazos y condiciones se confirman antes de comprometernos.",
+  "conectar erp punto de venta pos integracion sistema cajas compatibilidad"
+ ],
+ [
+  "¿Se pueden incluir diferentes marcas o formatos de mi portafolio?",
+  "Podemos evaluar la incorporación de sus propios formatos de Envases Retornables, según las características de cada presentación y la coordinación con los establecimientos. La aceptación no es automática por tamaño o marca; requiere puesta en marcha y validación.",
+  "varias marcas formatos de mi portafolio incluir formatos diferentes marcas aceptacion validacion"
+ ],
+ [
+  "¿Puedo desplegarla en varios países o en toda mi cadena?",
+  "Podemos analizar una estrategia de expansión por etapas, comenzando por una operación que permita validar el modelo. Cada mercado puede requerir condiciones y adaptaciones distintas; los plazos y recursos se definen en la propuesta.",
+  "varios paises toda mi cadena desplegar expansion por etapas multiples mercados regional"
+ ],
+ [
+  "¿Cuánto tarda implementar Botellavirtual en mi negocio?",
+  "El plazo depende del número de establecimientos, modalidad de recepción, formatos, integración y preparación de los equipos. La ventaja de una implementación por etapas es que permite delimitar el alcance inicial. Podemos definir un cronograma al conocer su operación.",
+  "cuanto tarda implementar plazo implementacion cronograma tiempo de implementacion mi negocio"
+ ],
+ [
+  "¿Qué sucede con la capacitación y el soporte?",
+  "La implementación debe considerar capacitación del personal, soporte y mantenimiento cuando corresponda. El alcance, canales, responsabilidades y niveles de servicio se definen contractualmente; no se garantizan horarios, cobertura o tiempos de respuesta no aprobados.",
+  "capacitacion soporte mantenimiento niveles de servicio sla tiempos de respuesta posventa"
+ ],
+ [
+  "¿Puedo tener exclusividad por país, marca o canal?",
+  "Las posibles condiciones de exclusividad son materia de negociación comercial; no hay exclusividad automática ni pública. Podemos analizar sus objetivos y las condiciones que serían viables para ambas partes.",
+  "exclusividad por pais marca canal exclusiva negociacion"
+ ],
+ [
+  "¿Qué experiencia tiene Botellavirtual?",
+  "Nuestra trayectoria en tecnologías de recepción de envases comenzó en 2012 y comprende más de 53 implementaciones históricas. En 2019 desarrollamos y lanzamos Botellavirtual, nuestra tecnología de Retornabilidad Digital. Esa experiencia nos permite conversar con equipos de comercio y productores desde una perspectiva operativa y comercial.",
+  "experiencia trayectoria 2012 2019 implementaciones historicas que experiencia tiene antiguedad"
+ ],
+ [
+  "¿Con qué empresas han trabajado?",
+  "Nuestra trayectoria histórica en soluciones de recepción de envases incluye proyectos con cadenas de supermercados, productores de bebidas y entidades públicas. Por este canal no compartimos nombres de clientes; son referencias de experiencia previa y no deben interpretarse como contratos activos, clientes actuales o comercios hoy habilitados de Botellavirtual. El equipo comercial puede conversar sobre los antecedentes autorizados para difusión.",
+  "con que empresas han trabajado clientes referencias historicas quienes son sus clientes antecedentes"
+ ],
+ [
+  "¿Hay casos de éxito o cifras que demuestren el impacto comercial?",
+  "Podemos compartir la trayectoria y los antecedentes que estén autorizados para difusión. Para resultados específicos de Retornabilidad Digital, recomendamos revisar evidencia validada y construir un piloto con indicadores de su operación. No extrapolamos resultados de proyectos anteriores a su marca.",
+  "casos de exito cifras evidencia impacto comercial resultados demostrados pruebas"
+ ],
+ [
+  "¿Qué indicadores ambientales puedo comunicar en mi memoria de sostenibilidad?",
+  "Podemos explorar indicadores de recuperación y reutilización de envases que puedan respaldarse con datos. Si desea expresar ahorros de agua, energía o emisiones, debe existir una metodología validada, alcance y unidad de medida. No ofrecemos certificaciones ni resultados ambientales garantizados.",
+  "indicadores ambientales memoria de sostenibilidad comunicar ahorro agua energia emisiones certificacion"
+ ],
+ [
+  "¿Qué seguridad y privacidad tienen los datos?",
+  "El alcance de tratamiento de datos y las condiciones de seguridad deben revisarse con los responsables del proyecto y la política aplicable. Podemos conversar sobre requisitos de acceso, tratamiento, conservación y reportes sin divulgar datos personales, especificaciones internas ni emitir certificaciones no verificadas.",
+  "seguridad privacidad datos de la empresa proteccion tratamiento de datos confidencialidad"
+ ],
+ [
+  "¿Puedo obtener información técnica detallada antes de contratar?",
+  "Podemos compartir información comercial pública y coordinar una reunión técnica según el interés del proyecto. La documentación propietaria, arquitectura, mecanismos de operación y acuerdos de confidencialidad se gestionan directamente con el equipo autorizado.",
+  "informacion tecnica detallada antes de contratar documentacion tecnica arquitectura reunion tecnica nda confidencialidad"
+ ],
+ [
+  "¿Por qué elegir Botellavirtual en lugar de desarrollar una solución internamente?",
+  "Botellavirtual aporta una tecnología especializada y experiencia acumulada en retornabilidad, lo que puede reducir la necesidad de partir de cero y facilitar la evaluación de una implementación adaptada. Para comparar construir versus contratar, revisemos alcance, costos, tiempo, mantenimiento y requisitos de integración de su empresa.",
+  "por que elegir botellavirtual desarrollar internamente solucion propia construir o contratar"
+ ],
+ [
+  "¿Está disponible la app actualmente para mis consumidores?",
+  "La última información confirmada es que la aplicación todavía no está disponible para descarga pública en Android ni iOS. Podemos conversar sobre implementaciones y demostraciones empresariales; la disponibilidad para consumidores y puntos de recepción se confirma para cada lanzamiento.",
+  "app disponible actualmente consumidores descarga publica android ios aplicacion empresas"
+ ],
+ [
+  "¿Puedo hablar directamente con alguien del equipo comercial?",
+  "Por supuesto. Puede contactar al equipo de Botellavirtual en contacto@botellavirtual.com o por WhatsApp +506 8393-7477. Si nos indica el país, la empresa y el objetivo comercial, podemos orientar mejor la primera conversación.",
+  "hablar con alguien del equipo comercial contacto comercial ejecutivo asesor llamar"
+ ],
+ [
+  "Si tuviera que resumir ante el directorio por qué invertir en Botellavirtual, ¿qué diría?",
+  "Invertir en Retornabilidad Digital es una oportunidad de hacer más competitivo el formato retornable. Botellavirtual busca eliminar fricciones para el consumidor, facilitar la recuperación física de envases y ofrecer una experiencia que diferencie su marca. La propuesta es iniciar con un piloto medible, con una inversión acotada y una decisión de expansión basada en ventas, recuperación y rentabilidad.",
+  "resumir ante el directorio por que invertir junta directiva justificar inversion tesis"
+ ],
+ [
+  "¿Qué ventaja competitiva concreta le presento al gerente general?",
+  "Su producto retornable puede dejar de depender tanto de la comodidad de guardar y transportar botellas vacías. Al ofrecer una experiencia digital en comercios habilitados, su marca suma un atributo comercial: facilidad para devolver, administrar y usar Envases Virtuales en futuras compras. Eso es una propuesta diferenciadora que podemos medir; no afirmamos que ningún competidor ofrezca algo similar.",
+  "ventaja competitiva concreta gerente general diferenciador propuesta competidores"
+ ],
+ [
+  "¿Qué indicadores comerciales presento al CEO para evaluar crecimiento y recompra?",
+  "Recomendamos tomar como referencia unidades vendidas de cada presentación, participación de retornables en la categoría, recompra o frecuencia si existe una fuente autorizada, satisfacción y tasa de devolución. Compare establecimientos del piloto con otros comparables y considere promociones, stock y estacionalidad. Son métricas sugeridas para el estudio, no un catálogo garantizado de reportes de Bottle.",
+  "indicadores comerciales ceo crecimiento recompra metricas ventas reportes"
+ ],
+ [
+  "Vendemos un millón de envases al mes y recuperamos del 70 al 75 por ciento. ¿Cuánto recuperaríamos adicionalmente?",
+  "En ese escenario hipotético, cinco puntos porcentuales de mejora equivalen a 50.000 devoluciones adicionales al mes, si la base y ventana son comparables. Para valorar el beneficio se debe conocer cuántos de esos envases son aptos y realmente evitan comprar envases nuevos, el costo de reposición evitado y los costos adicionales de recepción, control, traslado y reutilización. El valor del depósito no equivale al ahorro.",
+  "millon de envases al mes recuperamos 70 75 por ciento cuanto recuperariamos adicionalmente calculo hipotetico"
+ ],
+ [
+  "¿Cuál sería el punto de equilibrio y cómo justifico el presupuesto ante finanzas?",
+  "Compare el costo incremental del proyecto con el margen de ventas incrementales y el valor de reposiciones y tareas efectivamente evitadas. Si el único beneficio medido fuera la reposición evitada, el punto de equilibrio sería el costo mensual adicional dividido por el beneficio neto por envase adicional apto que sustituya una compra. Si también existe una inversión de arranque, el plazo de recuperación se estima dividiéndola entre el beneficio mensual neto positivo. No sumar dos veces un mismo ahorro. Cada variable debe validarse con datos de su operación.",
+  "punto de equilibrio presupuesto finanzas cfo payback recuperar inversion justificar presupuesto"
+ ],
+ [
+  "¿Qué le propongo a una cadena de supermercados para que acepte participar?",
+  "La cadena puede ofrecer una experiencia de retorno más cómoda y moderna sin tener que comprar una máquina en cada tienda. Proponga que productor y comercio definan conjuntamente qué establecimientos y formatos participarán, quién aporta recursos y cómo medir tiempos de atención, incidencias, devoluciones y ventas de la categoría. Podemos revisar con ustedes un piloto que se adapte al flujo existente.",
+  "propongo a una cadena de supermercados participar convencer cadena supermercados piloto con comercio"
+ ],
+ [
+  "¿Cómo puedo incentivar la preferencia por el formato retornable sin depender únicamente de promociones de precio?",
+  "Puede comunicar la comodidad de devolver el envase y poder administrarlo digitalmente, junto con la disponibilidad real de puntos participantes y el valor de la reutilización. Sugerimos probar mensajes claros en el comercio y en canales de marca, con capacitación al personal. Compare preferencia, mezcla de ventas, recompra y satisfacción; no es necesario incentivar un consumo excesivo de bebidas ni garantizar un aumento.",
+  "incentivar preferencia formato retornable sin promociones de precio estrategia consumidores prefieran retornables desechables"
+ ],
+ [
+  "¿Cómo distinguirían ventas nuevas de sustitución de otras presentaciones?",
+  "Mida ventas totales de la categoría y de la marca, además de las unidades y el margen de cada presentación, en tiendas piloto y tiendas comparables. Si aumentan las ventas retornables, pero las totales permanecen iguales, revise si se trata de un cambio de mezcla y si mejora el margen. Si aumentan ventas totales frente a un grupo comparable, estudie el efecto incremental y descarte promociones, faltantes y estacionalidad.",
+  "distinguir ventas nuevas de sustitucion canibalizacion medir ventas incrementales tiendas piloto comparables"
+ ],
+ [
+  "¿Cómo comparar contratar Botellavirtual frente a construir internamente?",
+  "Contratar una tecnología especializada permite evaluar una alternativa a desarrollar desde cero. Comparemos costo total de propiedad, esfuerzo de integración, mantenimiento, capacitación, tiempo de salida, escalabilidad y dependencia de proveedores en ambos escenarios. La trayectoria desde 2012 constituye experiencia relevante; el tiempo y costo de cada alternativa deben estimarse según su caso.",
+  "contratar frente a construir internamente costo total de propiedad build vs buy desarrollar solucion propia"
+ ],
+ [
+  "¿Qué piloto comercial de bajo riesgo llevaría a la junta directiva?",
+  "Propongo validar una marca, un formato y una cadena, preferiblemente con recepción manual en un grupo de tiendas y otras comparables. Antes de iniciar: acordar línea base, responsabilidades, condiciones de depósito, alcance, inversión y umbrales. Durante el piloto: revisar devoluciones aptas, ventas, costo operativo, incidencias y satisfacción. Después: decidir escalar, ajustar o detener según la evidencia y el presupuesto acordado. El alcance y plazo son por confirmar.",
+  "piloto comercial bajo riesgo junta directiva una marca un formato una cadena disenar piloto alcance escalar"
+ ],
+ [
+  "¿Quién se encargará del piloto, qué deben aportar las partes?",
+  "Como propuesta de coordinación, el productor aportaría objetivos, formatos y datos agregados de ventas y retornos; el comercio validaría el flujo en tienda y la coordinación de su personal; Botellavirtual evaluaría el alcance tecnológico, capacitación, soporte e indicadores acordados. La asignación definitiva, presupuesto, conciliación, atención de incidencias y responsabilidades se establecerán en la propuesta y contrato.",
+  "quien se encarga del piloto responsabilidades productor comercio botellavirtual aportar roles"
+ ],
+ [
+  "¿Qué pasa si después del piloto no funciona en todos nuestros mercados?",
+  "El objetivo de una primera implementación es aprender y limitar el riesgo antes de ampliar. Podemos proponer fases por país, con criterios mínimos de operación y viabilidad comercial. Si una plaza no cumple las condiciones, se revisan sus factores locales antes de comprometer un despliegue mayor.",
+  "no funciona en todos nuestros mercados despues del piloto fases por pais riesgo expansion"
+ ],
+ [
+  "¿Cuánto tardaría un piloto y qué diferencia hay entre configurar la herramienta y quedar operativos?",
+  "La información pública describe una estimación de 3 a 5 días para la configuración o muestreo básico indicado en las preguntas frecuentes del sitio, sujeto a condiciones. No equivale a un plazo garantizado de lanzamiento empresarial. La puesta en marcha puede incluir integración, pruebas, disponibilidad de equipos, capacitación, acuerdos de depósito, datos y aprobación de las partes. Definiremos un cronograma realista cuando conozcamos su alcance.",
+  "cuanto tardaria un piloto configurar quedar operativos 3 a 5 dias plazo muestreo puesta en marcha"
+ ],
+ [
+  "¿Cómo se manejaría el riesgo de depósitos, devoluciones o discrepancias?",
+  "El piloto requiere acordar de antemano el valor y titularidad del depósito, los criterios de aceptación y la conciliación de movimientos físicos y digitales, así como el procedimiento de incidentes y responsabilidades de cada participante. La solución no representa dinero retirable ni un medio de pago general. El reparto financiero, legal y operativo debe validarse con los equipos responsables.",
+  "riesgo depositos devoluciones discrepancias conciliacion titularidad del deposito incidentes dinero retirable"
+ ],
+ [
+  "¿Podemos integrar la solución sin que nuestros consumidores necesariamente descarguen otra app?",
+  "La integración en sus aplicaciones empresariales es una alternativa que podemos estudiar, buscando una experiencia alineada con su marca. Antes de afirmarlo, debemos revisar qué funcionalidades se integrarían, identidad del usuario, experiencia, compatibilidad, tratamiento de datos y disponibilidad. La aplicación Botellavirtual no está disponible para descarga pública según la última confirmación; los canales específicos se acuerdan para su proyecto.",
+  "integrar sin que consumidores descarguen otra app sin descargar aplicacion integracion con app empresarial"
+ ],
+ [
+  "¿Cómo defender la inversión frente a un comité que pide impacto ambiental medible?",
+  "Comencemos por una variable operativa verificable: cantidad de envases recuperados aptos y efectivamente reincorporados al circuito. Los indicadores de agua, energía o emisiones requieren metodología, límites del estudio, datos de reutilización y comparación adecuada. La plataforma puede contribuir a recopilar información según el alcance; las cifras de ejemplo no son resultados certificados.",
+  "defender inversion comite impacto ambiental medible metodologia envases recuperados aptos agua energia emisiones"
+ ],
+ [
+  "Estoy interesado. ¿Cuál es el primer paso para presentar esto a mi CEO?",
+  "Preparemos una conversación comercial centrada en el objetivo de su empresa: aumentar la preferencia por retornables, recuperar más envases, diferenciar la marca o mejorar el circuito operativo. Podemos revisar una presentación y un alcance preliminar de piloto. ¿En qué país y categoría de bebidas desea iniciar? Escríbanos a contacto@botellavirtual.com o por WhatsApp +506 8393-7477.",
+  "primer paso presentar a mi ceo estoy interesado conversacion comercial presentacion alcance de piloto"
+ ],
+ [
+  "¿Qué gana mi empresa si utiliza la tecnología de Botellavirtual?",
+  "Botellavirtual permite incorporar la Retornabilidad Digital al circuito de Envases Retornables de productores, comercios y distribuidores. Su empresa puede encontrar tres oportunidades: mejorar la experiencia del consumidor y la recompra, recuperar más envases aptos para su reutilización y convertir la innovación del sistema retornable en una propuesta de valor de marca. El beneficio se valida mediante una implementación acotada y criterios de negocio; no se garantiza de antemano. ¿Su prioridad es recuperar más envases, fortalecer ventas o mejorar la experiencia del consumidor?",
+  "que gana mi empresa beneficio para mi empresa que gano utilizar la tecnologia contratar botellavirtual me conviene valor para la empresa oportunidades argumento de negocio"
+ ],
+ [
+  "¿Cuánto voy a aumentar mis ventas en seis meses?",
+  "No podemos prometer una cifra de aumento de ventas ni un plazo: el crecimiento real depende de la adopción, la distribución, el precio y la ejecución comercial. Lo que sí podemos hacer es ayudarle a medirlo con datos de su operación: un piloto con línea base de unidades vendidas por presentación, participación de retornables y recompra, comparado con establecimientos comparables y descontando promociones y estacionalidad. ¿Qué categoría o presentación retornable desea fortalecer?",
+  "cuanto voy a aumentar mis ventas seis meses 6 meses cuanto vendere porcentaje de aumento garantia de ventas cuanto crecen las ventas promesa cifra prometen aumento"
+ ],
+ [
+  "¿Me puede dar un ejemplo numérico para calcular el retorno de inversión?",
+  "Ejemplo exclusivamente hipotético; ninguna cifra es un precio ni un resultado real de Botellavirtual ni de una marca. Si se venden 1.000.000 de envases al mes y la recuperación sube de 70% a 75%, hay 50.000 retornos adicionales (con ventas y ventana de devolución comparables). Si el 80% de esos retornos sustituye compras de reposición, son 40.000 envases; con un costo evitado supuesto de US$0,50 por unidad, serían US$20.000 brutos. Con costos adicionales supuestos de US$5.000 al mes, el beneficio neto sería de US$15.000 mensuales, y una inversión inicial supuesta de US$30.000 se recuperaría en 2 meses. Fórmula: beneficio mensual neto = costo de reposición evitado + margen de ventas incrementales (si se valida) + otros ahorros medidos − costos incrementales; recuperación = inversión inicial ÷ beneficio mensual neto positivo. Evite el doble conteo y no confunda el valor del depósito con el costo de reposición. Cada variable debe validarse con los datos reales de su operación.",
+  "ejemplo numerico ejemplo de calculo roi ahorro hipotetico caso de negocio ejemplo recuperacion de inversion cuanto ahorraria numeros formula beneficio neto payback ejemplo"
+ ],
+ [
+  "¿Qué riesgos hay al gestionar depósitos, datos de consumidores, errores de saldo y devoluciones, y quién responde por cada cosa?",
+  "Como propuesta a definir y validar legal y contractualmente: el productor se ocuparía de la propiedad del envase, el depósito y la reposición; el comercio, de la recepción y la operación en tienda; Botellavirtual, del soporte y la integración dentro del alcance contratado; y los responsables de privacidad, del tratamiento de los datos. Antes de operar conviene acordar el valor y la titularidad del depósito, los criterios de aceptación, la conciliación entre movimientos físicos y digitales, el procedimiento de incidentes y las reglas de privacidad. La solución no representa dinero retirable ni un medio de pago general.",
+  "riesgos gestionar depositos datos de consumidores errores de saldo devoluciones responsabilidades quien responde reparto de responsabilidades gerente riesgos legal contrato"
+ ],
+ [
+  "¿Cuáles son los pasos para evaluar un proyecto en varios países y cómo cotizan?",
+  "Como ruta propuesta: diagnóstico de su operación, alcance local, piloto, criterios de expansión y despliegue por etapas, comenzando por un mercado que permita validar el modelo. El costo se define según país, tipo de empresa, formatos, establecimientos, modalidad de recepción e integración; no hay una tarifa pública. ¿En qué país desea iniciar? Escríbanos a contacto@botellavirtual.com o al WhatsApp +506 8393-7477.",
+  "pasos evaluar proyecto varios paises operacion multiples paises cotizar como cotizan contratar para varios paises ruta de expansion diagnostico alcance local contactar equipo comercial"
+ ],
+ [
   "¿Quién o qué es Bottle?",
   "Soy Bottle, el asistente IA de Botellavirtual. Respondo con la información que muestra este sitio web y puedo equivocarme.",
   "quien bottle asistente ia agente eres sos robot bot inteligente nombre hola"
@@ -616,7 +981,7 @@
  ],
  [
   "¿Cuánto dura la implementación de Botellavirtual y qué se necesita?",
-  "La implementación es muy sencilla. En una recepción manual solo necesitamos conocer los envases que se van a incluir en el sistema (marca, tamaño y valor) y los puntos de recolección o comercios afiliados, y con eso queda todo listo. Si lo que se busca es una recepción automatizada, además se necesita hacer un muestreo de cada envase que se desea recibir por medio de las máquinas receptoras; una vez listo el muestreo, todo queda listo. En una recepción híbrida también se necesita el muestreo de envases. Todo el proceso de implementación, ya sea el muestreo o la implementación manual, puede durar de 3 a 5 días. Para la recepción automatizada o híbrida es necesario tener una máquina en sitio.",
+  "La implementación es muy sencilla. En una recepción manual solo necesitamos conocer los envases que se van a incluir en el sistema (marca, tamaño y valor) y los puntos de recolección o comercios afiliados, y con eso queda todo listo. Si lo que se busca es una recepción automatizada, además se necesita hacer un muestreo de cada envase que se desea recibir por medio de las máquinas receptoras; una vez listo el muestreo, todo queda listo. En una recepción híbrida también se necesita el muestreo de envases. Todo el proceso de implementación, ya sea el muestreo o la implementación manual, puede durar de 3 a 5 días. Para la recepción automatizada o híbrida es necesario tener una máquina en sitio. Ese plazo corresponde a la configuración o muestreo básico; no es un plazo garantizado de lanzamiento empresarial: la puesta en marcha puede incluir integración, pruebas, disponibilidad de equipos, capacitación y acuerdos entre las partes, y el cronograma se define al conocer el alcance.",
   "implementacion implementar implementando cuanto tarda dura duracion tiempo plazo plazos demora dias requisitos necesito necesita que se necesita empezar muestreo envases marca tamano valor puntos de recoleccion comercios afiliados recepcion manual automatizada hibrida maquina en sitio"
  ],
  [
