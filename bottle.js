@@ -681,8 +681,8 @@
  ],
  [
   "¿Cuánto espacio, peso y electricidad necesita una máquina receptora?",
-  "Como referencia, un equipo compacto de las implementaciones de Botellavirtual mide 1,83 m de alto, 80 cm de ancho y 60 cm de profundidad (0,48 m² de superficie), pesa unos 140 kg y recibe hasta 20 envases por minuto. Su potencia eléctrica va de 40 W (mínima) a 500 W (máxima) y el consumo real depende del tiempo de funcionamiento y del volumen de operaciones. Los requisitos eléctricos y de conectividad se definen en la evaluación técnica de cada instalación, y hay que dejar espacio para el acceso de consumidores y para atención y mantenimiento. (Blog 19)",
-  "espacio dimensiones peso altura ancho profundidad consumo electrico potencia 40 W 500 W velocidad 20 envases por minuto maquina receptora blog maquinas"
+  "Como referencia, un equipo compacto de las implementaciones de Botellavirtual mide 1,83 m de alto, 80 cm de ancho y 60 cm de profundidad (0,48 m² de superficie), pesa unos 140 kg y recibe hasta 20 envases por minuto. Su potencia eléctrica va de 40 W (mínima) a 110 W (máxima) y el consumo real depende del tiempo de funcionamiento y del volumen de operaciones. Los requisitos eléctricos y de conectividad se definen en la evaluación técnica de cada instalación, y hay que dejar espacio para el acceso de consumidores y para atención y mantenimiento. (Blog 19)",
+  "espacio dimensiones peso altura ancho profundidad consumo electrico potencia 40 W 110 W velocidad 20 envases por minuto maquina receptora blog maquinas"
  ],
  [
   "¿Cómo sabe el comercio cuándo debe atender la máquina receptora?",
