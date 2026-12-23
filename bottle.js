@@ -6,7 +6,7 @@
   var KB = [
  [
   "¿Cómo funciona Botellavirtual?",
-  "Son tres pasos. 1) Devolvé tus envases: directamente en el comercio (entregás tus envases retornables e indicás tu número de teléfono o identificación) o en una máquina receptora (introducís tus envases y recibís un tiquete físico). 2) Convertí tus envases en virtuales: en el comercio se acreditan en tu cuenta Botellavirtual; con la máquina, escaneás el tiquete con la App para incorporarlos a tu inventario. 3) Usalos cuando quieras en los comercios de la red, enviálos a otras personas o mantenelos en tu cuenta sin fecha de vencimiento.",
+  "Son tres pasos. 1) Devolvé tus envases: directamente en el comercio (entregás tus envases retornables e indicás tu número de teléfono o identificación) o en una máquina receptora (introducís tus envases y recibís un tiquete físico). 2) Convertí tus envases en virtuales: en el comercio se acreditan en tu cuenta Botellavirtual; con la máquina, escaneás el tiquete con la App para incorporarlos a tu inventario. 3) Usalos cuando quieras en los comercios de la red, envialos a otras personas o mantenelos en tu cuenta sin fecha de vencimiento.",
   "como funciona pasos proceso paso a paso tres pasos devolver convertir usar explicame"
  ],
  [
@@ -516,7 +516,7 @@
  ],
  [
   "¿Qué beneficios tiene para el consumidor?",
-  "Mayor comodidad, acceso a la información desde el móvil, mayor flexibilidad en tus hábitos, experiencia de compra más integrada y nuevas oportunidades de reutilización. Además tus envases quedan listos para usar en la red, se registran de forma transparente y reducís residuos.",
+  "Mayor comodidad, acceso a la información desde el celular, mayor flexibilidad en tus hábitos, experiencia de compra más integrada y nuevas oportunidades de reutilización. Además tus envases quedan listos para usar en la red, se registran de forma transparente y reducís residuos.",
   "beneficios ventajas consumidor comodidad flexibilidad reutilizacion economia circular planeta residuos"
  ],
  [
@@ -561,7 +561,7 @@
  ],
  [
   "¿Sos el gurú o experto en Retornabilidad Digital?",
-  "Sí. Mi conocimiento abarca 14 años de experiencia y somos los creadores de la tecnología Retornabilidad Digital. Preguntáme lo que quieras sobre Envases Virtuales, Envases Retornables y Botellavirtual.",
+  "Sí. Mi conocimiento abarca 14 años de experiencia y somos los creadores de la tecnología Retornabilidad Digital. Preguntame lo que quieras sobre Envases Virtuales, Envases Retornables y Botellavirtual.",
   "sos eres guru gurú experto experta sabes sabés conoces conocés maestro referente autoridad especialista el mas sabe mejor entendido dominas dominás"
  ],
  [
@@ -861,7 +861,7 @@
  ],
  [
   "¿Cuál es la filosofía de uso de Botellavirtual?",
-  "Que la tecnología simplifique y no complique: no queremos que las personas aprendan un sistema complicado para reutilizar un envase. La idea es: entregálo cuando podás, tenélo disponible en tu cuenta y utilizálo cuando lo necesités. Así de sencillo. Tus envases, en tu bolsillo. (Blog «¿Por qué virtualizar tus envases retornables?» y Blog «¿Cómo funciona Botellavirtual en el supermercado?»)",
+  "Que la tecnología simplifique y no complique: no queremos que las personas aprendan un sistema complicado para reutilizar un envase. La idea es: entregalo cuando podás, tenelo disponible en tu cuenta y utilizalo cuando lo necesités. Así de sencillo. Tus envases, en tu bolsillo. (Blog «¿Por qué virtualizar tus envases retornables?» y Blog «¿Cómo funciona Botellavirtual en el supermercado?»)",
   "filosofia uso simple sencillo entregalo cuando podas tenelo disponible utilizalo cuando necesites principio idea tus envases en tu bolsillo filosofia uso"
  ],
  [
@@ -1447,7 +1447,7 @@ function tidy(a) { a = String(a || '').trim(); if (!a || /([.?!»”")\u2026]|\d
   }
   function lookup(q) {
     var n = norm(q).trim();
-    if (GREET.test(n) && n.split(/\s+/).length < 4) return { kind: 'chat', reply: 'Hola, soy Bottle, tu asistente IA. Contáme, ¿qué querés saber sobre Botellavirtual?' };
+    if (GREET.test(n) && n.split(/\s+/).length < 4) return { kind: 'chat', reply: 'Hola, soy Bottle, tu asistente IA. Contame, ¿qué querés saber sobre Botellavirtual?' };
     if (THANKS.test(n)) return { kind: 'chat', reply: 'Con gusto. Si te queda otra duda, acá estoy.' };
     var r = bvRank(q, 4);
     var rel = r.filter(function (x, i) { return i > 0 && x.s >= 1.6; }).slice(0, 2).map(function (x) { return x.e[0]; });
@@ -1548,7 +1548,7 @@ function tidy(a) { a = String(a || '').trim(); if (!a || /([.?!»”")\u2026]|\d
     function launcher() {
       root.textContent = '';
       var b = el('button', 'bv-launch'); b.type = 'button'; b.setAttribute('aria-haspopup', 'dialog');
-      var l = el('span', 'bv-label'); l.appendChild(el('b', '', 'Soy Bottle')); l.appendChild(el('span', '', 'Tu asistente IA. Hacéme consultas'));
+      var l = el('span', 'bv-label'); l.appendChild(el('b', '', 'Soy Bottle')); l.appendChild(el('span', '', 'Tu asistente IA. Haceme consultas'));
       b.appendChild(l); b.appendChild(orb('', true));
       b.addEventListener('click', open);
       root.appendChild(b);
@@ -1635,7 +1635,7 @@ function tidy(a) { a = String(a || '').trim(); if (!a || /([.?!»”")\u2026]|\d
       var x = el('button', 'bv-x'); x.type = 'button'; x.setAttribute('aria-label', 'Cerrar chat'); x.innerHTML = SVG_X; x.addEventListener('click', close); h.appendChild(x);
       panel.appendChild(h);
       log = el('div', 'bv-log'); log.setAttribute('aria-live', 'polite'); panel.appendChild(log);
-      bubble('b', 'Soy Bottle, tu asistente IA. Hacéme consultas.');
+      bubble('b', 'Soy Bottle, tu asistente IA. Haceme consultas.');
       if (!hist.length) { var ch = el('div', 'bv-chips'); QUICK.forEach(function (q) { var c = el('button', 'bv-chip', q); c.type = 'button'; c.addEventListener('click', function () { ask(q); }); ch.appendChild(c); }); log.appendChild(ch); }
       else hist.forEach(function (m) { bubble(m.role === 'user' ? 'u' : 'b', m.content); });
       var f = el('form', 'bv-form'); input = el('input', 'bv-input'); input.type = 'text'; input.placeholder = 'Escribí tu consulta…'; input.maxLength = 400; input.autocomplete = 'off'; input.setAttribute('aria-label', 'Escribí tu consulta');
@@ -1643,7 +1643,7 @@ function tidy(a) { a = String(a || '').trim(); if (!a || /([.?!»”")\u2026]|\d
       f.appendChild(input); f.appendChild(go); f.addEventListener('submit', function (e) { e.preventDefault(); ask(input.value); });
       panel.appendChild(f);
       var ft = el('div', 'bv-foot'); ft.appendChild(document.createTextNode('Bottle es una IA y puede equivocarse. ¿Algo puntual? '));
-      var a = el('a', '', 'Escribínos por WhatsApp'); a.href = 'https://wa.me/50683937477'; a.target = '_blank'; a.rel = 'noopener'; ft.appendChild(a); ft.appendChild(document.createTextNode('.'));
+      var a = el('a', '', 'Escribinos por WhatsApp'); a.href = 'https://wa.me/50683937477'; a.target = '_blank'; a.rel = 'noopener'; ft.appendChild(a); ft.appendChild(document.createTextNode('.'));
       panel.appendChild(ft);
       panel.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
       root.appendChild(panel); input.focus();
