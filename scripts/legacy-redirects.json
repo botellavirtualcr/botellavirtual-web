@@ -1,0 +1,165 @@
+{
+ "descripcion": "Redirecciones permanentes del sitio anterior (GoDaddy). NO borrar ni cambiar: el build falla si falta alguna.",
+ "reglas": [
+  {
+   "from": "/la-app",
+   "to": "/la-app.html",
+   "status": 301
+  },
+  {
+   "from": "/la-app/",
+   "to": "/la-app.html",
+   "status": 301
+  },
+  {
+   "from": "/impacto",
+   "to": "/impacto.html",
+   "status": 301
+  },
+  {
+   "from": "/impacto/",
+   "to": "/impacto.html",
+   "status": 301
+  },
+  {
+   "from": "/blog",
+   "to": "/blog.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/",
+   "to": "/blog.html",
+   "status": 301
+  },
+  {
+   "from": "/utiliz%C3%A1",
+   "to": "/la-app.html",
+   "status": 301
+  },
+  {
+   "from": "/utiliz%C3%A1/",
+   "to": "/la-app.html",
+   "status": 301
+  },
+  {
+   "from": "/compart%C3%AD",
+   "to": "/la-app.html",
+   "status": 301
+  },
+  {
+   "from": "/compart%C3%AD/",
+   "to": "/la-app.html",
+   "status": 301
+  },
+  {
+   "from": "/contact%C3%A1nos",
+   "to": "/contacto.html",
+   "status": 301
+  },
+  {
+   "from": "/contact%C3%A1nos/",
+   "to": "/contacto.html",
+   "status": 301
+  },
+  {
+   "from": "/index",
+   "to": "/",
+   "status": 301
+  },
+  {
+   "from": "/blog/f",
+   "to": "/blog.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/15-a%C3%B1os-de-innovaci%C3%B3n-en-la-recepci%C3%B3n-de-envases",
+   "to": "/blog-desde-2012-innovando-recepcion-envases.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/%C2%BFc%C3%B3mo-funcionan-las-m%C3%A1quinas-receptoras-de-envases-retornables",
+   "to": "/blog-como-funcionan-maquinas-receptoras-envases-retornables.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/%C2%BFcu%C3%A1ntas-veces-se-puede-reutilizar-una-botella-retornable",
+   "to": "/blog-cuantas-veces-reutilizar-botella-retornable.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/retornabilidad-digital-nuevas-oportunidades-para-supermercados",
+   "to": "/blog-retornabilidad-digital-oportunidades-supermercados.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/%C2%BFde-qui%C3%A9n-es-un-envase-retornable-cuando-est%C3%A1-en-circulaci%C3%B3n",
+   "to": "/blog-de-quien-es-envase-retornable-en-circulacion.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/%C2%BFpor-qu%C3%A9-devolver-un-envase-retornable-deber%C3%ADa-ser-f%C3%A1cil",
+   "to": "/blog-devolver-envase-retornable-facil.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/%C2%BFqu%C3%A9-pasa-con-el-valor-de-un-envase-retornable-cuando-lo-devolv%C3%A9s",
+   "to": "/blog-valor-envase-retornable-cuando-lo-devolves.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/%C2%BFc%C3%B3mo-funciona-el-ciclo-de-los-envases-retornables-y-d%C3%B3nde-entra",
+   "to": "/blog-donde-entra-botellavirtual-ciclo-envases-retornables.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/%C2%BFqu%C3%A9-gana-un-supermercado-con-la-retornabilidad-digital",
+   "to": "/blog-que-gana-supermercado-retornabilidad-digital.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/%C2%BFpor-qu%C3%A9-limitar-tus-envases-retornables-a-una-sola-bebida",
+   "to": "/blog-limitar-envases-retornables-una-bebida.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/un-pa%C3%ADs-donde-todos-los-envases-vuelven-cr",
+   "to": "/blog-pais-donde-todos-los-envases-vuelven.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/%C2%BFqu%C3%A9-hacer-con-las-botellas-retornables-vac%C3%ADas",
+   "to": "/blog-botellas-retornables-vacias.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/%C2%BFpor-qu%C3%A9-guardar-botellas-vac%C3%ADas-en-casa-si-pod%C3%A9s-guardar-envases",
+   "to": "/blog-guardar-botellas-retornables.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/%C2%BFc%C3%B3mo-funciona-botellavirtual-en-el-supermercado",
+   "to": "/blog-botellavirtual-supermercado.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/%C2%BFpor-qu%C3%A9-virtualizar-tus-envases-retornables",
+   "to": "/blog-virtualizar-envases-retornables.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/%C2%BFqu%C3%A9-son-los-envases-virtuales-%7C-botellavirtual",
+   "to": "/blog-envases-virtuales.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/los-envases-retornables-mucho-m%C3%A1s-que-una-botella",
+   "to": "/blog-envases-retornables.html",
+   "status": 301
+  },
+  {
+   "from": "/blog/f/%C2%BFqu%C3%A9-es-la-retornabilidad-digital-%7C-botellavirtual",
+   "to": "/blog-retornabilidad-digital.html",
+   "status": 301
+  }
+ ]
+}

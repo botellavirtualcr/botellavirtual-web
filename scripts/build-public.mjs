@@ -2,12 +2,14 @@
 // Cloudflare publica únicamente dist/: lo que no está en esta lista nunca llega a Internet.
 import fs from "node:fs";
 import path from "node:path";
+import { execFileSync } from "node:child_process";
 
 const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const DIST = path.join(RAIZ, "dist");
 const ARCHIVOS_RAIZ = /^(?:[a-z0-9-]+\.html|bottle\.js|bottle-config\.js|site\.js|analytics\.js|robots\.txt|sitemap\.xml|_headers|_redirects)$/;
 const CARPETAS = { assets: /\.(?:jpe?g|png|webp|gif|svg|ico|mp4)$/i, fonts: /\.woff2$/i };
 
+execFileSync(process.execPath, [path.join(RAIZ, "scripts/verify-redirects.mjs")], { stdio: "inherit" });
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
 let n = 0; const omitidos = [];
