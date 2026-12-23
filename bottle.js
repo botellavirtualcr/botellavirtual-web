@@ -986,12 +986,12 @@
  ],
  [
   "¿De qué trata el Blog «Desde 2012 innovando en la recepción de envases»?",
-  "Repasa la trayectoria de Botellavirtual desde 2012 en tecnologías de recepción manual y automatizada de Envases Retornables en Costa Rica: sus primeros pasos, el reconocimiento al SIDI, más de 53 implementaciones, el nacimiento de Botellavirtual en 2019 y la Retornabilidad Digital. Dice que la innovación no surge de la noche a la mañana, sino de años de investigación, desarrollo, implementaciones y experiencia en operaciones reales. (B18)",
+  "Repasa la trayectoria de Botellavirtual desde 2012 en tecnologías de recepción manual y automatizada de Envases Retornables en Costa Rica: sus primeros pasos, el reconocimiento al SDI, más de 53 implementaciones, el nacimiento de Botellavirtual en 2019 y la Retornabilidad Digital. Dice que la innovación no surge de la noche a la mañana, sino de años de investigación, desarrollo, implementaciones y experiencia en operaciones reales. (B18)",
   "blog desde 2012 innovando recepcion envases innovacion trayectoria 2012 articulo diciembre blog"
  ],
  [
   "¿Cuáles fueron los primeros pasos de Botellavirtual en Costa Rica?",
-  "En 2012 iniciaron la implementación de sistemas automatizados para la recepción de envases en establecimientos comerciales de Costa Rica. Ese mismo año su proyecto Sistema de Depósito Inteligente (SIDI) recibió un reconocimiento a la innovación de la Cámara de Industrias de Costa Rica. (B18)",
+  "En 2012 iniciaron la implementación de sistemas automatizados para la recepción de envases en establecimientos comerciales de Costa Rica. Ese mismo año su proyecto Sistema de Depósito Inteligente (SDI) recibió un reconocimiento a la innovación de la Cámara de Industrias de Costa Rica. (B18)",
   "primeros pasos costa rica 2012 sidi sistema deposito inteligente camara industrias reconocimiento"
  ],
  [
@@ -1056,7 +1056,7 @@
  ],
  [
   "¿Qué experiencia tiene Botellavirtual con máquinas receptoras?",
-  "Desde 2012 Botellavirtual desarrolla e implementa soluciones de recepción automatizada de envases en Costa Rica y Centroamérica, con más de 53 implementaciones y proyectos con las cadenas de supermercados más importantes de Costa Rica. En 2012 su Sistema de Depósito Inteligente (SIDI) recibió un reconocimiento a la innovación de la Cámara de Industrias de Costa Rica. Tiene conocimientos en implementación, configuración, integración, operación, mantenimiento y soporte. Las más de 53 implementaciones son históricas de tecnologías de recepción; esa cifra no corresponde a comercios activos de la plataforma actual. (B17)",
+  "Desde 2012 Botellavirtual desarrolla e implementa soluciones de recepción automatizada de envases en Costa Rica y Centroamérica, con más de 53 implementaciones y proyectos con las cadenas de supermercados más importantes de Costa Rica. En 2012 su Sistema de Depósito Inteligente (SDI) recibió un reconocimiento a la innovación de la Cámara de Industrias de Costa Rica. Tiene conocimientos en implementación, configuración, integración, operación, mantenimiento y soporte. Las más de 53 implementaciones son históricas de tecnologías de recepción; esa cifra no corresponde a comercios activos de la plataforma actual. (B17)",
   "experiencia botellavirtual maquinas receptoras 2012 53 implementaciones sidi camara industrias reconocimiento"
  ],
  [
