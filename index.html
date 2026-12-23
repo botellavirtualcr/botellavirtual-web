@@ -36,7 +36,7 @@ a:hover{opacity:.88}
 .hud::before{top:-9px;left:-9px;border-right:0;border-bottom:0}.hud::after{bottom:-9px;right:-9px;border-left:0;border-top:0}
 @keyframes flow{to{background-position:16px 0}}@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(76,184,12,.55)}50%{box-shadow:0 0 0 10px rgba(76,184,12,0)}}
 @keyframes marquee{to{transform:translateX(-50%)}}@keyframes float{50%{transform:translateY(-12px)}}
-.pulse{animation:pulse 2s infinite}.float{animation:float 6s ease-in-out infinite}.marquee{animation:marquee 40s linear infinite}.flowline{animation:flow 1s linear infinite}
+.pulse{animation:pulse 2s infinite}.float{animation:float 6s ease-in-out infinite;will-change:transform}.marquee{animation:marquee 40s linear infinite}.flowline{animation:flow 1s linear infinite}
 @media (max-width:900px){.flowline{display:none}}
 .car-dots{display:none}
 @media (max-width:760px){
@@ -144,19 +144,19 @@ body{margin:0}
 <div style="flex:1 1 400px;min-width:0;display:flex;justify-content:center;align-items:center;gap:0">
 <div style="flex:0 1 190px;margin-right:-34px;margin-top:70px"><figure style="margin:0;width:100%;display:flex;flex-direction:column;align-items:center;gap:16px">
 <div style="width:100%;max-width:230px;box-sizing:border-box;padding:7px;border-radius:34px;background:#0B110A;border:2px solid rgba(76,184,12,.38);box-shadow:0 0 60px rgba(76,184,12,.22),0 30px 60px rgba(0,0,0,.6);transform:rotate(-6deg)">
-<img src="assets/6fb127143de0778fb8ff37c0c3d0fcc0.jpg" alt="Pantalla del tiquete de devolución en la App" style="display:block;width:100%;height:auto;aspect-ratio:717/1600;object-fit:cover;border-radius:27px" width="717" height="1600" decoding="async">
+<img src="assets/6fb127143de0778fb8ff37c0c3d0fcc0.jpg" alt="Pantalla del tiquete de devolución en la App" style="display:block;width:100%;height:auto;aspect-ratio:717/1600;object-fit:cover;border-radius:27px" width="717" height="1600">
 </div>
 
 </figure></div>
 <div class="float" style="flex:0 1 220px;position:relative;z-index:2"><figure style="margin:0;width:100%;display:flex;flex-direction:column;align-items:center;gap:16px">
 <div style="width:100%;max-width:230px;box-sizing:border-box;padding:7px;border-radius:34px;background:#0B110A;border:2px solid rgba(76,184,12,.38);box-shadow:0 0 60px rgba(76,184,12,.22),0 30px 60px rgba(0,0,0,.6);transform:rotate(0deg)">
-<img src="assets/cde491b553d68533c6542482e413a381.jpg" alt="Pantalla principal de la App Botellavirtual con el saldo de envases" style="display:block;width:100%;height:auto;aspect-ratio:717/1600;object-fit:cover;border-radius:27px" width="717" height="1600" decoding="async">
+<img src="assets/cde491b553d68533c6542482e413a381.jpg" alt="Pantalla principal de la App Botellavirtual con el saldo de envases" style="display:block;width:100%;height:auto;aspect-ratio:717/1600;object-fit:cover;border-radius:27px" width="717" height="1600">
 </div>
 
 </figure></div>
 <div style="flex:0 1 190px;margin-left:-34px;margin-top:70px"><figure style="margin:0;width:100%;display:flex;flex-direction:column;align-items:center;gap:16px">
 <div style="width:100%;max-width:230px;box-sizing:border-box;padding:7px;border-radius:34px;background:#0B110A;border:2px solid rgba(76,184,12,.38);box-shadow:0 0 60px rgba(76,184,12,.22),0 30px 60px rgba(0,0,0,.6);transform:rotate(6deg)">
-<img src="assets/0b46f661a1b78ae1d6bd13621ead0bf5.jpg" alt="Pantalla del historial de movimientos en la App" style="display:block;width:100%;height:auto;aspect-ratio:717/1600;object-fit:cover;border-radius:27px" width="717" height="1600" decoding="async" loading="lazy">
+<img src="assets/0b46f661a1b78ae1d6bd13621ead0bf5.jpg" alt="Pantalla del historial de movimientos en la App" style="display:block;width:100%;height:auto;aspect-ratio:717/1600;object-fit:cover;border-radius:27px" width="717" height="1600" loading="lazy">
 </div>
 
 </figure></div>
