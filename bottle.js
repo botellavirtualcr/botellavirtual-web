@@ -40,21 +40,6 @@
   "por que devolver antes necesitarlos devolver hoy utilizar despues acumular casa guardar espacio adelantado antes de comprar conviene para que devuelvo hoy si compro despues hoy compro despues"
  ],
  [
-  "¿Quién creó la tecnología de Retornabilidad Digital de Botellavirtual?",
-  "Paulo Ortiz Mora es el creador de la tecnología de Retornabilidad Digital de Botellavirtual, desarrollada en Costa Rica y lanzada en 2019.",
-  "quien creo creador retornabilidad digital tecnologia botellavirtual paulo ortiz mora desarrollada costa rica lanzada 2019 lanzamiento cuando se lanzo quien esta detras autor"
- ],
- [
-  "¿Quién es Paulo Ortiz Mora?",
-  "Paulo Ortiz Mora es el creador de la tecnología de Retornabilidad Digital de Botellavirtual, desarrollada en Costa Rica y lanzada en 2019.",
-  "quien es paulo ortiz mora paulo ortiz creador botellavirtual retornabilidad digital tecnologia 2019 costa rica"
- ],
- [
-  "¿Cuándo se lanzó la tecnología de Retornabilidad Digital de Botellavirtual y dónde se desarrolló?",
-  "La tecnología de Retornabilidad Digital de Botellavirtual fue desarrollada en Costa Rica y lanzada en 2019. Su creador es Paulo Ortiz Mora.",
-  "cuando se lanzo lanzada 2019 tecnologia retornabilidad digital botellavirtual desarrollada donde costa rica creador paulo ortiz mora ano lanzamiento"
- ],
- [
   "¿Quién creó Botellavirtual y dónde nació?",
   "Paulo Ortiz Mora es el creador y titular de la tecnología Botellavirtual, desarrollada en Costa Rica.",
   "quien creo creador dueno titular fundador paulo ortiz mora autor inventor propietario donde nacio origen costa rica desarrollada quien invento quien esta detras"
