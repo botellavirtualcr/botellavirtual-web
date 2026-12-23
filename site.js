@@ -50,7 +50,7 @@ document.querySelectorAll('[data-carousel]').forEach(function (c) {
   // se detiene al tocarlo o enfocarlo y se reanuda tras unos segundos; respeta "reducir movimiento".
   var DELAY = 4000, timer = null, visible = false, held = false, resumeAt = 0;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function active() { return c.scrollWidth > c.clientWidth + 4 && !(c.hasAttribute('data-pager') && window.innerWidth > 760); }
+  function active() { return c.scrollWidth > c.clientWidth + 4 && !(c.hasAttribute('data-pager') && window.innerWidth > 760) && !c.hasAttribute('data-noauto'); }
   function tick() {
     if (reduce || !visible || held || !active() || document.hidden || Date.now() < resumeAt) return;
     go(cur >= items.length - 1 ? 0 : cur + 1);
@@ -108,21 +108,20 @@ document.querySelectorAll('[data-pager]').forEach(function (c) {
   window.addEventListener('resize', build); c.addEventListener('bv-filter', function () { c.scrollLeft = 0; build(); }); build();
 });
 
-// Blog (pantallas grandes): el artículo más reciente va grande arriba y el resto en carrusel de 2 en 2.
-// Con un filtro activo, o en pantallas menores, todos los artículos van juntos en el carrusel.
+// Blog: el artículo más reciente va grande arriba y el resto en carrusel debajo (en todas las pantallas).
+// Con un filtro activo, todos los artículos van juntos en el carrusel.
 (function () {
   var wrap = document.querySelector('.bl-cards'), feat = wrap && wrap.querySelector('.bl-card.feat');
-  if (!wrap || !feat || !window.matchMedia) return;
-  var mq = window.matchMedia('(min-width:861px)'), slot = document.createElement('div'); slot.className = 'bl-featslot';
+  if (!wrap || !feat) return;
+  var slot = document.createElement('div'); slot.className = 'bl-featslot';
   wrap.parentNode.insertBefore(slot, wrap);
   function place() {
-    var want = mq.matches && !wrap.classList.contains('bl-filtered'), moved = false;
+    var want = !wrap.classList.contains('bl-filtered'), moved = false;
     if (want && feat.parentNode !== slot) { slot.appendChild(feat); moved = true; }
     else if (!want && feat.parentNode !== wrap) { wrap.insertBefore(feat, wrap.firstChild); moved = true; }
     if (moved) wrap.dispatchEvent(new Event('bv-filter'));
   }
   wrap.addEventListener('bv-filter', place);
-  if (mq.addEventListener) mq.addEventListener('change', place); else if (mq.addListener) mq.addListener(place);
   place();
 })();
 
