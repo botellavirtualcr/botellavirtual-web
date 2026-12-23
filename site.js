@@ -73,7 +73,7 @@ document.querySelectorAll('[data-carousel]').forEach(function (c) {
 
 // Carrusel por páginas en pantallas grandes (data-pager): muestra 3 elementos a la vez (2 en tabletas) y avanza de a una página.
 document.querySelectorAll('[data-pager]').forEach(function (c) {
-  var bar = document.createElement('div'); bar.className = 'car-dots ix-pg';
+  var bar = document.createElement('div'); bar.className = 'car-dots ix-pg' + (c.getAttribute('data-pager') ? ' pg-' + c.getAttribute('data-pager') : '');
   var prev = document.createElement('button'), next = document.createElement('button'), dots = [], pages = 1, page = 0;
   function arrow(b, dir) {
     b.type = 'button'; b.className = 'car-arrow';
@@ -83,11 +83,12 @@ document.querySelectorAll('[data-pager]').forEach(function (c) {
   }
   arrow(prev, -1); arrow(next, 1);
   function gap() { var cs = window.getComputedStyle(c); return parseFloat(cs.columnGap || cs.gap) || 0; }
-  function per() { var it = c.children[0]; return it ? Math.max(1, Math.round((c.clientWidth + gap()) / (it.offsetWidth + gap()))) : 1; }
-  function step() { return per() * (c.children[0].offsetWidth + gap()); }
+  function vis() { return [].slice.call(c.children).filter(function (e) { return e.style.display !== 'none' && e.offsetWidth > 0; }); }
+  function per() { var it = vis()[0]; return it ? Math.max(1, Math.round((c.clientWidth + gap()) / (it.offsetWidth + gap()))) : 1; }
+  function step() { var it = vis()[0]; return it ? per() * (it.offsetWidth + gap()) : c.clientWidth; }
   function go(p) { p = Math.max(0, Math.min(pages - 1, p)); c.scrollTo({ left: p * step(), behavior: 'smooth' }); }
   function build() {
-    pages = Math.max(1, Math.ceil(c.children.length / per()));
+    pages = Math.max(1, Math.ceil(vis().length / per()));
     while (bar.firstChild) bar.removeChild(bar.firstChild);
     bar.appendChild(prev); dots = [];
     for (var i = 0; i < pages; i++) (function (i) {
@@ -104,8 +105,26 @@ document.querySelectorAll('[data-pager]').forEach(function (c) {
   }
   c.parentNode.insertBefore(bar, c.nextSibling);
   c.addEventListener('scroll', function () { window.requestAnimationFrame(mark); }, { passive: true });
-  window.addEventListener('resize', build); build();
+  window.addEventListener('resize', build); c.addEventListener('bv-filter', function () { c.scrollLeft = 0; build(); }); build();
 });
+
+// Blog (pantallas grandes): el artículo más reciente va grande arriba y el resto en carrusel de 2 en 2.
+// Con un filtro activo, o en pantallas menores, todos los artículos van juntos en el carrusel.
+(function () {
+  var wrap = document.querySelector('.bl-cards'), feat = wrap && wrap.querySelector('.bl-card.feat');
+  if (!wrap || !feat || !window.matchMedia) return;
+  var mq = window.matchMedia('(min-width:861px)'), slot = document.createElement('div'); slot.className = 'bl-featslot';
+  wrap.parentNode.insertBefore(slot, wrap);
+  function place() {
+    var want = mq.matches && !wrap.classList.contains('bl-filtered'), moved = false;
+    if (want && feat.parentNode !== slot) { slot.appendChild(feat); moved = true; }
+    else if (!want && feat.parentNode !== wrap) { wrap.insertBefore(feat, wrap.firstChild); moved = true; }
+    if (moved) wrap.dispatchEvent(new Event('bv-filter'));
+  }
+  wrap.addEventListener('bv-filter', place);
+  if (mq.addEventListener) mq.addEventListener('change', place); else if (mq.addListener) mq.addListener(place);
+  place();
+})();
 
 
 /* count-up: elementos con data-count animan de 0 al valor al entrar en pantalla */
