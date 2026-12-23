@@ -666,7 +666,7 @@
  ],
  [
   "¿Para qué público es cada artículo del Blog de Botellavirtual?",
-  "Cada artículo del Blog indica a quién va dirigido. Para consumidores: 3, 4, 5, 6, 7, 9, 12 y 13. Para comercios: 10, 15 y 19. Para consumidores y comercios: 17. Para empresas: 18. Para todo público: 1, 2, 8, 11, 14 y 16. En la página del Blog se puede filtrar por público (Consumidores, Comercios o Empresas). Los números son el orden de publicación.",
+  "Cada artículo del Blog indica a quién va dirigido. Para consumidores: 4, 5, 6, 7, 8, 9, 12, 13, 14 y 16. Para consumidores y comercios: 11. Para comercios: 10. Para comercios y empresas: 15, 17, 18 y 19. Para consumidores y empresas: 2. Para consumidores, comercios y empresas: 1 y 3. En la página del Blog se puede filtrar por público (Consumidores, Comercios o Empresas). Los números son el orden de publicación.",
   "publico audiencia dirigido consumidores comercios empresas supermercados articulo blog filtrar para quien blog"
  ],
  [
