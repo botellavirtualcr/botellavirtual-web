@@ -476,7 +476,7 @@
  ],
  [
   "¿Cómo contacto con Botellavirtual?",
-  "Escribí a contacto@botellavirtual.com o por WhatsApp al +506 8393-7477. El sitio oficial es www.botellavirtual.com. Nuestra ubicación: Escazú, San José, San Rafael, Costa Rica.",
+  "Escribí a contacto@botellavirtual.com o por WhatsApp al +506 8393-7477. El sitio oficial es www.botellavirtual.com. Nuestra ubicación: San Rafael, Escazú, San José, Costa Rica.",
   "contacto contactar telefono whatsapp correo email numero escribir hablar comunicarme llamar ubicacion donde estan ubicados direccion oficina sede escazu sitio oficial pagina web"
  ],
  [
@@ -576,7 +576,7 @@
  ],
  [
   "¿Dónde están ubicados?",
-  "Escazú, San José, San Rafael, Costa Rica.",
+  "San Rafael, Escazú, San José, Costa Rica.",
   "donde ubicados ubicacion direccion oficina sede escazu san jose san rafael"
  ],
  [
