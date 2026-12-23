@@ -50,7 +50,7 @@ document.querySelectorAll('[data-carousel]').forEach(function (c) {
   // se detiene al tocarlo o enfocarlo y se reanuda tras unos segundos; respeta "reducir movimiento".
   var DELAY = 4000, timer = null, visible = false, held = false, resumeAt = 0;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function active() { return c.scrollWidth > c.clientWidth + 4; }
+  function active() { return c.scrollWidth > c.clientWidth + 4 && !(c.hasAttribute('data-pager') && window.innerWidth > 760); }
   function tick() {
     if (reduce || !visible || held || !active() || document.hidden || Date.now() < resumeAt) return;
     go(cur >= items.length - 1 ? 0 : cur + 1);
@@ -69,6 +69,42 @@ document.querySelectorAll('[data-carousel]').forEach(function (c) {
     new IntersectionObserver(function (es) { visible = es[0].isIntersecting; }, { threshold: 0.5 }).observe(c);
   } else { visible = true; }
   timer = setInterval(tick, DELAY);
+});
+
+// Carrusel por páginas en pantallas grandes (data-pager): muestra 3 elementos a la vez (2 en tabletas) y avanza de a una página.
+document.querySelectorAll('[data-pager]').forEach(function (c) {
+  var bar = document.createElement('div'); bar.className = 'car-dots ix-pg';
+  var prev = document.createElement('button'), next = document.createElement('button'), dots = [], pages = 1, page = 0;
+  function arrow(b, dir) {
+    b.type = 'button'; b.className = 'car-arrow';
+    b.setAttribute('aria-label', dir < 0 ? 'Página anterior' : 'Página siguiente');
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + (dir < 0 ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7') + '"/></svg>';
+    b.addEventListener('click', function () { go(page + dir); });
+  }
+  arrow(prev, -1); arrow(next, 1);
+  function gap() { var cs = window.getComputedStyle(c); return parseFloat(cs.columnGap || cs.gap) || 0; }
+  function per() { var it = c.children[0]; return it ? Math.max(1, Math.round((c.clientWidth + gap()) / (it.offsetWidth + gap()))) : 1; }
+  function step() { return per() * (c.children[0].offsetWidth + gap()); }
+  function go(p) { p = Math.max(0, Math.min(pages - 1, p)); c.scrollTo({ left: p * step(), behavior: 'smooth' }); }
+  function build() {
+    pages = Math.max(1, Math.ceil(c.children.length / per()));
+    while (bar.firstChild) bar.removeChild(bar.firstChild);
+    bar.appendChild(prev); dots = [];
+    for (var i = 0; i < pages; i++) (function (i) {
+      var d = document.createElement('button'); d.type = 'button'; d.className = 'ix-dot'; d.setAttribute('aria-label', 'Ir a la página ' + (i + 1));
+      d.addEventListener('click', function () { go(i); }); bar.appendChild(d); dots.push(d);
+    })(i);
+    bar.appendChild(next); mark();
+  }
+  function mark() {
+    var atEnd = c.scrollLeft + c.clientWidth >= c.scrollWidth - 2;
+    page = atEnd ? pages - 1 : Math.max(0, Math.min(pages - 1, Math.round(c.scrollLeft / step())));
+    prev.disabled = page === 0; next.disabled = page === pages - 1;
+    dots.forEach(function (d, i) { d.classList.toggle('on', i === page); d.setAttribute('aria-current', i === page ? 'true' : 'false'); });
+  }
+  c.parentNode.insertBefore(bar, c.nextSibling);
+  c.addEventListener('scroll', function () { window.requestAnimationFrame(mark); }, { passive: true });
+  window.addEventListener('resize', build); build();
 });
 
 
