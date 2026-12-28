@@ -162,7 +162,7 @@ document.querySelectorAll('[data-pager]').forEach(function (c) {
   var cb = document.querySelector('[data-catfilter]') || { querySelectorAll: function () { return []; } }, ab = document.querySelector('[data-audfilter]'), wrap = document.querySelector('.bl-cards');
   if (!ab || !wrap) return;
   var cbtn = [].slice.call(cb.querySelectorAll('button')), abtn = ab ? [].slice.call(ab.querySelectorAll('button')) : [];
-  var cards = [].slice.call(wrap.children), st = { cat: 'all', aud: 'all' };
+  var cards = [].slice.call(document.querySelectorAll('.bl-card')), st = { cat: 'all', aud: 'all' };
   var empty = document.createElement('p'); empty.className = 'bl-empty'; empty.hidden = true; empty.setAttribute('role', 'status');
   empty.style.cssText = 'margin:0 0 24px;color:#C9D3C6;font-size:17px'; empty.textContent = 'Todavía no hay artículos con esa combinación. Probá con otra categoría o público.';
   wrap.parentNode.insertBefore(empty, wrap);
